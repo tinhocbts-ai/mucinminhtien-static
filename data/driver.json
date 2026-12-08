@@ -954,7 +954,7 @@
       "apDung": "Áp dụng cho Brother HL-L2321D (máy in laser trắng đen, in 2 mặt tự động, kết nối USB)",
       "totalTime": "PT15M",
       "published": "2026-12-09",
-      "publish": "2026-12-09",
+      "publish": "2026-12-10",
       "ctaTitle": "Cài driver Brother HL-L2321D giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -1395,7 +1395,7 @@
           "Tra hộp mực theo model máy in"
         ]
       ],
-      "publish": "2026-12-10"
+      "publish": "2026-12-12"
     },
     {
       "slug": "canon-6230dn",
@@ -1626,7 +1626,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-11"
+      "publish": "2026-12-14"
     },
     {
       "slug": "ricoh-mp-6055",
@@ -1644,7 +1644,7 @@
       "apDung": "Áp dụng cho Ricoh MP 4054, 5054, 6054 và MP 4055, 5055, 6055 (bản SP) — hai họ máy, chung loại mực",
       "totalTime": "PT20M",
       "published": "2026-12-12",
-      "publish": "2026-12-12",
+      "publish": "2026-12-16",
       "ctaTitle": "Cài máy photocopy Ricoh cho cả văn phòng: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2074,7 +2074,7 @@
           "Các mã hộp mực in laser thông dụng"
         ]
       ],
-      "publish": "2026-12-13"
+      "publish": "2026-12-18"
     },
     {
       "slug": "epson-l805",
@@ -2092,7 +2092,7 @@
       "apDung": "Áp dụng cho Epson L805 (máy in phun 6 màu, mực T673, kết nối USB và Wi-Fi)",
       "totalTime": "PT20M",
       "published": "2026-12-14",
-      "publish": "2026-12-14",
+      "publish": "2026-12-20",
       "ctaTitle": "Cài driver Epson L805 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2323,7 +2323,7 @@
       "apDung": "Áp dụng cho Epson L1210 (máy in phun 4 màu, mực 003, kết nối USB)",
       "totalTime": "PT15M",
       "published": "2026-12-15",
-      "publish": "2026-12-15",
+      "publish": "2026-12-22",
       "ctaTitle": "Cài driver Epson L1210 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2758,7 +2758,7 @@
           "Tra hộp mực theo model máy in"
         ]
       ],
-      "publish": "2026-12-16"
+      "publish": "2026-12-24"
     },
     {
       "slug": "hp-m402dn",
@@ -2976,7 +2976,7 @@
           "Cách reset máy in HP về mặc định"
         ]
       ],
-      "publish": "2026-12-17"
+      "publish": "2026-12-26"
     },
     {
       "slug": "brother-2366dw",
@@ -2994,7 +2994,7 @@
       "apDung": "Áp dụng cho Brother HL-L2366DW (máy in laser trắng đen, in 2 mặt, USB, Wi-Fi và Wi-Fi Direct)",
       "totalTime": "PT20M",
       "published": "2026-12-18",
-      "publish": "2026-12-18",
+      "publish": "2026-12-28",
       "ctaTitle": "Cài driver Brother HL-L2366DW giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -3416,7 +3416,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-19"
+      "publish": "2026-12-30"
     },
     {
       "slug": "canon-mf241d",
@@ -3647,7 +3647,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-20"
+      "publish": "2027-01-01"
     },
     {
       "slug": "ricoh-mp-5002",
@@ -3665,7 +3665,7 @@
       "apDung": "Áp dụng cho Ricoh Aficio MP 4002, MP 5002 và các bản SP — dùng chung một trang driver",
       "totalTime": "PT20M",
       "published": "2026-12-21",
-      "publish": "2026-12-21",
+      "publish": "2027-01-03",
       "ctaTitle": "Cài máy photocopy Ricoh cho cả văn phòng: từ xa hoặc tận nơi",
       "official": [
         [
@@ -4100,7 +4100,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-22"
+      "publish": "2027-01-05"
     }
   ]
 }
