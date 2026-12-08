@@ -37,6 +37,10 @@ Tool tự chọn tấm chưa dùng ở bài nào khác, ưu tiên ảnh nét —
 | ☐ | `/huong-dan/may-tinh-khong-nhan-may-in/` | `brother-b2100d` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
 | ☐ | `/huong-dan/mua-may-in-bill-o-dau-tphcm/` | _thẻ thiết kế_ | ✅ | Kỹ thuật viên đang thao tác trên máy in |
 | ☐ | `/huong-dan/phan-biet-muc-in-chinh-hang/` | `hp-135w` | ✅ | Hộp mực thật trên bàn làm việc |
+| ☐ | `/huong-dan/reset-brother-dcp-l2520d/` | `brother-2520d` | ✅ | Bề mặt drum xước dưới ánh sáng nghiêng |
+| ☐ | `/huong-dan/reset-brother-hl-l2321d/` | `brother-2321d` | ✅ | Bề mặt drum xước dưới ánh sáng nghiêng |
+| ☐ | `/huong-dan/reset-brother-hl-l2366dw/` | `brother-2366dw` | ✅ | Bề mặt drum xước dưới ánh sáng nghiêng |
+| ☐ | `/huong-dan/reset-brother-mfc-l2701dw/` | `brother-2701dw` | ✅ | Bề mặt drum xước dưới ánh sáng nghiêng |
 | ☐ | `/huong-dan/sua-may-in-nhiet/` | `apos-200` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
 | ☐ | `/huong-dan/tran-bo-dem-muc-thai-epson/` | `epson-l3150` | ✅ | Vị trí chip trên hộp mực, chụp cận |
 | ☐ | `/huong-dan/ve-sinh-dau-phun-epson/` | `epson-l3150` | ✅ | Bản in lỗi đặt cạnh bản in chuẩn |
@@ -66,12 +70,31 @@ Tool tự chọn tấm chưa dùng ở bài nào khác, ưu tiên ảnh nét —
 | ☐ | `/muc-in/hop-muc-canon-337/` | `canon-249dw` | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/muc-in/hop-muc-cf226a/` | `hp-laser-jetpro-m402dne` | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/muc-in/muc-epson-003/` | `epson-l3150` | ✅ | Bản Nozzle Check trước và sau khi thông |
+| ☐ | `/driver/brother-2321d/` | `brother-2321d` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/brother-2366dw/` | `brother-2366dw` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
 | ☐ | `/driver/canon-2900/` | `canon-2900` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/canon-3300/` | `canon-3300` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/canon-6000/` | `canon-6030` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/canon-6030/` | `canon-lbp-6030` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/canon-6230dn/` | `canon-6230dn` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/canon-mf241d/` | _thẻ thiết kế_ | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/canon-mf3010/` | `canon-mf-3010` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/epson-l1210/` | `epson-l1210` | ✅ | Bản Nozzle Check trước và sau khi thông |
+| ☐ | `/driver/epson-l805/` | _thẻ thiết kế_ | ✅ | Bản Nozzle Check trước và sau khi thông |
+| ☐ | `/driver/hp-1020/` | `hp-1020` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/hp-4003dn/` | _thẻ thiết kế_ | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/hp-m402dn/` | _thẻ thiết kế_ | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/hp-m404dn/` | _thẻ thiết kế_ | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/hp-p1102/` | `hp-1102` | ✅ | Kỹ thuật viên đang thao tác trên máy in |
+| ☐ | `/driver/ricoh-mp-5002/` | _thẻ thiết kế_ | ✅ | Máy photocopy đang mở nắp, cụm mực |
+| ☐ | `/driver/ricoh-mp-6055/` | _thẻ thiết kế_ | ✅ | Máy photocopy đang mở nắp, cụm mực |
 | ☐ | `/khu-vuc/binh-chanh/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/khu-vuc/chanh-hung/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
+| ☐ | `/khu-vuc/hiep-phuoc/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/khu-vuc/nha-be/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
+| ☐ | `/khu-vuc/phu-my-hung/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/khu-vuc/quan-4/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/khu-vuc/quan-7/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
 | ☐ | `/khu-vuc/quan-8/` | _thẻ thiết kế_ | ✅ | Hộp mực thật trên bàn làm việc |
 
-**Tổng: 62 bài — 50 bài có ảnh máy thật.**
+**Tổng: 85 bài — 64 bài có ảnh máy thật.**

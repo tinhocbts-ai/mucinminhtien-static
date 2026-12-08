@@ -432,7 +432,12 @@ function trackingTags(cfg) {
   return out.length ? out.join('\n') + '\n' : '';
 }
 
+/* Tap URL chua toi ngay dang (bai src/ + trang driver hen ngay) — finalize()
+   dung de go khoi <!--CARD--> o MOI trang, ke ca trang sinh tu JSON. */
+let DEFERRED_ALL = new Set();
+
 function finalize(html, rel, shell, cfg) {
+  html = stripDeferredCards(html, DEFERRED_ALL).replace(/<!--\s*\/?CARD[^>]*-->/g, '');
   const pageUrl = pageUrlOf(rel);
   let out = injectShell(html, depthOf(rel), shell);
 
@@ -594,7 +599,8 @@ function build() {
   // ---- Danh sach trang driver cho hub /driver/ ({{driverList}}) ----
   const DRV_LIST = path.join(ROOT, 'data', 'driver.json');
   if (fs.existsSync(DRV_LIST)) {
-    const ds = JSON.parse(fs.readFileSync(DRV_LIST, 'utf8')).printers || [];
+    const ds = (JSON.parse(fs.readFileSync(DRV_LIST, 'utf8')).printers || [])
+      .filter(k => !k.publish || k.publish <= todayVN());
     cfg.driverList = ds.map(k => [
       '        <div class="card post-card">',
       '          <span class="post-tag">' + escAttr(k.tag) + '</span>',
@@ -689,6 +695,13 @@ function build() {
       deferredUrls.add(url);
     }
   }
+  /* Trang driver hen ngay (data/driver.json, truong publish) */
+  try {
+    for (const k of JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'driver.json'), 'utf8')).printers || []) {
+      if (k.publish && k.publish > today) deferredUrls.add('/driver/' + k.slug + '/');
+    }
+  } catch (e) { /* khong co driver.json thi bo qua */ }
+  DEFERRED_ALL = deferredUrls;
   if (deferred.length) {
     console.log('\n  ⏳ ' + deferred.length + ' bài hẹn ngày đăng (hôm nay ' + today + ', chưa sinh HTML):');
     for (const d of deferred.sort((a, b) => a.date.localeCompare(b.date))) {
@@ -1054,7 +1067,24 @@ function build() {
       rows.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('\n') +
       '\n</tbody></table></div>';
 
+    let dvHoan = 0;
+    const dvSong = dv.printers.filter(x => !x.publish || x.publish <= todayVN());
     for (const k of dv.printers) {
+      if (k.publish && k.publish > todayVN()) {
+        dvHoan++;
+        /* Trang hen ngay: xoa ban build cu de khong bi commit len som */
+        const cu = path.join(ROOT, 'driver', k.slug);
+        if (fs.existsSync(cu)) fs.rmSync(cu, { recursive: true, force: true });
+        continue;
+      }
+      /* Bai lien quan: them toi da 3 trang driver cung hang da len song */
+      /* lay 4 trang ke tiep theo vong tron, de trang nao cung duoc link vao deu nhau */
+      const hang = dvSong.filter(x => x.brand === k.brand);
+      const viTri = hang.findIndex(x => x.slug === k.slug);
+      const cungHang = [1, 2, 3, 4].map(i => hang[(viTri + i) % hang.length])
+        .filter((x, i, a) => x && x.slug !== k.slug && a.indexOf(x) === i)
+        .map(x => ['../' + x.slug + '/', x.h1]);
+      const ngayDang = k.publish || k.published;
       const faqSchema = '<script type="application/ld+json">\n' + JSON.stringify({
         '@context': 'https://schema.org', '@type': 'FAQPage',
         mainEntity: k.faqs.map(f => ({
@@ -1068,8 +1098,8 @@ function build() {
         'k.tag': escAttr(k.tag), 'k.h1': escAttr(k.h1), 'k.title': escAttr(k.title),
         'k.desc': escAttr(k.desc), 'k.ogTitle': escAttr(k.ogTitle), 'k.ogDesc': escAttr(k.ogDesc),
         'k.answer': escAttr(k.answer), 'k.apDung': escAttr(k.apDung),
-        'k.totalTime': k.totalTime, 'k.published': k.published,
-        'k.updatedVN': k.published.split('-').reverse().join('/'),
+        'k.totalTime': k.totalTime, 'k.published': ngayDang,
+        'k.updatedVN': ngayDang.split('-').reverse().join('/'),
         'k.ctaTitle': escAttr(k.ctaTitle),
         'k.officialHtml': '          <p><strong>Trang tải chính hãng:</strong> ' +
           k.official.map(o => '<a href="' + o[1] + '" target="_blank" rel="nofollow noopener">' + escAttr(o[0]) + '</a>').join(' · ') + '</p>',
@@ -1081,14 +1111,14 @@ function build() {
         'k.loiTable': bangDV(['Hiện tượng khi cài', 'Nguyên nhân thật', 'Cách xử lý'],
           k.loiRows.map(r => r.map(escAttr))),
         'k.mucNote': k.mucNote || '',
-        'k.mucTable': bangDV(['Vật tư', 'Dùng cho', 'Ghi chú khi mua'], k.mucRows.map(r => r.map(escAttr))),
+        'k.mucTable': bangDV(['Vật tư', 'Dùng cho', 'Ghi chú khi mua'], k.mucRows.map(r => r.map(c => /^[^<]*(<a href="\.\.\/[^"<>]*">[^<]*<\/a>[^<]*)+$/.test(c) ? c : escAttr(c)))),
         'k.loiBaiHtml': k.loiBai.map(r =>
           '          <li><a href="' + r[0] + '">' + escAttr(r[1]) + '</a> — ' + escAttr(r[2]) + '</li>').join('\n'),
         'k.faqHtml': k.faqs.map(f =>
           '        <details>\n          <summary>' + escAttr(f.q) + '</summary>\n' +
           '          <div>' + escAttr(f.a) + '</div>\n        </details>').join('\n'),
         'k.faqSchema': faqSchema,
-        'k.relatedHtml': k.related.map(r =>
+        'k.relatedHtml': cungHang.concat(k.related).map(r =>
           '          <li><a href="' + r[0] + '">' + escAttr(r[1]) + '</a></li>').join('\n')
       });
 
@@ -1098,7 +1128,8 @@ function build() {
       fs.writeFileSync(outPath, finalize(render(tplDV, dict, outRel), outRel, shell, cfg), 'utf8');
       pagesBuilt.push({ url: outRel.replace(/\\/g, '/'), mtime: dvMtime });
     }
-    console.log('  ✓ ' + dv.printers.length + ' trang driver (driver/<slug>/)');
+    console.log('  ✓ ' + (dv.printers.length - dvHoan) + ' trang driver (driver/<slug>/)' +
+      (dvHoan ? ', ' + dvHoan + ' trang hẹn ngày đăng' : ''));
   }
 
   // ---- Cum trang khu vuc (/khu-vuc/<slug>/) tu data/khu-vuc.json ----

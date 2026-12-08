@@ -28,7 +28,17 @@
     "epson-l3150": "phun",
     "epson-t82": "nhiet",
     "apos-200": "nhiet",
-    "xprinter-q260": "nhiet"
+    "xprinter-q260": "nhiet",
+    "brother-2321d": "laser",
+    "canon-lbp-3300": "laser",
+    "canon-lbp-6030": "laser",
+    "canon-6230dn": "laser",
+    "canon-mf-3010": "laser",
+    "epson-l1210": "phun",
+    "hp-1020": "laser",
+    "hp-402dn": "laser",
+    "canon-3300": "laser",
+    "hp-jet-pro-402dne": "laser"
   },
   "_tenMay": {
     "hp-1005": "HP LaserJet P1005",
@@ -107,7 +117,22 @@
     "may-nao-reset-duoc-bo-dem-muc-thai": "epson-l3150",
     "reset-epson-l805": "epson-l3150",
     "reset-epson-l1250-l1210": "epson-l3150",
-    "reset-epson-l310-l360": "epson-l3150"
+    "reset-epson-l310-l360": "epson-l3150",
+    "brother-2321d": "brother-2321d",
+    "brother-2366dw": "brother-2366dw",
+    "canon-3300": "canon-3300",
+    "canon-6030": "canon-lbp-6030",
+    "canon-6000": "canon-6030",
+    "canon-6230dn": "canon-6230dn",
+    "canon-mf3010": "canon-mf-3010",
+    "epson-l1210": "epson-l1210",
+    "hp-p1102": "hp-1102",
+    "hp-1020": "hp-1020",
+    "hp-m402dn": "hp-jet-pro-402dne",
+    "reset-brother-hl-l2321d": "brother-2321d",
+    "reset-brother-hl-l2366dw": "brother-2366dw",
+    "reset-brother-mfc-l2701dw": "brother-2701dw",
+    "reset-brother-dcp-l2520d": "brother-2520d"
   },
   "_khongGan": {
     "loi-5b00-canon": "Lỗi 5B00 là lỗi máy in PHUN. Kho chỉ có Canon laser — dùng ảnh laser cho bài về máy phun là sai sự thật. Giữ thẻ thiết kế cho tới khi chụp được máy phun Canon (G1010/G2010/iX6770).",
