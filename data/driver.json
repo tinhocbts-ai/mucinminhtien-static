@@ -247,7 +247,7 @@
       "answer": "Canon LBP6030, LBP6030B và LBP6030w dùng chung một gói driver UFRII LT; bản 64-bit mới nhất là Ver.21.11, file LBP6030_V2111_WP_EN.exe, dung lượng 67,80 MB. File tải về là gói tự giải nén: bung ra rồi chạy Setup.exe nằm trong thư mục BootUp. Riêng bản 6030w muốn in qua Wi-Fi thì chạy MF/LBP Network Setup Tool trước, cài driver sau.",
       "apDung": "Áp dụng cho Canon LBP6030, LBP6030B và LBP6030w — ba máy dùng chung một gói driver",
       "totalTime": "PT15M",
-      "published": "2026-12-09",
+      "published": "2026-12-08",
       "ctaTitle": "Cài driver Canon LBP6030 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -465,7 +465,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-09"
+      "publish": "2026-12-08"
     },
     {
       "slug": "hp-p1102",
@@ -482,7 +482,7 @@
       "answer": "HP LaserJet Pro P1102 và P1102w dùng gói \"HP LaserJet Pro P1100, P1560, P1600 Series Full Feature Software and Driver\", phiên bản 50157037_1, file hp_LJP1100_P1560_P1600_Full_Solution-v20180815-50157037_1.exe, dung lượng 157,4 MB — HP ghi đây chính là bộ cài trên đĩa CD theo máy. Một file dùng cho cả Windows 32-bit và 64-bit, từ XP tới Windows 11. Chạy file cài trước, chỉ cắm cáp USB khi trình cài yêu cầu.",
       "apDung": "Áp dụng cho HP LaserJet Pro P1102 và P1102w — cùng gói với P1106, P1108, P1560, P1600",
       "totalTime": "PT20M",
-      "published": "2026-12-10",
+      "published": "2026-12-08",
       "ctaTitle": "Cài driver HP P1102 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -697,7 +697,7 @@
           "Tra hộp mực theo model máy in"
         ]
       ],
-      "publish": "2026-12-10"
+      "publish": "2026-12-08"
     },
     {
       "slug": "canon-3300",
@@ -714,7 +714,7 @@
       "answer": "Canon LBP3300 dùng driver CAPT; bản 64-bit trên trang Canon là R1.50 Ver.3.30, file LBP3300_R150_V330_W64_uk_EN_2.exe, dung lượng 11,48 MB. Canon chỉ liệt kê tới Windows 10, nên trên Windows 11 nếu bộ cài không chạy thì cài tay bằng Have Disk, trỏ vào file .INF trong thư mục x64.",
       "apDung": "Áp dụng cho Canon LBP3300 cắm USB, Windows 64-bit",
       "totalTime": "PT15M",
-      "published": "2026-12-11",
+      "published": "2026-12-08",
       "ctaTitle": "Cài driver Canon LBP3300 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -932,7 +932,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-11"
+      "publish": "2026-12-08"
     },
     {
       "slug": "brother-2321d",
@@ -949,8 +949,8 @@
       "answer": "Brother HL-L2321D có hai gói driver trên trang Brother: Full Driver & Software Package bản F1 (11/07/2025, 169,30 MB) và gói chỉ có Printer Driver bản 1.11.0.0 (17,70 MB). Máy chỉ kết nối USB 2.0, không có LAN hay Wi-Fi, nên cắm cáp thẳng vào máy tính và cài gói Full là gọn nhất; Windows 11 thì đọc ghi chú của Brother trên trang tải trước khi chạy bộ cài.",
       "apDung": "Áp dụng cho Brother HL-L2321D (máy in laser trắng đen, in 2 mặt tự động, kết nối USB)",
       "totalTime": "PT15M",
-      "published": "2026-12-12",
-      "publish": "2026-12-12",
+      "published": "2026-12-09",
+      "publish": "2026-12-09",
       "ctaTitle": "Cài driver Brother HL-L2321D giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -1176,7 +1176,7 @@
       "answer": "HP LaserJet 1020 dùng gói \"HP LaserJet 1020 Plus Full Feature Software and Driver\" phiên bản 1601, file hp_LJ1020_Full_Solution-v2012_918_1_57980.exe, dung lượng 80,2 MB, HP liệt kê chạy trên Windows 11, 10, 8.1, 8, 7 (32/64-bit), Vista và XP 32-bit. HP dặn gỡ mọi bản driver cũ trước khi cài; cáp USB chỉ cắm khi trình cài yêu cầu.",
       "apDung": "Áp dụng cho HP LaserJet 1020 — máy HP LaserJet 1018 có trang driver riêng, không dùng gói này",
       "totalTime": "PT20M",
-      "published": "2026-12-13",
+      "published": "2026-12-10",
       "ctaTitle": "Cài driver HP 1020 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -1391,7 +1391,7 @@
           "Tra hộp mực theo model máy in"
         ]
       ],
-      "publish": "2026-12-13"
+      "publish": "2026-12-10"
     },
     {
       "slug": "canon-6230dn",
@@ -1408,7 +1408,7 @@
       "answer": "Canon LBP6230dn và LBP6230dw dùng driver UFRII LT; bản 64-bit mới nhất là Ver.21.46, file LBP6230_V2146_WP_EN.exe, dung lượng 58,21 MB. Cài qua mạng thì chạy MF/LBP Network Setup Tool trước, sau đó chạy Setup.exe trong thư mục BootUp của gói driver; cài qua USB thì rút cáp trước, cắm khi được hỏi.",
       "apDung": "Áp dụng cho Canon LBP6230dn (USB, LAN) và LBP6230dw (thêm Wi-Fi)",
       "totalTime": "PT20M",
-      "published": "2026-12-14",
+      "published": "2026-12-11",
       "ctaTitle": "Cài driver Canon LBP6230dn giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -1622,7 +1622,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-14"
+      "publish": "2026-12-11"
     },
     {
       "slug": "ricoh-mp-6055",
@@ -1639,8 +1639,8 @@
       "answer": "Ricoh MP 4054/5054/6054 và MP 4055/5055/6055 là hai họ máy, mỗi họ một trang driver riêng: họ 6054 dùng PCL 6 Driver bản 3.2.0.0 (file z06701L16.exe), họ 6055 dùng PCL 6 Driver bản 3.3.0.0 (file z06725L16.exe). Văn phòng nên cài PCL 6 qua địa chỉ IP của máy bằng cổng Standard TCP/IP; nếu công ty có nhiều đời máy Ricoh thì dùng PCL6 Driver for Universal Print 4.46.0.0 cho tất cả.",
       "apDung": "Áp dụng cho Ricoh MP 4054, 5054, 6054 và MP 4055, 5055, 6055 (bản SP) — hai họ máy, chung loại mực",
       "totalTime": "PT20M",
-      "published": "2026-12-15",
-      "publish": "2026-12-15",
+      "published": "2026-12-12",
+      "publish": "2026-12-12",
       "ctaTitle": "Cài máy photocopy Ricoh cho cả văn phòng: từ xa hoặc tận nơi",
       "official": [
         [
@@ -1860,7 +1860,7 @@
       "answer": "HP LaserJet Pro 4003dn và 4003n dùng gói \"HP LaserJet Pro 4001-4004n/dn Driver Installation Software\" phiên bản 54.4.5341, file HPEasyStart-16.2.1-LJ4001-4004_UW_54_4_5341_Webpack.exe, dung lượng 167,2 MB; bản 4003dw có gói riêng cùng phiên bản. Gói chạy trên Windows 11, 10, 7 (32/64-bit) và Windows Server. Cài qua mạng thì cắm dây LAN cho máy in trước khi chạy file cài; cài USB thì chỉ cắm cáp khi trình cài yêu cầu.",
       "apDung": "Áp dụng cho HP LaserJet Pro 4003dn, 4003n (dùng chung gói dòng 4001–4004 n/dn) và 4003dw (gói riêng)",
       "totalTime": "PT20M",
-      "published": "2026-12-16",
+      "published": "2026-12-13",
       "ctaTitle": "Cài driver HP 4003dn giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2070,7 +2070,7 @@
           "Các mã hộp mực in laser thông dụng"
         ]
       ],
-      "publish": "2026-12-16"
+      "publish": "2026-12-13"
     },
     {
       "slug": "epson-l805",
@@ -2087,8 +2087,8 @@
       "answer": "Driver Epson L805 tải ở trang hỗ trợ L805 của Epson Việt Nam: chọn hệ điều hành (trang có Windows 11 64-bit và Windows 10 32/64-bit) rồi tải mục Printer Driver. Máy có USB và Wi-Fi; trên Windows 11 nên tắt Windows Ready Print trước khi cài, nếu không Windows sẽ tự gắn driver chung, thiếu tuỳ chọn in ảnh của Epson.",
       "apDung": "Áp dụng cho Epson L805 (máy in phun 6 màu, mực T673, kết nối USB và Wi-Fi)",
       "totalTime": "PT20M",
-      "published": "2026-12-17",
-      "publish": "2026-12-17",
+      "published": "2026-12-14",
+      "publish": "2026-12-14",
       "ctaTitle": "Cài driver Epson L805 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2318,8 +2318,8 @@
       "answer": "Driver Epson L1210 tải ở trang hỗ trợ L1210 của Epson: chọn hệ điều hành rồi tải mục Printer Driver, phiên bản và ngày cập nhật ghi ngay trên trang. Máy chỉ kết nối USB, không có Wi-Fi; trên Windows 11 nên tắt Windows Ready Print trước khi cắm cáp để Windows không tự gắn driver chung.",
       "apDung": "Áp dụng cho Epson L1210 (máy in phun 4 màu, mực 003, kết nối USB)",
       "totalTime": "PT15M",
-      "published": "2026-12-18",
-      "publish": "2026-12-18",
+      "published": "2026-12-15",
+      "publish": "2026-12-15",
       "ctaTitle": "Cài driver Epson L1210 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2544,7 +2544,7 @@
       "answer": "HP LaserJet Pro M404dn và M404n dùng gói \"M404/M405dn/M404/M405n/M404m Printer Full Software Solution\" phiên bản 48.6.4638, file Full_Webpack-48.6.4638-LJM404-M405_UW_Full_Webpack.exe, dung lượng 120,0 MB, chạy trên Windows 11, 10, 8.1, 8, 7 (32/64-bit). Bản M404dw có gói Full riêng; ai chỉ cần in thì có gói Basic Software Solution 48,0 MB gọn hơn.",
       "apDung": "Áp dụng cho HP LaserJet Pro M404dn, M404n (chung gói dòng M404–M405) và M404dw (gói Full riêng)",
       "totalTime": "PT20M",
-      "published": "2026-12-19",
+      "published": "2026-12-16",
       "ctaTitle": "Cài driver HP M404dn giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2754,7 +2754,7 @@
           "Tra hộp mực theo model máy in"
         ]
       ],
-      "publish": "2026-12-19"
+      "publish": "2026-12-16"
     },
     {
       "slug": "hp-m402dn",
@@ -2771,7 +2771,7 @@
       "answer": "Dòng HP LaserJet Pro M402–M403 có gói \"M402d, M402dw, M403d, M403dw PCL 6 V3 Full Solution\" phiên bản 16.0.19134.668, file HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe, dung lượng 75,6 MB. HP chỉ liệt kê Windows 10, 8 và 8.1 (32/64-bit), không có Windows 11; trên Windows 11 dùng gói Windows 10 64-bit, hoặc cài driver PCL6 cơ bản bằng Have Disk, hoặc HP Universal Print Driver.",
       "apDung": "Áp dụng cho HP LaserJet Pro M402dn, M402n, M402d, M402dw — dòng M402–M403 trên cùng một trang hỗ trợ của HP",
       "totalTime": "PT20M",
-      "published": "2026-12-20",
+      "published": "2026-12-17",
       "ctaTitle": "Cài driver HP M402dn giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2972,7 +2972,7 @@
           "Cách reset máy in HP về mặc định"
         ]
       ],
-      "publish": "2026-12-20"
+      "publish": "2026-12-17"
     },
     {
       "slug": "brother-2366dw",
@@ -2989,8 +2989,8 @@
       "answer": "Brother HL-L2366DW tải ở trang Brother: gói Full Driver & Software Package bản F1 (14/07/2025, 182,08 MB) là lựa chọn gọn nhất, chọn kết nối Wi-Fi ngay trong bộ cài. Khi máy in đổi địa chỉ IP và Windows báo Offline, chạy Network Connection Repair Tool 1.2.30.0 của Brother để sửa driver thay vì cài lại.",
       "apDung": "Áp dụng cho Brother HL-L2366DW (máy in laser trắng đen, in 2 mặt, USB, Wi-Fi và Wi-Fi Direct)",
       "totalTime": "PT20M",
-      "published": "2026-12-21",
-      "publish": "2026-12-21",
+      "published": "2026-12-18",
+      "publish": "2026-12-18",
       "ctaTitle": "Cài driver Brother HL-L2366DW giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -3198,7 +3198,7 @@
       "answer": "Canon imageCLASS MF3010 dùng gói MF Drivers, gồm driver in UFR II V20.95 và driver scan ScanGear V11.3; bản 64-bit là V3.901, file MF3010MFDriverV3901WPEN.exe, dung lượng 66,47 MB. Gói này cài được cả in lẫn scan, nhưng để bấm quét từ máy tính thường phải tải thêm MF Scan Utility trên cùng trang Canon.",
       "apDung": "Áp dụng cho Canon imageCLASS MF3010 — máy in kiêm scan, copy, cắm USB",
       "totalTime": "PT20M",
-      "published": "2026-12-22",
+      "published": "2026-12-19",
       "ctaTitle": "Cài driver Canon MF3010 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -3412,7 +3412,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-22"
+      "publish": "2026-12-19"
     },
     {
       "slug": "canon-mf241d",
@@ -3429,7 +3429,7 @@
       "answer": "Canon imageCLASS MF241d dùng gói MF Drivers của dòng MF240, gồm driver in UFR II V21.75 và driver scan ScanGear V11.3; bản 64-bit là V5.20, file MF240SeriesMFDriverV520WPEN.exe, dung lượng 229,38 MB. Máy chỉ có cổng USB nên cài theo kiểu USB: rút cáp, chạy Setup, cắm khi được hỏi.",
       "apDung": "Áp dụng cho Canon imageCLASS MF241d — máy in kiêm scan, copy, chỉ cắm USB",
       "totalTime": "PT25M",
-      "published": "2026-12-23",
+      "published": "2026-12-20",
       "ctaTitle": "Cài driver Canon MF241d giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -3643,7 +3643,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-23"
+      "publish": "2026-12-20"
     },
     {
       "slug": "ricoh-mp-5002",
@@ -3660,8 +3660,8 @@
       "answer": "Ricoh Aficio MP 4002 và MP 5002 (kể cả bản SP) dùng chung trang driver; cho Windows 11 64-bit, Ricoh có PCL 6 Driver bản 1.10.0.0 (13/11/2025, file z05749L13.exe, khoảng 14.588 KB). Văn phòng nên cài PCL 6 theo địa chỉ IP bằng cổng Standard TCP/IP; có nhiều đời máy Ricoh thì dùng PCL6 Driver for Universal Print 4.46.0.0.",
       "apDung": "Áp dụng cho Ricoh Aficio MP 4002, MP 5002 và các bản SP — dùng chung một trang driver",
       "totalTime": "PT20M",
-      "published": "2026-12-24",
-      "publish": "2026-12-24",
+      "published": "2026-12-21",
+      "publish": "2026-12-21",
       "ctaTitle": "Cài máy photocopy Ricoh cho cả văn phòng: từ xa hoặc tận nơi",
       "official": [
         [
@@ -3882,7 +3882,7 @@
       "answer": "Canon LBP6000 và LBP6018B dùng chung driver CAPT; bản 64-bit là R1.50 Ver.1.10, file LBP6000_6018_R150_V110_W64_uk_EN_1.exe, dung lượng 13,21 MB. Cài qua USB: rút cáp ra, chạy Setup, khi trình cài đặt yêu cầu mới cắm cáp vào.",
       "apDung": "Áp dụng cho Canon LBP6000 và LBP6018B — hai máy dùng chung một gói driver",
       "totalTime": "PT15M",
-      "published": "2026-12-25",
+      "published": "2026-12-22",
       "ctaTitle": "Cài driver Canon LBP6000 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -4096,7 +4096,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-25"
+      "publish": "2026-12-22"
     }
   ]
 }
