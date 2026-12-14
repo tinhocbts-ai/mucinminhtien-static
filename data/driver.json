@@ -1426,8 +1426,8 @@
       "title": "Driver Canon LBP6230dn: Tải Bản 64-Bit, Cài Qua Mạng LAN",
       "desc": "Tải driver Canon LBP6230dn, 6230dw bản UFRII LT 64-bit từ trang Canon, cài qua USB hoặc mạng LAN, giữ IP cố định để máy in không báo Offline, kèm mã hộp mực.",
       "ogTitle": "Driver Canon LBP6230dn, 6230dw: tải bản 64-bit và cài qua mạng LAN",
-      "ogDesc": "Gói UFRII LT Ver.21.46, chạy Network Setup Tool trước khi cài driver qua mạng, Setup.exe trong thư mục BootUp, cách xử lý máy in đổi IP.",
-      "answer": "Canon LBP6230dn và LBP6230dw dùng driver UFRII LT; bản 64-bit mới nhất là Ver.21.46, file LBP6230_V2146_WP_EN.exe, dung lượng 58,21 MB. Cài qua mạng thì chạy MF/LBP Network Setup Tool trước, sau đó chạy Setup.exe trong thư mục BootUp của gói driver; cài qua USB thì rút cáp trước, cắm khi được hỏi.",
+      "ogDesc": "Gói UFRII LT Ver.21.46 tự bung ra thư mục có sẵn Network Setup Tool; Setup.exe trong BootUp có ba kiểu cài Standard, Custom, USB; driver mặc định in 2 mặt; cách gỡ sạch.",
+      "answer": "Canon LBP6230dn và LBP6230dw dùng driver UFRII LT; bản 64-bit mới nhất là Ver.21.46, file LBP6230_V2146_WP_EN.exe, 58,21 MB. Chạy file là gói tự bung ra thư mục, trong đó có sẵn Network Setup Tool và Setup.exe ở thư mục BootUp. Setup có ba kiểu cài: Standard dò máy trên mạng, Custom tự chọn cổng hoặc IP, USB Connection cho máy cắm cáp.",
       "apDung": "Áp dụng cho Canon LBP6230dn (USB, LAN) và LBP6230dw (thêm Wi-Fi)",
       "totalTime": "PT20M",
       "published": "2026-12-11",
@@ -1484,19 +1484,27 @@
         },
         {
           "h2": "Bước 2 — Tải gói UFRII LT và giải nén",
-          "html": "<p>Vào <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải của Canon Việt Nam</a> gõ <em>LBP6230</em>, hoặc vào thẳng <a href=\"https://asia.canon/en/support/0101059301\" target=\"_blank\" rel=\"nofollow noopener\">trang driver 64-bit LBP6230dn/6230dw</a>. File đúng: <code>LBP6230_V2146_WP_EN.exe</code>, 58,21 MB.</p><ul><li>Chạy file để bung ra thư mục. <code>Setup.exe</code> nằm trong thư mục con <code>BootUp</code>, không nằm ở ngoài.</li><li>Cài qua mạng thì tải thêm <em>MF/LBP Network Setup Tool</em> cùng trang hỗ trợ của máy.</li><li>Chỉ tải từ trang Canon, không lấy bản trên trang chia sẻ file.</li></ul>"
+          "html": "<p>Vào <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải của Canon Việt Nam</a> gõ <em>LBP6230</em>, hoặc vào thẳng <a href=\"https://asia.canon/en/support/0101059301\" target=\"_blank\" rel=\"nofollow noopener\">trang driver 64-bit LBP6230dn/6230dw</a>. Bấm <em>Download</em>, Canon mở thêm trang điều khoản, bấm <em>Yes</em> thì file mới tải về.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/01-tai-ve.webp\" alt=\"Trang tải driver Windows 64bit LBP6230dn UFRII LT Printer Driver Ver.21.46 trên trang Canon, dung lượng 58.21 MB, nút Download màu đỏ\" width=\"640\" height=\"327\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Canon: đúng gói 64-bit Ver.21.46, 58,21 MB.</figcaption></figure><ul><li>File đúng: <code>LBP6230_V2146_WP_EN.exe</code>, 58,21 MB. Bấm chuột phải → <em>Properties → Digital Signatures</em> phải thấy người ký là <strong>CANON INC.</strong> (file tải ngày 14/12/2026 có chữ ký hợp lệ).</li><li>Chạy file này <strong>không hiện cửa sổ cài nào</strong>: gói tự bung ra một thư mục cùng tên nằm cạnh file. Nhiều người tưởng chưa chạy nên bấm lại mấy lần.</li><li>Trong thư mục có <code>BootUp</code> (chứa Setup.exe), <code>Network_Setting_Tool</code>, <code>PESP</code> và <code>UFRII</code>. Network Setup Tool <strong>có sẵn trong gói</strong>, không phải tải riêng.</li></ul><figure><img src=\"../../assets/img/driver/canon-6230dn/02-thu-muc-giai-nen.webp\" alt=\"Thư mục LBP6230_V2146_WP_EN sau khi giải nén gồm BootUp, Network_Setting_Tool, PESP và UFRII\" width=\"640\" height=\"321\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Gói bung ra 4 thư mục: Setup.exe ở BootUp, công cụ mạng ở Network_Setting_Tool.</figcaption></figure><p>Chỉ tải từ trang Canon, không lấy bản trên trang chia sẻ file.</p>"
         },
         {
-          "h2": "Bước 3 — Cài USB: rút cáp. Cài mạng: chạy Network Setup Tool trước",
-          "html": "<p><strong>Qua USB:</strong> rút đầu cáp USB khỏi máy tính trước khi chạy Setup, để Windows không tự gán driver tạm và chiếm cổng.</p><p><strong>Qua mạng LAN:</strong> cắm dây mạng từ máy in vào router, bật máy in, đợi máy nhận địa chỉ. Theo hướng dẫn của Canon, chạy <em>MF/LBP Network Setup Tool</em> trước để thiết lập mạng cho máy in, rồi mới cài driver. Máy tính cài đặt phải ở cùng mạng với máy in.</p><p><strong>Qua Wi-Fi (chỉ 6230dw):</strong> cũng dùng Network Setup Tool để đưa máy vào Wi-Fi trước.</p>"
+          "h2": "Bước 3 — Cài USB: rút cáp. Cài mạng: đưa máy in vào mạng trước",
+          "html": "<p><strong>Qua USB:</strong> rút đầu cáp USB khỏi máy tính trước khi chạy Setup, để Windows không tự gán driver tạm và chiếm cổng. Trình cài sẽ báo lúc nào cần cắm.</p><p><strong>Qua mạng LAN:</strong> cắm dây mạng từ máy in vào router, bật máy in, đợi máy nhận địa chỉ. Theo hướng dẫn của Canon, máy in phải có cấu hình mạng trước rồi mới cài driver; công cụ làm việc này nằm trong thư mục <code>Network_Setting_Tool</code> của gói vừa giải nén. Máy tính cài đặt phải ở cùng mạng với máy in.</p><p><strong>Qua Wi-Fi (chỉ 6230dw):</strong> cũng dùng Network Setup Tool để đưa máy vào Wi-Fi trước.</p>"
         },
         {
-          "h2": "Bước 4 — Chạy Setup.exe trong BootUp và chọn đúng máy",
-          "html": "<ol><li>Bấm chuột phải <code>BootUp\\Setup.exe</code> → <em>Run as administrator</em>.</li><li>Cài USB: chọn kiểu cài USB, cắm cáp khi cửa sổ yêu cầu.</li><li>Cài mạng: chọn kiểu cài qua mạng, đợi trình cài dò. Văn phòng có nhiều máy Canon thì đối chiếu địa chỉ IP hoặc địa chỉ MAC để chọn đúng máy, đừng chọn theo tên.</li><li>Cài xong, <em>Canon LBP6230</em> hiện trong <em>Printers &amp; scanners</em>.</li></ol><p>Danh sách dò trống: kiểm tra đèn cổng mạng sau máy in có sáng, và máy tính có đang ở mạng khách hay mạng khác của router không.</p>"
+          "h2": "Bước 4 — Chạy Setup.exe trong BootUp, đồng ý điều khoản, chọn kiểu cài",
+          "html": "<p>Mở thư mục <code>BootUp</code> → chạy <code>Setup.exe</code>. Windows hỏi quyền quản trị, bấm <em>Yes</em>. Màn đầu là điều khoản của Canon, bấm <em>Yes</em> để đồng ý.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/03-dong-y-dieu-khoan.webp\" alt=\"Cửa sổ License Agreement của UFRII LT Printer Driver Ver. 21.46 với nút Yes và No\" width=\"640\" height=\"560\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Điều khoản phần mềm Canon: bấm Yes để đi tiếp.</figcaption></figure><p>Màn kế tiếp có ba kiểu cài, chọn theo cách máy in đang nối:</p><ul><li><strong>Standard</strong>: trình cài tự dò máy in trên mạng. Dùng khi máy in đã cắm dây mạng và bật sẵn.</li><li><strong>Custom</strong>: tự chọn cổng hoặc nhập địa chỉ IP. Dùng khi đã biết IP máy in, hoặc muốn cài driver trước khi có máy.</li><li><strong>USB Connection</strong>: máy in cắm cáp USB vào máy tính.</li></ul><figure><img src=\"../../assets/img/driver/canon-6230dn/04-ba-kieu-cai.webp\" alt=\"Màn Printer Setup của trình cài Canon với ba lựa chọn Standard, Custom và USB Connection\" width=\"640\" height=\"560\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Ba kiểu cài: Standard dò mạng, Custom tự chỉ định, USB Connection cắm cáp.</figcaption></figure>"
         },
         {
-          "h2": "Bước 5 — In thử, rồi lặp lại cho từng máy tính",
-          "html": "<p>Vào <em>Printer properties → Print Test Page</em>. Trang thử ra giấy là máy tính này đã xong.</p><p>Với các máy tính còn lại trong văn phòng, chỉ cần chạy lại <code>BootUp\\Setup.exe</code> và chọn cài qua mạng. <strong>Không chạy lại Network Setup Tool</strong> ở từng máy — máy in đã có cấu hình mạng rồi.</p><p>Trước khi kết thúc, làm luôn mục <em>giữ IP cố định</em> bên dưới. Bỏ qua bước này thì vài hôm sau, sau một lần cúp điện, các máy tính sẽ lần lượt báo Offline.</p>"
+          "h2": "Bước 5 — Kiểu Standard và USB: trình cài sẽ hiện gì",
+          "html": "<p><strong>Standard:</strong> trình cài dò rồi liệt kê máy in tìm được, kèm địa chỉ IP và MAC. Văn phòng có nhiều máy Canon thì đối chiếu IP hoặc MAC để chọn đúng máy, đừng chọn theo tên. Danh sách <strong>trống</strong> nghĩa là máy in chưa vào mạng, hoặc máy tính đang ở mạng khách. Biết IP rồi thì bấm <em>Manual Search by IP Address</em> để tìm thẳng.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/05-standard-danh-sach-trong.webp\" alt=\"Màn Select Printers to Install của trình cài Canon với danh sách máy in trống và nút Manual Search by IP Address\" width=\"640\" height=\"724\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Standard dò không thấy máy: kiểm tra dây mạng, hoặc tìm theo IP.</figcaption></figure><p><strong>USB Connection:</strong> trình cài cảnh báo <em>không dừng được khi đã bắt đầu</em>, bấm <em>Yes</em>, rồi hiện màn chờ: cắm cáp vào máy tính, cắm vào máy in, bật máy. Máy được nhận là cài tiếp tự động.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/06-cho-cam-usb.webp\" alt=\"Màn USB Connection của trình cài Canon hướng dẫn cắm cáp USB vào máy tính, vào máy in và bật máy, nút Skip ở dưới\" width=\"640\" height=\"736\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Màn chờ cắm USB. Bấm Skip ở đây là trình cài dừng, driver chưa vào Windows.</figcaption></figure><p>Khi cài thử trên máy không có máy in, bấm <em>Skip</em> ở màn này thì trình cài kết thúc và Windows <strong>chưa có driver nào</strong>. Chưa có máy mà muốn cài sẵn driver thì dùng kiểu Custom ở bước sau.</p>"
+        },
+        {
+          "h2": "Bước 6 — Kiểu Custom: chọn cổng hoặc tạo cổng IP, rồi Start",
+          "html": "<p>Chọn <em>Custom</em> → <em>Next</em>. Màn <em>Printer Information</em> hiện tên máy <strong>Canon LBP6230/6240</strong> và driver Ver. 21.46, ô <em>Port</em> đang để <em>Not Set</em>.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/07-custom-chon-cong.webp\" alt=\"Màn Printer Information của trình cài Canon, ô Port đang Not Set và nút Add Port\" width=\"640\" height=\"560\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Custom: ô Port chưa chọn. Cài qua mạng thì bấm Add Port để tạo cổng IP.</figcaption></figure><ul><li><strong>Cài qua mạng:</strong> bấm <em>Add Port</em>, tạo cổng theo địa chỉ IP của máy in.</li><li><strong>Cài sẵn driver khi chưa có máy:</strong> mở danh sách Port, tạm chọn một cổng có sẵn (bài này chọn COM1), cắm máy xong đổi cổng ở thẻ Ports như mục bên dưới.</li></ul><figure><img src=\"../../assets/img/driver/canon-6230dn/08-chon-cong-com1.webp\" alt=\"Danh sách cổng trong trình cài Canon gồm LPT1 đến LPT3, FILE, COM1 đến COM4, COM1 đang được chọn\" width=\"640\" height=\"560\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Danh sách cổng có LPT, FILE, COM. Chưa có máy thì tạm chọn một cổng.</figcaption></figure><p>Bấm <em>Next</em>, trình cài tóm tắt tên máy, driver và cổng. Kiểm tra lại rồi bấm <em>Start</em>; từ lúc này không huỷ được nữa. Cài xong, máy in hiện trong <em>Printers &amp; scanners</em> với tên <strong>Canon LBP6230/6240</strong>.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/09-bam-start.webp\" alt=\"Màn tóm tắt của trình cài Canon: Printer Canon LBP6230/6240, Driver Canon LBP6230/6240, Port COM1 và nút Start\" width=\"640\" height=\"560\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Màn cuối: kiểm tra tên máy và cổng rồi bấm Start.</figcaption></figure>"
+        },
+        {
+          "h2": "Bước 7 — Kiểm tra chế độ in 2 mặt, in thử, lặp lại cho từng máy tính",
+          "html": "<p>Mở <em>Printing Preferences</em> của Canon LBP6230/6240. Khổ giấy đã là <strong>A4</strong> sẵn, nhưng ô <em>1-sided/2-sided/Booklet Printing</em> để mặc định là <strong>2-sided Printing</strong>: mọi lệnh in sẽ ra 2 mặt. Văn phòng quen in 1 mặt thì đổi thành <em>1-sided Printing</em> rồi bấm <em>OK</em>.</p><figure><img src=\"../../assets/img/driver/canon-6230dn/10-mac-dinh-in-2-mat.webp\" alt=\"Cửa sổ Printing Preferences của Canon LBP6230/6240, Page Size A4 và 1-sided/2-sided/Booklet Printing đang để 2-sided Printing\" width=\"640\" height=\"531\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Mặc định của driver: khổ A4 và in 2 mặt.</figcaption></figure><p>Vào <em>Printer properties → Print Test Page</em>. Trang thử ra giấy là máy tính này đã xong.</p><p>Với các máy tính còn lại trong văn phòng, chạy lại <code>BootUp\\Setup.exe</code> và chọn cài qua mạng. <strong>Không chạy lại Network Setup Tool</strong> ở từng máy, vì máy in đã có cấu hình mạng rồi.</p><p>Trước khi kết thúc, làm luôn mục <em>giữ IP cố định</em> bên dưới. Bỏ qua bước này thì vài hôm sau, sau một lần cúp điện, các máy tính sẽ lần lượt báo Offline.</p>"
         }
       ],
       "sections": [
@@ -1506,14 +1514,18 @@
         },
         {
           "h2": "Máy in đã đổi IP: sửa cổng in thay vì cài lại",
-          "html": "<p>Không cần gỡ driver. Trên từng máy tính:</p><ol><li>Tìm IP hiện tại của máy in trong danh sách thiết bị trên router (hoặc in trang cấu hình mạng từ máy in theo sách hướng dẫn).</li><li><em>Printers &amp; scanners → Canon LBP6230 → Printer properties → Ports</em>.</li><li>Bấm <em>Add Port → Standard TCP/IP Port → New Port</em>, nhập địa chỉ IP mới, làm theo các bước tới khi xong.</li><li>Tick vào cổng vừa tạo, bỏ tick cổng cũ, bấm <em>Apply</em>, in thử.</li></ol><p>Sửa xong thì làm luôn việc giữ chỗ IP ở mục trên để lỗi không quay lại.</p>"
+          "html": "<p>Không cần gỡ driver. Trên từng máy tính:</p><ol><li>Tìm IP hiện tại của máy in trong danh sách thiết bị trên router (hoặc in trang cấu hình mạng từ máy in theo sách hướng dẫn).</li><li><em>Printers &amp; scanners → Canon LBP6230/6240 → Printer properties → Ports</em>.</li></ol><figure><img src=\"../../assets/img/driver/canon-6230dn/11-the-ports.webp\" alt=\"Thẻ Ports trong Properties của Canon LBP6230/6240, cổng COM1 đang được tick, nút Add Port\" width=\"640\" height=\"531\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Thẻ Ports: cổng đang dùng được tick, bấm Add Port để tạo cổng mới.</figcaption></figure><ol start=\"3\"><li>Bấm <em>Add Port</em>. Danh sách có <em>Canon MFNP Port</em> (cổng riêng gói driver Canon thêm vào), <em>Local Port</em> và <em>Standard TCP/IP Port</em>. Chọn <em>Standard TCP/IP Port → New Port</em>, nhập địa chỉ IP mới, làm theo các bước tới khi xong.</li><li>Tick vào cổng vừa tạo, bỏ tick cổng cũ, bấm <em>Apply</em>, in thử.</li></ol><figure><img src=\"../../assets/img/driver/canon-6230dn/12-standard-tcpip.webp\" alt=\"Hộp Printer Ports với các loại cổng Canon MFNP Port, Local Port, Standard TCP/IP Port và nút New Port\" width=\"640\" height=\"407\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Chọn Standard TCP/IP Port rồi New Port để nhập IP máy in.</figcaption></figure><p>Sửa xong thì làm luôn việc giữ chỗ IP ở mục trên để lỗi không quay lại.</p>"
+        },
+        {
+          "h2": "Gỡ driver LBP6230dn sạch khỏi Windows",
+          "html": "<p>Gói của Canon cài kèm một trình gỡ riêng. Dùng trình gỡ này thì gỡ được cả máy in lẫn gói driver trong một lần.</p><ol><li>Mở <em>Control Panel → Programs and Features</em> (hoặc <em>Settings → Apps</em>), tìm dòng <strong>Canon LBP6230 6240 Uninstaller</strong>, bấm đúp. Windows hỏi quyền quản trị, bấm <em>Yes</em>.</li></ol><figure><img src=\"../../assets/img/driver/canon-6230dn/13-go-trong-programs.webp\" alt=\"Danh sách Programs and Features có dòng Canon LBP6230 6240 Uninstaller của Canon Inc.\" width=\"640\" height=\"251\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trình gỡ nằm trong Programs and Features.</figcaption></figure><ol start=\"2\"><li>Cửa sổ <em>Delete Printer</em> hiện các máy dùng driver này. Chọn <strong>Canon LBP6230/6240</strong> → <em>Delete</em> → <em>Yes</em> để xác nhận xoá máy in.</li></ol><figure><img src=\"../../assets/img/driver/canon-6230dn/14-go-chon-delete.webp\" alt=\"Cửa sổ Delete Printer của Canon, dòng Canon LBP6230/6240 driver 21.46 đang được chọn và nút Delete\" width=\"640\" height=\"539\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Chọn máy in rồi bấm Delete.</figcaption></figure><ol start=\"3\"><li>Trình gỡ hỏi có xoá luôn gói driver không. Bấm <em>Yes</em> để Windows sạch hẳn, rồi <em>Exit</em>.</li></ol><figure><img src=\"../../assets/img/driver/canon-6230dn/15-xoa-ca-goi-driver.webp\" alt=\"Hộp Warning hỏi Do you want to delete the driver package of Canon LBP6230/6240 too với nút Yes\" width=\"640\" height=\"268\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Bấm Yes để xoá cả gói driver.</figcaption></figure><p>Khi gỡ thử theo đúng các bước trên, máy tính trở về như trước khi cài: không còn máy in, driver, gói driver hay mục nào trong danh sách ứng dụng.</p>"
         }
       ],
       "loiRows": [
         [
           "Cài qua mạng mà trình cài không dò thấy máy in",
           "Máy in chưa nhận mạng, hoặc máy tính ở mạng khách / mạng khác",
-          "Kiểm tra dây mạng và đèn cổng LAN; chạy Network Setup Tool; cho máy tính vào cùng mạng"
+          "Kiểm tra dây mạng và đèn cổng LAN; chạy Network Setup Tool trong gói; cho máy tính vào cùng mạng; tìm theo IP"
         ],
         [
           "In được vài hôm rồi tất cả máy báo Offline",
@@ -1524,6 +1536,16 @@
           "Hai máy in Canon trong văn phòng, lệnh in chạy sang máy kia",
           "Chọn nhầm máy lúc trình cài dò mạng",
           "Kiểm tra IP trong Printer properties → Ports, sửa về đúng IP của LBP6230dn"
+        ],
+        [
+          "In ra lúc nào cũng 2 mặt",
+          "Driver UFRII LT mặc định bật 2-sided Printing",
+          "Printing Preferences → 1-sided/2-sided/Booklet Printing → chọn 1-sided Printing"
+        ],
+        [
+          "Bấm Skip ở màn chờ USB, không thấy máy in",
+          "Trình cài dừng tại đó, driver chưa được cài",
+          "Chạy lại Setup.exe, cắm máy khi được hỏi, hoặc chọn kiểu Custom"
         ],
         [
           "Chạy file tải về không thấy cài gì",
@@ -1603,15 +1625,19 @@
         },
         {
           "q": "Driver LBP6230dn có chạy trên Windows 11 không?",
-          "a": "Có. Windows 11 nằm trong danh sách hệ điều hành của Canon cho gói này, cài bằng Setup.exe trong thư mục BootUp như bình thường."
+          "a": "Có. Windows 11 nằm trong danh sách hệ điều hành của Canon cho gói này; bài viết cài thử trên Windows 11 bằng Setup.exe trong thư mục BootUp."
         },
         {
           "q": "Vì sao máy in đang in được tự dưng báo Offline?",
           "a": "Lý do hay gặp nhất là máy in bị router cấp địa chỉ IP mới sau khi cúp điện, trong khi máy tính vẫn gửi vào IP cũ. Sửa cổng in về IP mới, rồi giữ chỗ IP cho máy in trên router."
         },
         {
+          "q": "Vì sao cài xong in ra 2 mặt?",
+          "a": "Driver UFRII LT của LBP6230 để mặc định 2-sided Printing. Vào Printing Preferences, đổi 1-sided/2-sided/Booklet Printing thành 1-sided Printing rồi bấm OK."
+        },
+        {
           "q": "Mỗi máy tính trong văn phòng có phải chạy Network Setup Tool không?",
-          "a": "Không. Network Setup Tool chỉ chạy một lần để thiết lập mạng cho máy in. Các máy tính sau chỉ cần chạy gói driver và chọn cài qua mạng."
+          "a": "Không. Network Setup Tool (có sẵn trong thư mục Network_Setting_Tool của gói driver) chỉ chạy một lần để thiết lập mạng cho máy in. Các máy tính sau chỉ cần chạy Setup.exe trong BootUp và chọn cài qua mạng."
         },
         {
           "q": "Có cần một máy tính luôn bật làm máy chủ in không?",
