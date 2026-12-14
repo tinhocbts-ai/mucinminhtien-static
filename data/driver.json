@@ -1673,227 +1673,6 @@
       "publish": "2026-12-14"
     },
     {
-      "slug": "ricoh-mp-6055",
-      "model": "Ricoh MP 5054, 5055, 6054, 6055",
-      "brand": "Ricoh",
-      "tag": "Máy photocopy Ricoh",
-      "crumb": "Driver Ricoh MP 6054, 6055",
-      "cardDesc": "Hai họ máy, hai trang driver: MP 4054/5054/6054 dùng PCL 6 bản 3.2.0.0, MP 4055/5055/6055 dùng bản 3.3.0.0. Cài qua IP cho cả văn phòng.",
-      "h1": "Driver Ricoh MP 5054, 5055, 6054, 6055: chọn đúng bản và cài qua mạng",
-      "title": "Driver Ricoh MP 6054, 6055: Chọn Đúng Bản, Cài Qua Mạng",
-      "desc": "Driver Ricoh MP 4054/5054/6054 và MP 4055/5055/6055: phân biệt hai họ máy, chọn PCL 6, PostScript hay Universal, cài qua IP, đặt User Code và Locked Print.",
-      "ogTitle": "Driver Ricoh MP 5054, 5055, 6054, 6055: chọn đúng bản và cài qua mạng",
-      "ogDesc": "Họ 6054 dùng PCL 6 bản 3.2.0.0, họ 6055 dùng bản 3.3.0.0; cài bằng cổng Standard TCP/IP, chọn PCL6/PS/Universal, khai User Code để lệnh in không bị huỷ.",
-      "answer": "Ricoh MP 4054/5054/6054 và MP 4055/5055/6055 là hai họ máy, mỗi họ một trang driver riêng: họ 6054 dùng PCL 6 Driver bản 3.2.0.0 (file z06701L16.exe), họ 6055 dùng PCL 6 Driver bản 3.3.0.0 (file z06725L16.exe). Văn phòng nên cài PCL 6 qua địa chỉ IP của máy bằng cổng Standard TCP/IP; nếu công ty có nhiều đời máy Ricoh thì dùng PCL6 Driver for Universal Print 4.46.0.0 cho tất cả.",
-      "apDung": "Áp dụng cho Ricoh MP 4054, 5054, 6054 và MP 4055, 5055, 6055 (bản SP) — hai họ máy, chung loại mực",
-      "totalTime": "PT20M",
-      "published": "2026-12-12",
-      "publish": "2026-12-16",
-      "ctaTitle": "Cài máy photocopy Ricoh cho cả văn phòng: từ xa hoặc tận nơi",
-      "official": [
-        [
-          "Ricoh — driver MP 4055/5055/6055",
-          "https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mp2595/mp2595en.htm"
-        ],
-        [
-          "Ricoh — driver MP 4054/5054/6054",
-          "https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp2554/mp2554en.htm"
-        ]
-      ],
-      "specs": [
-        [
-          "Phân biệt hai họ máy",
-          "Đọc số cuối trên tên máy: đuôi 54 (MP 4054, 5054, 6054) là họ cũ; đuôi 55 (MP 4055, 5055, 6055) là họ mới. Mỗi họ tải ở trang riêng của Ricoh"
-        ],
-        [
-          "Họ 4055/5055/6055 — PCL 6",
-          "PCL 6 Driver bản 3.3.0.0, ngày 11/04/2026, khoảng 56.758 KB, file z06725L16.exe"
-        ],
-        [
-          "Họ 4055/5055/6055 — PostScript",
-          "PostScript3 Driver bản 3.3.0.0, file z06809Lc.exe"
-        ],
-        [
-          "Họ 4054/5054/6054 — PCL 6",
-          "PCL 6 Driver bản 3.2.0.0, ngày 09/04/2026, khoảng 69.710 KB, file z06701L16.exe"
-        ],
-        [
-          "Họ 4054/5054/6054 — PostScript",
-          "PostScript3 Driver bản 3.2.0.0, file z06712Lc.exe"
-        ],
-        [
-          "Driver Universal",
-          "PCL6 / PS Driver for Universal Print bản 4.46.0.0 — cùng một file cho cả hai họ, và cho nhiều đời máy Ricoh khác"
-        ],
-        [
-          "Kết nối nên dùng",
-          "Mạng LAN, cài theo địa chỉ IP bằng cổng Standard TCP/IP"
-        ],
-        [
-          "Mực",
-          "Cả hai họ dùng mực Type MP 6054 (mã Ricoh 841999), khoảng 37.000 trang"
-        ]
-      ],
-      "specNote": "<p>Nhầm hay gặp nhất là cài driver họ 6054 cho máy 6055 hoặc ngược lại — tên rất giống nhau, có khi vẫn in được nhưng thiếu khay, thiếu tuỳ chọn hoàn thiện. Đọc kỹ hai số cuối trên mặt máy trước khi tải. Không chắc thì dùng bản Universal: chạy được cho cả hai họ.</p>",
-      "steps": [
-        {
-          "h2": "Bước 1 — In trang cấu hình để lấy địa chỉ IP của máy",
-          "html": "<p>Máy photocopy Ricoh trong văn phòng gần như luôn cắm dây mạng, nên cài theo IP là cách bền nhất. Trên màn hình máy vào <em>User Tools</em> (hoặc <em>Settings</em> trên màn hình cảm ứng) → <em>Printer Features</em> → <em>List/Test Print</em> → <em>Configuration Page</em>. Tên mục có thể lệch một chút tuỳ phiên bản giao diện.</p><p>Trên trang in ra, tìm phần <em>Interface / TCP/IP</em>, ghi lại <strong>IPv4 Address</strong>. Đồng thời đọc dòng tên máy và các tuỳ chọn đã lắp (khay giấy, bộ hoàn thiện, có hay không PostScript) — các thông tin này dùng ở bước sau.</p><p>Nên nhờ người quản lý mạng đặt IP cố định cho máy (hoặc đặt giữ IP trên router). IP đổi là cả văn phòng mất máy in cùng lúc.</p>"
-        },
-        {
-          "h2": "Bước 2 — Chọn PCL 6, PostScript hay Universal",
-          "html": "<ul><li><strong>PCL 6 Driver</strong> — lựa chọn mặc định cho văn phòng in Word, Excel, PDF. Họ 6055 tải <a href=\"https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mp2595/mp2595en.htm\" target=\"_blank\" rel=\"nofollow noopener\">trang driver MP 6055 của Ricoh</a> (bản 3.3.0.0), họ 6054 tải <a href=\"https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp2554/mp2554en.htm\" target=\"_blank\" rel=\"nofollow noopener\">trang driver MP 6054 của Ricoh</a> (bản 3.2.0.0).</li><li><strong>PostScript3 Driver</strong> — chỉ dùng khi trang cấu hình cho thấy máy đã lắp tuỳ chọn PostScript, thường cho phòng thiết kế cần màu và font chính xác. Máy chưa lắp PostScript mà cài bản PS thì lệnh in sẽ không ra hoặc ra trang lỗi.</li><li><strong>Driver for Universal Print 4.46.0.0</strong> — một driver chạy cho nhiều đời máy Ricoh. Tiện cho công ty có cả máy cũ máy mới, hoặc khi thay máy không phải cài lại cho từng nhân viên.</li></ul><p>Chọn đúng Windows 64-bit hoặc 32-bit trên trang Ricoh rồi mới tải.</p>"
-        },
-        {
-          "h2": "Bước 3 — Giải nén file driver tải về",
-          "html": "<p>File của Ricoh (ví dụ <code>z06725L16.exe</code>) là gói tự giải nén. Chạy nó, chọn thư mục giải nén dễ nhớ như <code>C:\\RicohDriver</code>. Trong thư mục đó có file <code>.inf</code> — bước sau sẽ trỏ vào đây.</p><p>Chỉ tải từ support.ricoh.com. Driver máy photocopy chạy với quyền quản trị trên mọi máy trong văn phòng, một file nhiễm mã độc là lây cả phòng.</p>"
-        },
-        {
-          "h2": "Bước 4 — Thêm máy in theo IP bằng cổng Standard TCP/IP",
-          "html": "<ol><li><em>Settings → Bluetooth &amp; devices → Printers &amp; scanners → Add device</em>, đợi hết vòng quay rồi bấm <em>Add manually</em>.</li><li>Chọn <em>Add a printer using an IP address or hostname</em>.</li><li><em>Device type</em> chọn <em>TCP/IP Device</em>, gõ địa chỉ IP ở bước 1, bỏ chọn tự dò driver nếu được hỏi.</li><li>Khi Windows hỏi driver, bấm <em>Have Disk → Browse</em>, trỏ vào thư mục đã giải nén, chọn file <code>.inf</code>, chọn đúng tên model trong danh sách.</li><li>Đặt tên dễ hiểu, ví dụ <code>Ricoh 6055 - Tang 2</code>, để nhân viên khỏi in nhầm máy.</li></ol><p>Không nên cài bằng cách để Windows tự dò máy qua WSD: cổng WSD hay mất kết nối sau khi máy photocopy khởi động lại.</p>"
-        },
-        {
-          "h2": "Bước 5 — Khai tuỳ chọn máy, User Code rồi in thử",
-          "html": "<p>Vào <em>Printer properties → Accessories</em> (hoặc tab tương tự), bấm cập nhật từ máy hoặc tick tay khay giấy, bộ hoàn thiện đúng như trang cấu hình. Không khai thì driver không cho chọn khay hoặc đóng ghim.</p><p>Nếu máy photocopy đặt mã người dùng (User Code), mở <em>Printing preferences</em>, tìm mục <em>User Code</em> (thường nằm ở phần thiết lập lệnh in) và gõ mã được cấp. Thiếu mã thì máy vẫn nhận lệnh rồi <strong>tự huỷ, không in ra gì</strong> — đây là lỗi hay bị tưởng là driver hỏng.</p><p>Cuối cùng in thử một trang từ Word. Ra giấy là xong một máy; làm lần lượt cho các máy còn lại trong văn phòng.</p>"
-        }
-      ],
-      "sections": [
-        {
-          "h2": "User Code và Locked Print: vì sao lệnh in gửi đi mà máy không in",
-          "html": "<p>Máy photocopy Ricoh ở công ty thường được bật quản lý người dùng để đếm bản in theo phòng ban. Khi đó:</p><ul><li><strong>User Code</strong>: mỗi máy tính phải khai mã trong <em>Printing preferences</em>. Lệnh in không có mã hoặc sai mã sẽ bị máy bỏ đi. Hỏi người quản lý máy để lấy mã của phòng mình.</li><li><strong>Locked Print</strong> (in bảo mật): trong <em>Printing preferences</em> chọn kiểu lệnh <em>Locked Print</em>, đặt mật khẩu. Lệnh in nằm chờ trong máy, người in tới máy, vào mục lệnh in đang chờ, gõ mật khẩu mới ra giấy. Hợp cho bảng lương, hợp đồng.</li></ul><p>Muốn cả văn phòng dùng chung một thiết lập, cài và khai User Code một lần trên máy chủ in (Windows Server) rồi chia sẻ máy in cho mọi người; nếu không có máy chủ thì phải khai trên từng máy tính.</p>"
-        },
-        {
-          "h2": "Cài cho cả văn phòng nhiều đời máy Ricoh",
-          "html": "<p>Công ty đang có máy đời cũ như MP 5002 và thêm máy MP 6055 thì không nhất thiết cài hai driver khác nhau cho mỗi nhân viên. <strong>PCL6 Driver for Universal Print 4.46.0.0</strong> là cùng một file trên trang của các đời máy này, cài một lần rồi thêm từng máy theo IP.</p><p>Đánh đổi: bản Universal đôi khi không hiện đủ tuỳ chọn riêng của từng model bằng driver riêng. Phòng cần đóng ghim, đục lỗ, chọn khay phụ thường xuyên thì dùng driver riêng (bản 3.3.0.0 hoặc 3.2.0.0) cho máy đó.</p><p>Thay máy mới cùng IP cũ thì chỉ cần đổi driver trên cổng đang có, nhân viên không phải thêm máy in lại.</p>"
-        }
-      ],
-      "loiRows": [
-        [
-          "Gửi lệnh in, máy photocopy không ra giấy, không báo lỗi",
-          "Máy bật User Code mà driver chưa khai mã",
-          "Printing preferences → khai User Code được cấp"
-        ],
-        [
-          "Lệnh in ra toàn ký tự lạ hoặc trang báo lỗi PostScript",
-          "Cài bản PS cho máy chưa lắp tuỳ chọn PostScript",
-          "Gỡ, cài lại bản PCL 6"
-        ],
-        [
-          "Cả văn phòng đột nhiên không in được",
-          "Máy photocopy đổi IP sau khi mất điện hoặc đổi router",
-          "In lại trang cấu hình, sửa IP ở Printer properties → Ports, đặt IP cố định"
-        ],
-        [
-          "Driver không cho chọn khay giấy hoặc đóng ghim",
-          "Chưa khai tuỳ chọn đã lắp trong Accessories",
-          "Printer properties → khai đúng khay, bộ hoàn thiện"
-        ],
-        [
-          "In Locked Print mà không thấy lệnh trên máy",
-          "Chưa vào đúng mục lệnh in chờ, hoặc lệnh hết hạn",
-          "Trên máy vào mục lệnh in đang chờ, chọn tên mình, gõ mật khẩu"
-        ],
-        [
-          "Máy in hay mất kết nối sau khi máy photocopy khởi động lại",
-          "Đang cài qua cổng WSD",
-          "Xoá máy, thêm lại bằng cổng Standard TCP/IP theo IP"
-        ],
-        [
-          "Cài driver họ 6054 cho máy 6055, in được nhưng thiếu tính năng",
-          "Nhầm hai họ máy tên gần giống",
-          "Đọc hai số cuối tên máy, tải đúng trang hoặc dùng bản Universal"
-        ]
-      ],
-      "mucNote": "<p>Ricoh MP 4054/5054/6054 và MP 4055/5055/6055 dùng chung mực <strong>Type MP 6054</strong> (mã Ricoh 841999), khoảng 37.000 trang mỗi ống. Đọc mã trên ống mực đang lắp trước khi đặt, và báo tên máy cùng số trang đang chạy khi hỏi giá để được tư vấn đúng loại. Xem thêm <a href=\"../../muc-in/\">danh mục mực in</a> hoặc <a href=\"../../tra-hop-muc/\">tra mực theo model</a>.</p>",
-      "mucRows": [
-        [
-          "Mực Type MP 6054 (841999)",
-          "MP 4054, 5054, 6054, 4055, 5055, 6055",
-          "Khoảng 37.000 trang mỗi ống; đọc mã trên ống cũ trước khi mua"
-        ],
-        [
-          "Gạt mực, trống, bộ phận hao mòn",
-          "Khi bản copy có vệt, mờ hoặc bẩn nền",
-          "Báo tên máy và số đếm hiện tại để lấy đúng mã"
-        ],
-        [
-          "Bộ phận kéo giấy",
-          "Khi máy kéo nhiều tờ hoặc báo kẹt ở khay",
-          "Đọc mã trên linh kiện cũ, thay theo cặp"
-        ]
-      ],
-      "loiBai": [
-        [
-          "../../huong-dan/may-in-bi-soc-den-doc/",
-          "Máy in, máy photocopy bị sọc đen dọc",
-          "gạt mực hoặc trống tới hạn"
-        ],
-        [
-          "../../huong-dan/may-in-ra-giay-trang/",
-          "Máy in ra giấy trắng",
-          "hết mực hoặc lỗi cấp mực"
-        ],
-        [
-          "../../huong-dan/may-in-bi-lem-muc/",
-          "Máy in bị lem mực, bẩn nền",
-          "cụm sấy hoặc mực không hợp"
-        ],
-        [
-          "../../huong-dan/may-in-khong-keo-giay/",
-          "Máy in không kéo giấy",
-          "lô kéo giấy mòn hoặc khay đặt lệch"
-        ]
-      ],
-      "faqs": [
-        {
-          "q": "Ricoh MP 6054 và MP 6055 có dùng chung driver không?",
-          "a": "Không chung driver riêng: họ 4054/5054/6054 dùng PCL 6 Driver bản 3.2.0.0, họ 4055/5055/6055 dùng bản 3.3.0.0, mỗi họ một trang tải trên Ricoh. Hai họ chỉ dùng chung bản Universal Print 4.46.0.0 và dùng chung mực Type MP 6054."
-        },
-        {
-          "q": "Nên cài PCL 6 hay PostScript cho máy Ricoh?",
-          "a": "Văn phòng in Word, Excel, PDF thì cài PCL 6. Chỉ cài PostScript khi trang cấu hình cho thấy máy đã lắp tuỳ chọn PostScript và có nhu cầu in thiết kế; máy không có PostScript mà cài bản PS sẽ in lỗi."
-        },
-        {
-          "q": "Lấy địa chỉ IP của máy photocopy Ricoh ở đâu?",
-          "a": "In trang cấu hình (Configuration Page) từ menu Printer Features → List/Test Print trên máy, đọc dòng IPv4 Address. Nên đặt IP cố định để cả văn phòng không mất máy in khi máy khởi động lại."
-        },
-        {
-          "q": "Vì sao gửi lệnh in mà máy Ricoh không in, cũng không báo lỗi?",
-          "a": "Thường do máy đang bật User Code mà máy tính chưa khai mã trong Printing preferences, nên máy nhận lệnh rồi tự huỷ. Hỏi người quản lý máy để lấy mã và khai vào driver."
-        },
-        {
-          "q": "Driver Universal của Ricoh có lợi gì?",
-          "a": "Một driver dùng cho nhiều đời máy Ricoh, tiện cho văn phòng có cả máy cũ và mới hoặc hay thay máy. Bù lại có thể thiếu vài tuỳ chọn riêng của từng model so với driver riêng."
-        },
-        {
-          "q": "Locked Print dùng thế nào?",
-          "a": "Trong Printing preferences chọn kiểu lệnh Locked Print và đặt mật khẩu. Lệnh in nằm chờ trong máy photocopy, người in tới máy vào mục lệnh in chờ, gõ mật khẩu mới ra giấy."
-        }
-      ],
-      "related": [
-        [
-          "../../huong-dan/cach-cai-dat-may-in/",
-          "Cách cài đặt máy in: USB, Wi-Fi và mạng LAN"
-        ],
-        [
-          "../../huong-dan/may-tinh-khong-nhan-may-in/",
-          "Máy tính không nhận máy in: các bước kiểm tra"
-        ],
-        [
-          "../../huong-dan/may-in-khong-in-duoc/",
-          "Máy in không in được, báo Offline"
-        ],
-        [
-          "../../muc-in/",
-          "Danh mục mực in theo hãng"
-        ],
-        [
-          "../../bang-gia/",
-          "Bảng giá mực in và linh kiện"
-        ]
-      ]
-    },
-    {
       "slug": "hp-4003dn",
       "model": "HP LaserJet Pro 4003dn",
       "brand": "HP",
@@ -2118,7 +1897,7 @@
           "Các mã hộp mực in laser thông dụng"
         ]
       ],
-      "publish": "2026-12-18"
+      "publish": "2027-01-01"
     },
     {
       "slug": "epson-l805",
@@ -2136,7 +1915,7 @@
       "apDung": "Áp dụng cho Epson L805 (máy in phun 6 màu, mực T673, kết nối USB và Wi-Fi)",
       "totalTime": "PT20M",
       "published": "2026-12-14",
-      "publish": "2026-12-20",
+      "publish": "2026-12-26",
       "ctaTitle": "Cài driver Epson L805 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2367,7 +2146,7 @@
       "apDung": "Áp dụng cho Epson L1210 (máy in phun 4 màu, mực 003, kết nối USB)",
       "totalTime": "PT15M",
       "published": "2026-12-15",
-      "publish": "2026-12-22",
+      "publish": "2026-12-28",
       "ctaTitle": "Cài driver Epson L1210 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2802,7 +2581,7 @@
           "Tra hộp mực theo model máy in"
         ]
       ],
-      "publish": "2026-12-24"
+      "publish": "2026-12-22"
     },
     {
       "slug": "hp-m402dn",
@@ -3020,7 +2799,7 @@
           "Cách reset máy in HP về mặc định"
         ]
       ],
-      "publish": "2026-12-26"
+      "publish": "2026-12-16"
     },
     {
       "slug": "brother-2366dw",
@@ -3038,7 +2817,7 @@
       "apDung": "Áp dụng cho Brother HL-L2366DW (máy in laser trắng đen, in 2 mặt, USB, Wi-Fi và Wi-Fi Direct)",
       "totalTime": "PT20M",
       "published": "2026-12-18",
-      "publish": "2026-12-28",
+      "publish": "2026-12-24",
       "ctaTitle": "Cài driver Brother HL-L2366DW giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -3691,229 +3470,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2027-01-01"
-    },
-    {
-      "slug": "ricoh-mp-5002",
-      "model": "Ricoh MP 4002, 5002",
-      "brand": "Ricoh",
-      "tag": "Máy photocopy Ricoh",
-      "crumb": "Driver Ricoh MP 5002",
-      "cardDesc": "PCL 6 bản 1.10.0.0 cho Windows 11 64-bit, PostScript3 hay Universal 4.46.0.0, cài theo IP cho cả văn phòng và khai User Code.",
-      "h1": "Driver Ricoh MP 4002, 5002: chọn bản cho Windows 11 và cài qua IP",
-      "title": "Driver Ricoh MP 5002: Chọn Bản Cho Win 11, Cài Qua IP",
-      "desc": "Driver Ricoh Aficio MP 4002, 5002 cho Windows 11 và 10: chọn PCL 6, PostScript3 hay Universal, cài theo địa chỉ IP cho cả văn phòng, khai User Code đúng chỗ.",
-      "ogTitle": "Driver Ricoh MP 4002, 5002: chọn bản cho Windows 11 và cài qua IP",
-      "ogDesc": "PCL 6 Driver 1.10.0.0 (z05749L13.exe), Universal 4.46.0.0, PostScript3 1.8.0.0; cài bằng cổng Standard TCP/IP, khai User Code, bảng lỗi hay gặp.",
-      "answer": "Ricoh Aficio MP 4002 và MP 5002 (kể cả bản SP) dùng chung trang driver; cho Windows 11 64-bit, Ricoh có PCL 6 Driver bản 1.10.0.0 (13/11/2025, file z05749L13.exe, khoảng 14.588 KB). Văn phòng nên cài PCL 6 theo địa chỉ IP bằng cổng Standard TCP/IP; có nhiều đời máy Ricoh thì dùng PCL6 Driver for Universal Print 4.46.0.0.",
-      "apDung": "Áp dụng cho Ricoh Aficio MP 4002, MP 5002 và các bản SP — dùng chung một trang driver",
-      "totalTime": "PT20M",
-      "published": "2026-12-21",
-      "publish": "2027-01-03",
-      "ctaTitle": "Cài máy photocopy Ricoh cho cả văn phòng: từ xa hoặc tận nơi",
-      "official": [
-        [
-          "Ricoh — driver MP 4002/5002",
-          "https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp42/mp42en.htm"
-        ],
-        [
-          "Ricoh — trang driver bản tiếng Việt",
-          "https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp42/mp42vn.htm"
-        ]
-      ],
-      "specs": [
-        [
-          "PCL 6 cho Windows 11 64-bit",
-          "PCL 6 Driver bản 1.10.0.0, ngày 13/11/2025, khoảng 14.588 KB, file z05749L13.exe"
-        ],
-        [
-          "Universal PCL 6",
-          "PCL6 Driver for Universal Print bản 4.46.0.0, khoảng 34.548 KB, file z07510L24.exe"
-        ],
-        [
-          "PostScript3",
-          "PostScript3 Driver bản 1.8.0.0, file z05804L9.exe — chỉ cho máy đã lắp tuỳ chọn PostScript"
-        ],
-        [
-          "Universal PostScript",
-          "PS Driver for Universal Print bản 4.46.0.0, file z07513L24.exe"
-        ],
-        [
-          "Windows 32-bit",
-          "Trang Ricoh có mục riêng cho Windows 32-bit — chọn đúng mục, tên file khác bản 64-bit"
-        ],
-        [
-          "Model áp dụng",
-          "MP 4002, MP 5002 và bản SP dùng chung trang driver"
-        ],
-        [
-          "Mực",
-          "Đọc mã in trên ống mực đang lắp trong máy, hoặc gọi báo tên máy để được tra đúng mã"
-        ]
-      ],
-      "specNote": "<p>MP 4002/5002 là đời máy đã chạy nhiều năm trong văn phòng, nên chuyện hay gặp là <strong>máy tính mới cài Windows 11 không in được tới máy cũ</strong>. Ricoh vẫn có bản PCL 6 1.10.0.0 và bản Universal 4.46.0.0 cho Windows 11 64-bit, nên không cần dùng driver cũ trên đĩa đi kèm máy.</p>",
-      "steps": [
-        {
-          "h2": "Bước 1 — In trang cấu hình, ghi lại IP và tuỳ chọn đã lắp",
-          "html": "<p>Trên bảng điều khiển máy, bấm <em>User Tools/Counter</em> → <em>Printer Features</em> → <em>List/Test Print</em> → <em>Configuration Page</em>. Tên mục có thể lệch một chút tuỳ phiên bản máy.</p><p>Trên trang in ra, ghi lại <strong>IPv4 Address</strong> ở phần <em>Interface / TCP/IP</em>, và xem máy có lắp tuỳ chọn PostScript, khay phụ, bộ hoàn thiện hay không.</p><p>Máy cũ hay bị cấp IP động và đổi IP sau khi mất điện. Nên đặt IP cố định cho máy hoặc giữ IP trên router.</p>"
-        },
-        {
-          "h2": "Bước 2 — Chọn bản driver trên trang Ricoh",
-          "html": "<p>Vào <a href=\"https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp42/mp42en.htm\" target=\"_blank\" rel=\"nofollow noopener\">trang driver MP 4002/5002 của Ricoh</a> (hoặc <a href=\"https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp42/mp42vn.htm\" target=\"_blank\" rel=\"nofollow noopener\">bản tiếng Việt</a>), chọn Windows 11 64-bit, Windows 10 hoặc mục 32-bit cho đúng máy tính:</p><ul><li><strong>PCL 6 Driver 1.10.0.0</strong> (z05749L13.exe) — dùng cho văn phòng in tài liệu thông thường.</li><li><strong>PCL6 Driver for Universal Print 4.46.0.0</strong> (z07510L24.exe) — dùng khi văn phòng có nhiều đời máy Ricoh, hoặc sắp thay máy mới.</li><li><strong>PostScript3 1.8.0.0</strong> hoặc <strong>PS Universal 4.46.0.0</strong> — chỉ khi trang cấu hình cho thấy máy đã có PostScript.</li></ul>"
-        },
-        {
-          "h2": "Bước 3 — Giải nén gói driver",
-          "html": "<p>File <code>z05749L13.exe</code> là gói tự giải nén. Chạy nó, chọn thư mục dễ nhớ như <code>C:\\RicohMP5002</code>. Trong thư mục có file <code>.inf</code> để dùng ở bước sau.</p><p>Không dùng driver trên đĩa đi kèm máy hoặc tải từ trang chia sẻ file: bản cũ trên đĩa thường không có cho Windows 11, còn file trôi nổi có thể chứa mã độc.</p>"
-        },
-        {
-          "h2": "Bước 4 — Thêm máy photocopy theo IP",
-          "html": "<ol><li><em>Settings → Bluetooth &amp; devices → Printers &amp; scanners → Add device</em>, đợi hết vòng quay rồi bấm <em>Add manually</em>.</li><li>Chọn <em>Add a printer using an IP address or hostname</em>, <em>Device type</em> chọn <em>TCP/IP Device</em>, gõ IP ở bước 1.</li><li>Khi được hỏi driver, bấm <em>Have Disk → Browse</em>, trỏ vào thư mục đã giải nén, chọn file <code>.inf</code>, chọn đúng tên MP 4002 hoặc MP 5002.</li><li>Đặt tên rõ ràng, ví dụ <code>Ricoh 5002 - Ke toan</code>.</li></ol><p>Tránh để Windows tự dò qua WSD: cổng WSD hay mất kết nối với máy photocopy đời cũ.</p>"
-        },
-        {
-          "h2": "Bước 5 — Khai tuỳ chọn, User Code và in thử",
-          "html": "<p>Trong <em>Printer properties</em>, khai khay giấy và bộ hoàn thiện đúng như trang cấu hình để driver cho chọn khay, đóng ghim.</p><p>Nếu máy đặt mã người dùng, mở <em>Printing preferences</em>, tìm mục <em>User Code</em> và gõ mã được cấp. Thiếu mã thì máy nhận lệnh rồi tự huỷ, không in ra gì.</p><p>In thử một trang từ Word rồi lặp lại cho từng máy tính trong văn phòng.</p>"
-        }
-      ],
-      "sections": [
-        {
-          "h2": "Máy tính Windows 11 mới không in được tới MP 5002 cũ",
-          "html": "<p>Văn phòng thay máy tính mới cài Windows 11, các máy cũ in bình thường, riêng máy mới không in được. Thường là một trong ba lý do:</p><ul><li><strong>Dùng lại driver cũ</strong> chép từ máy khác hoặc từ đĩa — bản cũ không hợp Windows 11 64-bit. Tải bản PCL 6 1.10.0.0 hoặc Universal 4.46.0.0 từ trang Ricoh.</li><li><strong>Windows tự gắn driver chung</strong> khi dò thấy máy trên mạng. Xoá máy in đó, thêm lại theo IP như Bước 4 và trỏ Have Disk vào driver Ricoh.</li><li><strong>Chưa khai User Code</strong> trên máy mới, trong khi các máy cũ đã khai từ lâu nên không ai nhớ. Hỏi người quản lý máy để lấy mã.</li></ul>"
-        },
-        {
-          "h2": "Locked Print và in chung cho cả văn phòng",
-          "html": "<p>Với tài liệu nhạy cảm, chọn kiểu lệnh <em>Locked Print</em> trong <em>Printing preferences</em> và đặt mật khẩu. Lệnh nằm chờ trong máy, người in tới máy, vào mục lệnh in đang chờ, gõ mật khẩu mới ra giấy.</p><p>Văn phòng có máy chủ Windows Server: cài driver và khai User Code một lần trên máy chủ, chia sẻ máy in cho mọi người. Không có máy chủ thì cài lần lượt từng máy tính theo các bước trên. Nếu sắp thay MP 5002 bằng đời mới, cài sẵn bản Universal 4.46.0.0 thì khi đổi máy chỉ cần sửa IP, nhân viên không phải cài lại driver.</p>"
-        }
-      ],
-      "loiRows": [
-        [
-          "Gửi lệnh in, máy không ra giấy, không báo lỗi",
-          "Máy bật User Code mà máy tính chưa khai",
-          "Printing preferences → khai User Code được cấp"
-        ],
-        [
-          "Máy tính Windows 11 cài driver cũ báo lỗi",
-          "Dùng driver trên đĩa hoặc bản cũ",
-          "Tải PCL 6 1.10.0.0 hoặc Universal 4.46.0.0 từ trang Ricoh"
-        ],
-        [
-          "Cả phòng mất máy in sau khi cúp điện",
-          "Máy photocopy nhận IP mới",
-          "In lại trang cấu hình, sửa IP ở Printer properties → Ports, đặt IP cố định"
-        ],
-        [
-          "In ra trang lỗi PostScript hoặc ký tự lạ",
-          "Cài bản PS cho máy không có PostScript",
-          "Gỡ, cài lại bản PCL 6"
-        ],
-        [
-          "Driver không cho chọn khay phụ, đóng ghim",
-          "Chưa khai tuỳ chọn đã lắp",
-          "Printer properties → khai đúng khay và bộ hoàn thiện"
-        ],
-        [
-          "Máy in chập chờn kết nối",
-          "Cài qua cổng WSD",
-          "Xoá máy, thêm lại theo IP bằng cổng Standard TCP/IP"
-        ],
-        [
-          "Tải nhầm file 32-bit cho Windows 64-bit",
-          "Chọn sai mục trên trang Ricoh",
-          "Xem System type trong Settings → About, tải lại đúng mục"
-        ]
-      ],
-      "mucNote": "<p>Mã mực của MP 4002/5002 nên đọc trực tiếp trên ống mực đang lắp trong máy, hoặc gọi báo tên máy để được tra đúng mã trước khi đặt. Với phần hao mòn, cửa hàng có <a href=\"../../san-pham/gat-muc-ricoh-mp-40005000-mp40025002/\">gạt mực Ricoh MP 4000/5000, MP 4002/5002</a> — thay khi bản copy có vệt dọc hoặc bẩn nền. Xem thêm <a href=\"../../bang-gia/\">bảng giá</a>.</p>",
-      "mucRows": [
-        [
-          "Ống mực MP 4002/5002",
-          "Ricoh MP 4002, 5002 và bản SP",
-          "Đọc mã in trên ống cũ hoặc gọi báo tên máy để tra đúng mã"
-        ],
-        [
-          "Gạt mực Ricoh MP 4000/5000, MP 4002/5002",
-          "Khi bản copy có vệt dọc, bẩn nền",
-          "Dùng chung cho MP 4000, 5000, 4002, 5002"
-        ],
-        [
-          "Trống và bộ phận hao mòn khác",
-          "Khi bản copy mờ, có vệt lặp",
-          "Báo tên máy và số đếm hiện tại để lấy đúng mã"
-        ],
-        [
-          "Bộ phận kéo giấy",
-          "Khi máy kéo nhiều tờ hoặc kẹt ở khay",
-          "Đọc mã trên linh kiện cũ, thay theo cặp"
-        ]
-      ],
-      "loiBai": [
-        [
-          "../../huong-dan/may-in-bi-soc-den-doc/",
-          "Máy in, máy photocopy bị sọc đen dọc",
-          "gạt mực hoặc trống tới hạn"
-        ],
-        [
-          "../../huong-dan/may-in-bi-lem-muc/",
-          "Máy in bị lem mực, bẩn nền",
-          "gạt mực mòn hoặc cụm sấy"
-        ],
-        [
-          "../../huong-dan/may-in-ra-giay-trang/",
-          "Máy in ra giấy trắng",
-          "hết mực hoặc lỗi cấp mực"
-        ],
-        [
-          "../../huong-dan/may-in-khong-keo-giay/",
-          "Máy in không kéo giấy",
-          "lô kéo giấy mòn hoặc khay lệch"
-        ]
-      ],
-      "faqs": [
-        {
-          "q": "Ricoh MP 5002 có driver cho Windows 11 không?",
-          "a": "Có. Trang Ricoh có PCL 6 Driver bản 1.10.0.0 (13/11/2025, file z05749L13.exe) và PCL6 Driver for Universal Print 4.46.0.0 cho Windows 11 64-bit."
-        },
-        {
-          "q": "MP 4002 và MP 5002 có dùng chung driver không?",
-          "a": "Có. MP 4002, MP 5002 và các bản SP dùng chung một trang driver của Ricoh; khi cài bằng Have Disk chỉ cần chọn đúng tên model trong danh sách."
-        },
-        {
-          "q": "Nên cài PCL 6 hay Universal cho MP 5002?",
-          "a": "Chỉ có máy MP 4002/5002 thì PCL 6 1.10.0.0 là đủ. Văn phòng có nhiều đời máy Ricoh hoặc sắp thay máy thì dùng bản Universal 4.46.0.0 để đổi máy không phải cài lại driver."
-        },
-        {
-          "q": "Lấy IP của máy photocopy Ricoh MP 5002 thế nào?",
-          "a": "Bấm User Tools/Counter → Printer Features → List/Test Print → Configuration Page, đọc dòng IPv4 Address trên trang in ra."
-        },
-        {
-          "q": "Vì sao máy tính mới gửi lệnh in mà MP 5002 không in?",
-          "a": "Thường do máy photocopy bật User Code mà máy tính mới chưa khai mã trong Printing preferences, hoặc đang dùng driver cũ không hợp Windows 11. Khai mã và cài driver mới từ trang Ricoh."
-        },
-        {
-          "q": "MP 5002 dùng mực gì?",
-          "a": "Đọc mã in trên ống mực đang lắp trong máy, hoặc gọi báo tên máy để được tra đúng mã trước khi mua."
-        }
-      ],
-      "related": [
-        [
-          "../../san-pham/gat-muc-ricoh-mp-40005000-mp40025002/",
-          "Gạt mực Ricoh MP 4000/5000, MP 4002/5002"
-        ],
-        [
-          "../../huong-dan/cach-cai-dat-may-in/",
-          "Cách cài đặt máy in: USB, Wi-Fi và mạng LAN"
-        ],
-        [
-          "../../huong-dan/may-tinh-khong-nhan-may-in/",
-          "Máy tính không nhận máy in: các bước kiểm tra"
-        ],
-        [
-          "../../huong-dan/may-in-khong-in-duoc/",
-          "Máy in không in được, báo Offline"
-        ],
-        [
-          "../../bang-gia/",
-          "Bảng giá mực in và linh kiện"
-        ]
-      ]
+      "publish": "2026-12-18"
     },
     {
       "slug": "canon-6000",
@@ -4144,7 +3701,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2027-01-05"
+      "publish": "2026-12-20"
     }
   ]
 }
