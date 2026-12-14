@@ -2589,13 +2589,13 @@
       "brand": "HP",
       "tag": "Máy in HP",
       "crumb": "Driver HP M402dn",
-      "cardDesc": "Gói PCL 6 V3 Full Solution 75,6 MB cho dòng M402–M403, cách cài trên Windows 11 khi HP chỉ liệt kê tới Windows 10, và driver PCL6 cơ bản cho Have Disk.",
+      "cardDesc": "Gói Full Solution 75,6 MB cho dòng M402–M403, ảnh cài thật trên Windows 11, cách cài khi bộ cài HP kẹt ở bước cắm máy, đổi khổ A4 và gỡ sạch.",
       "h1": "Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10",
       "title": "Driver HP M402dn: Tải Bản Full Và Cài Trên Windows 11, 10",
-      "desc": "Tải driver HP LaserJet Pro M402dn, M402n, M402d, M402dw từ trang HP, cách cài trên Windows 11 khi HP chỉ liệt kê tới Windows 10, kèm bảng lỗi và mã hộp mực 26A.",
+      "desc": "Tải driver HP LaserJet Pro M402dn, M402n, M402d, M402dw từ trang HP, ảnh cài thật trên Windows 11, cách cài khi bộ cài không nhận máy, đổi khổ A4 và gỡ sạch.",
       "ogTitle": "Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10",
-      "ogDesc": "Gói PCL 6 V3 Full Solution 16.0.19134.668 (75,6 MB) liệt kê tới Windows 10; cài trên Windows 11 bằng gói Win 10 64-bit, driver PCL6 cơ bản hoặc Universal Print Driver.",
-      "answer": "Dòng HP LaserJet Pro M402–M403 có gói \"M402d, M402dw, M403d, M403dw PCL 6 V3 Full Solution\" phiên bản 16.0.19134.668, file HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe, dung lượng 75,6 MB. HP chỉ liệt kê Windows 10, 8 và 8.1 (32/64-bit), không có Windows 11; trên Windows 11 dùng gói Windows 10 64-bit, hoặc cài driver PCL6 cơ bản bằng Have Disk, hoặc HP Universal Print Driver.",
+      "ogDesc": "Gói Full Solution 16.0.19134.668 (75,6 MB) chạy được trên Windows 11; bộ cài kẹt ở bước cắm máy thì bung gói, thêm máy bằng IP + Have Disk; driver mặc định khổ Letter, phải đổi A4.",
+      "answer": "Dòng HP LaserJet Pro M402–M403 dùng gói Full Solution phiên bản 16.0.19134.668, file HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe, 75,6 MB. Tên gói không ghi M402dn, nhưng driver bên trong mang tên chung \"HP LaserJet Pro M402-M403 PCL 6\", dùng cho cả M402dn, M402n, M402d, M402dw. Bộ cài của HP chỉ chạy hết khi dò thấy máy in; chưa có máy hoặc bộ cài không nhận máy thì bung file .exe ra thư mục, vào Add Printer thêm máy bằng địa chỉ IP rồi bấm Have Disk, chọn file hpdo542a_x64.inf.",
       "apDung": "Áp dụng cho HP LaserJet Pro M402dn, M402n, M402d, M402dw — dòng M402–M403 trên cùng một trang hỗ trợ của HP",
       "totalTime": "PT20M",
       "published": "2026-12-17",
@@ -2608,7 +2608,7 @@
       ],
       "specs": [
         [
-          "Tên gói đầy đủ",
+          "Tên gói trên trang HP",
           "M402d, M402dw, M403d, M403dw PCL 6 V3 Full Solution"
         ],
         [
@@ -2620,23 +2620,27 @@
           "04/03/2021"
         ],
         [
+          "Chữ ký số của file",
+          "HP Inc. (hợp lệ)"
+        ],
+        [
+          "Tên driver sau khi cài",
+          "HP LaserJet Pro M402-M403 PCL 6 — file hpdo542a_x64.inf, phiên bản 8.0.1329.6488"
+        ],
+        [
           "Hệ điều hành hãng liệt kê",
           "Windows 10, 8, 8.1 (32-bit và 64-bit)"
         ],
         [
           "Windows 11",
-          "Không có trong danh sách của HP — xem mục cài trên Windows 11 bên dưới"
-        ],
-        [
-          "Driver cơ bản",
-          "PCL6 V4 (9,5 MB) và PCL6 V3 (11,1 MB), phiên bản 8.00.1329.6488, ngày 05/04/2021"
+          "HP không liệt kê, nhưng bộ cài chạy bình thường trên máy thử Windows 11 64-bit"
         ],
         [
           "Hộp mực",
           "HP 26A (CF226A)"
         ]
       ],
-      "specNote": "<p>Tên gói của HP ghi M402d, M402dw, M403d, M403dw nhưng nằm trên trang hỗ trợ chung của dòng M402–M403. Khi tải, <strong>chọn đúng tên máy và hệ điều hành trên trang HP</strong>; nếu trang đưa ra gói khác cho đúng model của bạn thì ưu tiên gói đó. Và đừng nghĩ “không có Windows 11 là máy hết dùng được” — có ba cách cài, trình bày ở mục riêng bên dưới.</p>",
+      "specNote": "<p>Tên gói của HP ghi M402d, M402dw, M403d, M403dw, không có M402dn. Chúng tôi đã bung gói ra xem: file driver <code>hpdo542a_x64.inf</code> chỉ có một tên máy là <strong>HP LaserJet Pro M402-M403 PCL 6</strong>, dùng chung cho cả dòng. Nên M402dn, M402n cứ tải đúng gói này.</p>",
       "steps": [
         {
           "h2": "Bước 1 — Đọc đúng tên máy và kiểm tra Windows",
@@ -2644,56 +2648,73 @@
         },
         {
           "h2": "Bước 2 — Tải gói Full Solution từ trang HP",
-          "html": "<p>Vào <a href=\"https://support.hp.com/us-en/drivers/hp-laserjet-pro-m402-m403-series/7458626\" target=\"_blank\" rel=\"nofollow noopener\">trang driver dòng HP LaserJet Pro M402–M403</a>, chọn đúng hệ điều hành. Máy Windows 11 thì chọn Windows 10 64-bit để trang hiện gói.</p><ul><li>File gói đầy đủ: <code>HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe</code>, 75,6 MB, phiên bản 16.0.19134.668.</li><li>Cùng trang có hai driver cơ bản PCL6 V4 (9,5 MB) và V3 (11,1 MB) — để dành cho cách cài tay.</li><li>Chỉ tải từ trang HP. File cài driver chạy với quyền quản trị, bản từ trang chia sẻ file là đường lây mã độc phổ biến.</li></ul>"
+          "html": "<p>Vào <a href=\"https://support.hp.com/us-en/drivers/hp-laserjet-pro-m402-m403-series/7458626\" target=\"_blank\" rel=\"nofollow noopener\">trang driver dòng HP LaserJet Pro M402–M403</a>, chọn hệ điều hành. Máy Windows 11 thì chọn Windows 10 64-bit nếu trang chưa tự nhận.</p><ul><li>File đúng: <code>HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe</code>, 75,6 MB, phiên bản 16.0.19134.668. File nhỏ hơn nhiều là tải chưa trọn.</li><li>Bấm chuột phải file → <em>Properties → Digital Signatures</em>: dòng ký tên phải là <strong>HP Inc.</strong> File chúng tôi tải về có chữ ký hợp lệ của HP.</li><li>Chỉ tải từ trang HP. File cài driver chạy với quyền quản trị, bản từ trang chia sẻ file là đường lây mã độc phổ biến.</li></ul>"
         },
         {
-          "h2": "Bước 3 — Chuẩn bị kết nối: cắm LAN trước, USB thì đợi được hỏi",
-          "html": "<p><strong>Cài qua mạng (M402dn, M402n, M402dw):</strong> cắm dây mạng cho máy in và bật máy trước khi chạy file cài; máy tính phải cùng mạng. Xem địa chỉ IP trên bảng điều khiển hoặc in trang cấu hình mạng để đối chiếu khi chọn máy.</p><p><strong>Cài qua USB:</strong> không cắm cáp trước. Nếu cáp đang cắm, Windows tự gắn driver tạm và chiếm cổng, trình cài của HP gán cổng sai — máy hiện tên nhưng không in.</p>"
+          "h2": "Bước 3 — Chạy file cài, chọn phần mềm và đồng ý điều khoản",
+          "html": "<p>Bấm đúp file vừa tải, bấm <em>Yes</em> khi Windows hỏi quyền. Gói tự bung (vài chục giây), rồi trình cài HP hiện màn <em>Software Selection</em>.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/01-chon-phan-mem.webp\" alt=\"Trình cài HP LaserJet Pro M402-M403, màn Software Selection: HP LaserJet Pro M402-M403 PCL 6 (Required) và HP Device Experience, nút Next\" width=\"640\" height=\"440\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Driver bắt buộc là HP LaserJet Pro M402-M403 PCL 6, dùng chung cho cả dòng.</figcaption></figure><p>Dòng <em>HP Device Experience</em> là phần mềm phụ của HP, không cần cho việc in. Muốn bỏ thì bấm <em>Customize software selections</em> và bỏ tích. Bấm <em>Next</em>.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/02-dong-y-dieu-khoan.webp\" alt=\"Màn Installation Agreements and Settings của trình cài HP: ô I have reviewed and accept the installation agreements đã tích, nút Next\" width=\"640\" height=\"317\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Tích ô đồng ý ở góc dưới rồi mới bấm được Next.</figcaption></figure>"
         },
         {
-          "h2": "Bước 4 — Chạy file cài và chọn kiểu kết nối",
-          "html": "<ol><li>Bấm chuột phải file vừa tải → <em>Run as administrator</em>, đợi gói tự bung và hiện trình cài.</li><li>Cài mạng: chọn kết nối qua mạng, đợi trình cài dò và chọn đúng máy in theo địa chỉ IP.</li><li>Cài USB: bấm tiếp tới khi được yêu cầu mới cắm cáp vào cổng sau thùng máy.</li><li>Đợi tới khi máy in xuất hiện trong <em>Printers &amp; scanners</em>. Trên Windows 11 nếu trình cài tự thoát hoặc báo không hỗ trợ, chuyển sang cách cài tay ở mục dưới.</li></ol>"
+          "h2": "Bước 4 — Chọn kiểu kết nối và cắm máy khi được hỏi",
+          "html": "<p>Trình cài chuẩn bị xong sẽ hỏi máy in nối với máy tính bằng gì.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/03-chon-kieu-ket-noi.webp\" alt=\"Màn Connection Type của trình cài HP M402: Directly connect using a USB cable, Connect through a network, Help me set up a first-time wireless connection\" width=\"640\" height=\"440\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Dòng 1 là cáp USB, dòng 2 là dây mạng LAN (M402dn, M402n).</figcaption></figure><ul><li><strong>USB:</strong> chọn dòng đầu, bấm <em>Next</em>. Tới màn <em>Connect your Product now</em> mới cắm cáp vào cổng sau máy in và bật máy. Cắm trước khi được hỏi thì Windows tự gắn driver tạm, dễ sai cổng.</li><li><strong>Dây mạng LAN:</strong> cắm dây mạng và bật máy in trước, chọn dòng 2. Trình cài dò máy trong mạng (thanh phần trăm chạy tới 100%), hiện máy thì chọn đúng máy theo địa chỉ IP.</li></ul><p>Máy được nhận thì trình cài tự chép driver và báo xong. Nếu không có máy in tại chỗ, hoặc cắm rồi mà máy tính không nhận, trình cài đứng yên ở màn dưới đây:</p><figure><img src=\"../../assets/img/driver/hp-m402dn/04-ket-o-buoc-cam-may.webp\" alt=\"Màn Connect your Product now của trình cài HP M402 chỉ có nút Back, không có nút Next khi chưa cắm máy in\" width=\"640\" height=\"440\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Không có nút Next: trình cài không cho đi tiếp khi chưa thấy máy.</figcaption></figure><p>Bấm <em>Cancel</em> ở đây thì trình cài <strong>gỡ lại driver vừa chép</strong>, máy tính coi như chưa cài gì. Khi đó làm theo bước 5.</p>"
         },
         {
-          "h2": "Bước 5 — In trang thử và đặt làm máy mặc định",
-          "html": "<p>Vào <em>Settings → Bluetooth &amp; devices → Printers &amp; scanners →</em> chọn máy HP M402 → <em>Printer properties → Print Test Page</em>. Trang thử ra giấy là xong phần máy tính.</p><p>Bật <em>Set as default</em> nếu đây là máy in chính; bản có chữ d kiểm tra tuỳ chọn in hai mặt trong <em>Printing preferences</em>.</p><p>Trang thử ra <strong>trắng, mờ hoặc sọc</strong> thì driver không có lỗi — xem phần hộp mực 26A và bài <a href=\"../../model/hp-m402dn-loi-thuong-gap/\">lỗi thường gặp của M402dn</a>.</p>"
+          "h2": "Bước 5 — Bộ cài không nhận máy: thêm máy bằng tay với Have Disk",
+          "html": "<p>Bộ cài của HP đòi phải thấy máy, nhưng Windows thì không. Chỉ cần lấy thư mục driver trong gói ra rồi thêm máy bằng tay. Cách này cũng dùng để <strong>cài sẵn cho máy khách trước khi mang máy in tới</strong>.</p><p><strong>Lấy thư mục driver</strong>, chọn một trong hai cách:</p><ul><li>Có 7-Zip: chuột phải file <code>.exe</code> → <em>7-Zip → Extract to…</em>. Ra thư mục khoảng 166 MB, 720 file.</li><li>Không có 7-Zip: chạy file <code>.exe</code>, để nguyên cửa sổ HP đang mở. Bấm <strong>Windows + R</strong>, gõ <code>%temp%</code>, Enter, xếp theo <em>Date modified</em>. Thư mục mới nhất tên <code>7zS…</code> chính là gói đã bung, chép nó ra Desktop rồi mới đóng trình cài (đóng trước thì thư mục có thể bị xoá).</li></ul><figure><img src=\"../../assets/img/driver/hp-m402dn/05-thu-muc-bung-goi.webp\" alt=\"Thư mục gói driver HP M402 sau khi bung, file hpdo542a_x64.inf loại Setup Information đang được chọn\" width=\"640\" height=\"482\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>File cần dùng là hpdo542a_x64.inf (Windows 64-bit).</figcaption></figure><p><strong>Thêm máy:</strong></p><ol><li>Mở <em>Control Panel → Devices and Printers → Add a printer</em>, bấm <em>The printer that I want isn't listed</em>.</li><li>Chọn <em>Add a printer using an IP address or hostname</em> → <em>Next</em>.<figure><img src=\"../../assets/img/driver/hp-m402dn/06-them-bang-ip.webp\" alt=\"Hộp Add Printer của Windows, mục Add a printer using an IP address or hostname đã chọn, nút Next\" width=\"640\" height=\"576\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Máy cắm USB cũng làm được theo đường này, lát nữa đổi cổng.</figcaption></figure></li><li><em>Device type</em> chọn <strong>TCP/IP Device</strong>, ô IP gõ địa chỉ máy in. Chưa có máy thì gõ tạm một IP bất kỳ (ví dụ 192.168.1.50). Bỏ tích ô <em>Query the printer…</em> → <em>Next</em>.<figure><img src=\"../../assets/img/driver/hp-m402dn/07-nhap-ip.webp\" alt=\"Hộp Type a printer hostname or IP address: Device type TCP/IP Device, IP 192.168.1.50, ô Query the printer đã bỏ tích\" width=\"640\" height=\"576\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Bỏ tích ô Query để Windows không đi dò driver.</figcaption></figure></li><li>Windows dò khoảng nửa phút rồi báo không thấy thiết bị. Để nguyên <em>Generic Network Card</em>, bấm <em>Next</em>.<figure><img src=\"../../assets/img/driver/hp-m402dn/08-khong-thay-thiet-bi.webp\" alt=\"Hộp Additional port information required, The device is not found on the network, Device Type Standard Generic Network Card, nút Next\" width=\"640\" height=\"576\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Không thấy máy vẫn cho đi tiếp.</figcaption></figure></li><li>Ở màn chọn driver bấm <em>Have Disk… → Browse</em>, trỏ tới thư mục vừa bung → <em>OK</em>.<figure><img src=\"../../assets/img/driver/hp-m402dn/09-have-disk.webp\" alt=\"Hộp Install From Disk, ô Copy manufacturer files from trỏ tới thư mục gói HP đã bung, nút Browse và OK\" width=\"640\" height=\"357\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trỏ tới thư mục chứa hpdo542a_x64.inf.</figcaption></figure></li><li>Chọn <strong>HP LaserJet Pro M402-M403 PCL 6</strong> → <em>Next</em>, giữ tên máy → <em>Next</em>, mục chia sẻ chọn <em>Do not share</em>.<figure><img src=\"../../assets/img/driver/hp-m402dn/10-chon-driver-m402.webp\" alt=\"Danh sách driver sau Have Disk chỉ có dòng HP LaserJet Pro M402-M403 PCL 6, ghi This driver is digitally signed\" width=\"640\" height=\"576\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Một dòng duy nhất cho cả M402dn, M402n, M402d, M402dw.</figcaption></figure></li></ol><figure><img src=\"../../assets/img/driver/hp-m402dn/11-them-xong.webp\" alt=\"Thông báo You have successfully added HP LaserJet Pro M402-M403 PCL 6 trong hộp Add Printer\" width=\"640\" height=\"576\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Windows báo cài xong dù chưa nối máy in.</figcaption></figure>"
+        },
+        {
+          "h2": "Bước 6 — Đổi khổ giấy sang A4, bật in 2 mặt",
+          "html": "<p>Driver HP để mặc định khổ <strong>Letter</strong> (khổ Mỹ, ngắn hơn A4), và tắt in hai mặt. Không đổi thì bản in tràn lề cuối trang hoặc máy báo lệch khổ.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/12-kho-mac-dinh-letter.webp\" alt=\"Printing Preferences của HP LaserJet Pro M402-M403 PCL 6: Paper size Letter 8.5 x 11 inches, Print On Both Sides No\" width=\"640\" height=\"644\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Cài xong: khổ Letter, in 2 mặt đang tắt.</figcaption></figure><p>Vào <em>Settings → Bluetooth &amp; devices → Printers &amp; scanners</em> → chọn máy HP → <em>Printing preferences</em>. Ô <em>Paper size</em> chọn <strong>A4</strong>; máy <strong>M402dn, M402d, M402dw</strong> có bộ đảo mặt thì ô <em>Print On Both Sides</em> đổi từ <em>No</em> sang dòng <em>Yes</em> nếu muốn in 2 mặt mặc định. Bấm <em>OK</em>.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/13-doi-kho-a4.webp\" alt=\"Printing Preferences HP M402 sau khi đổi Paper size sang A4 210 x 297 mm, nút OK\" width=\"640\" height=\"644\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Khổ A4 hiện 210 × 297 mm.</figcaption></figure><p>Cách này chỉ đổi cho tài khoản Windows đang dùng. Máy tính nhiều người dùng chung thì đổi thêm ở <em>Printer properties → Advanced → Printing Defaults</em> để áp cho mọi tài khoản.</p>"
+        },
+        {
+          "h2": "Bước 7 — Có máy thật: sửa cổng rồi in trang thử",
+          "html": "<p>Máy cài theo bước 5 đang trỏ tới IP tạm. Khi máy in đã cắm vào mạng, xem IP thật trên bảng điều khiển máy in (hoặc in trang cấu hình mạng), rồi vào <em>Printer properties → Ports</em>, chọn dòng cổng IP → <em>Configure Port…</em> và sửa địa chỉ.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/14-sua-cong-ip.webp\" alt=\"Thẻ Ports trong Properties của HP LaserJet Pro M402-M403 PCL 6: cổng Standard TCP/IP Port đang tích, nút Configure Port\" width=\"640\" height=\"984\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Sửa IP ở Configure Port; máy USB thì tích dòng USB001.</figcaption></figure><p>Máy cắm USB: cắm cáp, bật máy, mở lại thẻ <em>Ports</em> và tích dòng <strong>USB001</strong> (hoặc USB002…) thay cho cổng IP. Xong vào thẻ <em>General</em> → <em>Print Test Page</em>; trang thử ra giấy là hoàn tất.</p><p>Trang thử ra <strong>trắng, mờ hoặc sọc</strong> thì driver không có lỗi — xem phần hộp mực 26A và bài <a href=\"../../model/hp-m402dn-loi-thuong-gap/\">lỗi thường gặp của M402dn</a>.</p>"
         }
       ],
       "sections": [
         {
           "h2": "Cài trên Windows 11 khi HP chỉ liệt kê tới Windows 10",
-          "html": "<p>Gói Full Solution cho dòng M402–M403 chỉ ghi Windows 10, 8 và 8.1. Máy vẫn dùng được trên Windows 11, chọn một trong ba cách, theo thứ tự nên thử:</p><ol><li><strong>Chạy gói Windows 10 64-bit:</strong> tải file Full Solution như bước 2 và chạy bình thường. Đây là cách đơn giản nhất; nếu cài xong in được thì dừng ở đây.</li><li><strong>Driver PCL6 cơ bản bằng Have Disk:</strong> tải gói PCL6 V3 (11,1 MB) hoặc V4 (9,5 MB), phiên bản 8.00.1329.6488, bung ra thư mục. Vào <em>Printers &amp; scanners → Add device → Add manually</em>; máy cài mạng thì chọn thêm bằng địa chỉ TCP/IP và nhập IP máy in, máy USB thì chọn <em>Add a local printer or network printer with manual settings</em> và cổng USB00x. Ở bước chọn driver bấm <em>Have Disk → Browse</em>, trỏ tới file <code>.inf</code> trong thư mục vừa bung, chọn đúng model.</li><li><strong>HP Universal Print Driver:</strong> driver chung của HP cho nhiều đời máy LaserJet, dùng khi hai cách trên không được hoặc công ty muốn một driver cho nhiều máy HP.</li></ol><p>V3 là kiểu driver truyền thống, tương thích rộng với phần mềm cũ; V4 là kiểu mới gọn hơn. Cài tay xong, nên tắt tự cập nhật driver trong <em>Device installation settings</em> để Windows Update không thay driver.</p>"
+          "html": "<p>Trang HP chỉ ghi Windows 10, 8 và 8.1 cho gói Full Solution. Trên máy thử chạy Windows 11 64-bit, trình cài vẫn chạy đủ các màn từ chọn phần mềm tới chọn kết nối, không báo lỗi hệ điều hành. Nên thứ tự nên thử là:</p><ol><li><strong>Chạy gói Full Solution</strong> như bước 3–4. Đây là cách đơn giản nhất.</li><li><strong>Thêm máy bằng Have Disk</strong> như bước 5, dùng file <code>hpdo542a_x64.inf</code> trong chính gói Full. Trang HP cũng có gói driver cơ bản PCL6 V3 (11,1 MB) và V4 (9,5 MB), phiên bản 8.00.1329.6488, dùng Have Disk y như vậy.</li><li><strong>HP Universal Print Driver:</strong> driver chung cho nhiều đời LaserJet, dùng khi hai cách trên không được hoặc công ty muốn một driver cho nhiều máy HP.</li></ol><p>Cài tay xong, nên tắt tự cập nhật driver trong <em>Device installation settings</em> để Windows Update không thay driver.</p>"
         },
         {
           "h2": "Dùng chung M402dn cho cả văn phòng qua mạng LAN",
           "html": "<p>M402dn và M402n có cổng mạng, nên cách bền nhất là cắm máy in thẳng vào mạng và cài driver trên từng máy tính, không cần một máy chủ luôn bật.</p><ul><li><strong>Giữ chỗ IP</strong> (DHCP reservation) cho máy in trên router. Đây là cách chặn lỗi “hôm qua in được, hôm nay Offline” sau khi cúp điện.</li><li>Máy tính thứ hai, thứ ba chỉ cần lặp lại bước 2–5, chọn đúng máy theo IP. Không cần thay đổi gì trên máy in.</li><li>Bản <strong>M402d</strong> không có cổng mạng: phải chia sẻ qua một máy tính bằng <em>Printer properties → Sharing → Share this printer</em>, mạng để chế độ <em>Private</em>; máy chủ tắt thì cả phòng mất máy in.</li></ul>"
+        },
+        {
+          "h2": "Gỡ sạch driver HP M402 khi cài lỗi",
+          "html": "<p>Xoá máy in trong <em>Printers &amp; scanners</em> chỉ xoá máy, bản gốc của driver vẫn nằm trong kho driver của Windows; lần sau cắm máy, Windows lấy lại đúng bản cũ. Muốn cài lại từ đầu thì gỡ hết:</p><ol><li>Xoá máy HP M402 trong <em>Printers &amp; scanners → Remove</em>.</li><li>Mở <em>Settings → Apps → Installed apps</em>, gỡ <strong>HP Unified IO</strong> nếu có. Phần này trình cài HP chép vào ngay từ đầu, kể cả khi bạn bấm <em>Cancel</em> giữa chừng.</li><li>Chuột phải nút Start → <em>Terminal (Admin)</em>, chạy <code>pnputil /enum-drivers</code>, tìm dòng có <em>Original Name</em> là <code>hpdo542a_x64.inf</code> (driver máy in) và <code>hpbuio160l.inf</code> (HP Unified IO), ghi lại số <em>Published Name</em> dạng <code>oem24.inf</code>.</li><li>Chạy <code>pnputil /delete-driver oem24.inf /uninstall</code>, thay đúng số vừa ghi; làm lần lượt cho từng gói.</li></ol><p>Xong khởi động lại máy rồi cài lại từ bước 3. <code>pnputil</code> là công cụ có sẵn của Windows để quản lý kho driver, không cần tải thêm gì.</p>"
         }
       ],
       "loiRows": [
         [
-          "Trình cài tự thoát hoặc báo không hỗ trợ trên Windows 11",
-          "Gói Full chỉ được HP liệt kê tới Windows 10",
-          "Cài tay driver PCL6 cơ bản bằng Have Disk, hoặc dùng HP Universal Print Driver"
+          "Trình cài đứng ở màn Connect your Product now, không có nút Next",
+          "Trình cài chưa thấy máy: chưa cắm, cáp hỏng, hoặc máy in ở mạng khác",
+          "Kiểm tra cáp và nguồn; vẫn không nhận thì cài bằng Have Disk như bước 5"
         ],
         [
-          "Trình cài dò mạng không thấy máy in",
-          "Máy in chưa cắm LAN, chưa khởi động xong, hoặc máy tính ở mạng khác",
-          "Cắm dây mạng, cho máy tính vào cùng mạng, thêm máy bằng địa chỉ IP"
+          "Bấm Cancel trình cài rồi mà không thấy driver HP",
+          "Trình cài tự gỡ lại driver khi bị huỷ",
+          "Bung gói ra thư mục, thêm máy bằng tay với Have Disk"
+        ],
+        [
+          "Installed apps vẫn còn HP Unified IO dù chưa cài xong",
+          "Trình cài chép phần này vào trước bước cắm máy",
+          "Gỡ trong Installed apps, rồi xoá gói hpbuio160l.inf bằng pnputil"
+        ],
+        [
+          "In ra lệch lề cuối trang, máy báo sai khổ giấy",
+          "Driver để mặc định khổ Letter",
+          "Printing preferences → Paper size chọn A4; máy dùng chung thì đổi thêm ở Printing Defaults"
         ],
         [
           "Cài qua USB xong, lệnh in nằm chờ mãi",
-          "Cáp USB cắm sẵn trước khi chạy file cài nên cổng bị gán sai",
-          "Printer properties → Ports → chọn đúng dòng USB00x; vẫn không được thì gỡ, rút USB, cài lại"
+          "Máy đang trỏ sai cổng (cổng IP tạm hoặc USB khác)",
+          "Printer properties → Ports → tích đúng dòng USB00x"
         ],
         [
           "Hôm trước in được, hôm sau báo Offline",
           "Router cấp lại địa chỉ IP mới cho máy in",
-          "Giữ chỗ IP cho máy in trên router, cập nhật cổng in trong Printer properties → Ports"
-        ],
-        [
-          "Bản in ra ký tự lạ hoặc sai khổ giấy",
-          "Driver sai model hoặc Windows Update đã thay driver",
-          "Gỡ hết, cài lại đúng gói của dòng M402; kiểm tra khổ A4 trong Printing preferences"
+          "Giữ chỗ IP cho máy in trên router, sửa IP trong Ports → Configure Port"
         ],
         [
           "Lệnh in kẹt trong hàng đợi, xoá không được",
@@ -2754,19 +2775,23 @@
       "faqs": [
         {
           "q": "Driver HP M402dn có bản cho Windows 11 không?",
-          "a": "HP không liệt kê Windows 11 cho gói Full Solution 16.0.19134.668, chỉ có Windows 10, 8 và 8.1. Trên Windows 11 dùng gói Windows 10 64-bit, hoặc cài driver PCL6 cơ bản bằng Have Disk, hoặc HP Universal Print Driver."
+          "a": "HP không liệt kê Windows 11 cho gói Full Solution 16.0.19134.668, chỉ có Windows 10, 8 và 8.1. Trên máy thử Windows 11 64-bit, trình cài vẫn chạy bình thường; nếu không được thì thêm máy bằng Have Disk với file hpdo542a_x64.inf trong gói, hoặc dùng HP Universal Print Driver."
         },
         {
-          "q": "File driver đầy đủ của dòng M402 tên là gì, nặng bao nhiêu?",
-          "a": "File HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe, dung lượng 75,6 MB, HP cập nhật ngày 04/03/2021."
+          "q": "Tên gói không có chữ M402dn, tải có đúng không?",
+          "a": "Đúng. Gói ghi M402d, M402dw, M403d, M403dw nhưng driver bên trong chỉ có một tên là HP LaserJet Pro M402-M403 PCL 6, dùng chung cho M402dn, M402n, M402d và M402dw."
         },
         {
-          "q": "Driver PCL6 V3 và V4 khác nhau thế nào, chọn cái nào?",
-          "a": "Cả hai là driver cơ bản phiên bản 8.00.1329.6488, không có trình cài, dùng với Have Disk. V3 (11,1 MB) tương thích rộng với phần mềm cũ, V4 (9,5 MB) là kiểu driver mới gọn hơn; không chắc thì chọn V3."
+          "q": "Không có máy in tại chỗ, cài sẵn driver trước được không?",
+          "a": "Được. Bộ cài HP đòi thấy máy, nhưng thêm bằng tay thì không: bung gói ra thư mục, vào Add Printer, thêm bằng địa chỉ IP (gõ tạm IP bất kỳ, bỏ tích Query the printer), bấm Have Disk và chọn hpdo542a_x64.inf. Khi có máy thì sửa IP trong Ports hoặc tích cổng USB001."
         },
         {
-          "q": "M402dn và M402dw có cài giống nhau không?",
-          "a": "Các bước tải và cài như nhau trên cùng trang hỗ trợ dòng M402–M403. Khác ở kết nối: M402dn cài qua dây mạng LAN hoặc USB, M402dw có thêm Wi-Fi."
+          "q": "Thư mục driver sau khi bung nằm ở đâu?",
+          "a": "Chạy file .exe thì gói tự bung vào %temp%, thư mục tên 7zS… (khoảng 166 MB). Thư mục này có thể bị xoá khi đóng trình cài, nên chép ra trước, hoặc bung trực tiếp bằng 7-Zip."
+        },
+        {
+          "q": "Vì sao in ra bị lệch lề cuối trang?",
+          "a": "Driver HP để mặc định khổ Letter (8,5 × 11 inch). Vào Printing preferences, đổi Paper size sang A4; máy nhiều người dùng chung thì đổi thêm ở Printer properties → Advanced → Printing Defaults."
         },
         {
           "q": "Cài xong driver mà in ra mờ hoặc trắng thì lỗi ở đâu?",
