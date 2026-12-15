@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Driver HP M402dn: Tải Bản Full Và Cài Trên Windows 11, 10</title>
+<meta name="description" content="Tải driver HP LaserJet Pro M402dn, M402n, M402d, M402dw từ trang HP, ảnh cài thật trên Windows 11, cách cài khi bộ cài không nhận máy, đổi khổ A4 và gỡ sạch.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mucinminhtien.com/driver/hp-m402dn/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mực in Minh Tiến">
+<meta property="og:title" content="Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10">
+<meta property="og:description" content="Gói Full Solution 16.0.19134.668 (75,6 MB) chạy được trên Windows 11; bộ cài kẹt ở bước cắm máy thì bung gói, thêm máy bằng IP + Have Disk; driver mặc định khổ Letter, phải đổi A4.">
+<meta property="og:url" content="https://mucinminhtien.com/driver/hp-m402dn/">
+<meta property="og:image" content="https://mucinminhtien.com/assets/img/hero/hp-m402dn.webp">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10",
+  "description": "Tải driver HP LaserJet Pro M402dn, M402n, M402d, M402dw từ trang HP, ảnh cài thật trên Windows 11, cách cài khi bộ cài không nhận máy, đổi khổ A4 và gỡ sạch.",
+  "author": { "@id": "https://mucinminhtien.com/#organization" },
+  "publisher": { "@id": "https://mucinminhtien.com/#organization" },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "mainEntityOfPage": "https://mucinminhtien.com/driver/hp-m402dn/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Driver HP M402dn có bản cho Windows 11 không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HP không liệt kê Windows 11 cho gói Full Solution 16.0.19134.668, chỉ có Windows 10, 8 và 8.1. Trên máy thử Windows 11 64-bit, trình cài vẫn chạy bình thường; nếu không được thì thêm máy bằng Have Disk với file hpdo542a_x64.inf trong gói, hoặc dùng HP Universal Print Driver."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tên gói không có chữ M402dn, tải có đúng không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Đúng. Gói ghi M402d, M402dw, M403d, M403dw nhưng driver bên trong chỉ có một tên là HP LaserJet Pro M402-M403 PCL 6, dùng chung cho M402dn, M402n, M402d và M402dw."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Không có máy in tại chỗ, cài sẵn driver trước được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Được. Bộ cài HP đòi thấy máy, nhưng thêm bằng tay thì không: bung gói ra thư mục, vào Add Printer, thêm bằng địa chỉ IP (gõ tạm IP bất kỳ, bỏ tích Query the printer), bấm Have Disk và chọn hpdo542a_x64.inf. Khi có máy thì sửa IP trong Ports hoặc tích cổng USB001."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Thư mục driver sau khi bung nằm ở đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chạy file .exe thì gói tự bung vào %temp%, thư mục tên 7zS… (khoảng 166 MB). Thư mục này có thể bị xoá khi đóng trình cài, nên chép ra trước, hoặc bung trực tiếp bằng 7-Zip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vì sao in ra bị lệch lề cuối trang?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Driver HP để mặc định khổ Letter (8,5 × 11 inch). Vào Printing preferences, đổi Paper size sang A4; máy nhiều người dùng chung thì đổi thêm ở Printer properties → Advanced → Printing Defaults."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cài xong driver mà in ra mờ hoặc trắng thì lỗi ở đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Phần mềm đã xong, lỗi nằm ở hộp mực 26A hoặc cơ khí: hộp hết mực, chưa rút băng niêm phong, trống mòn. Xem bài lỗi thường gặp của M402dn để tra theo dấu hiệu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HP M402dn dùng hộp mực gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dùng hộp HP 26A, mã CF226A, trống liền trong hộp. Hộp hết mực mà vỏ và trống còn tốt thì có thể nạp lại."
+      }
+    }
+  ]
+}
+</script>
+<meta name="google-site-verification" content="wnEHYR4N-EHeLgy3YV7yyaCNnPZpX7Bbu2i0NbH4yUE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10">
+<meta name="twitter:description" content="Gói Full Solution 16.0.19134.668 (75,6 MB) chạy được trên Windows 11; bộ cài kẹt ở bước cắm máy thì bung gói, thêm máy bằng IP + Have Disk; driver mặc định khổ Letter, phải đổi A4.">
+<meta name="twitter:image" content="https://mucinminhtien.com/assets/img/hero/hp-m402dn.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://mucinminhtien.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Driver &amp; cài đặt", "item": "https://mucinminhtien.com/driver/" },
+    { "@type": "ListItem", "position": 3, "name": "Driver HP M402dn", "item": "https://mucinminhtien.com/driver/hp-m402dn/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10",
+  "totalTime": "PT20M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Bước 1 — Đọc đúng tên máy và kiểm tra Windows",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-1-doc-dung-ten-may-va-kiem-tra-windows",
+      "text": "Nhìn tem phía trước máy: M402dn, M402n, M402d hay M402dw. Chữ n là có cổng mạng LAN, d là in đảo mặt tự động, w là có Wi-Fi. Bản M402d không có n thì chỉ cài được qua USB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Bước 2 — Tải gói Full Solution từ trang HP",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-2-tai-goi-full-solution-tu-trang-hp",
+      "text": "Vào trang driver dòng HP LaserJet Pro M402–M403, chọn hệ điều hành. Máy Windows 11 thì chọn Windows 10 64-bit nếu trang chưa tự nhận."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Bước 3 — Chạy file cài, chọn phần mềm và đồng ý điều khoản",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-3-chay-file-cai-chon-phan-mem-va-dong-y-dieu-khoan",
+      "text": "Bấm đúp file vừa tải, bấm Yes khi Windows hỏi quyền. Gói tự bung (vài chục giây), rồi trình cài HP hiện màn Software Selection."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Bước 4 — Chọn kiểu kết nối và cắm máy khi được hỏi",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-4-chon-kieu-ket-noi-va-cam-may-khi-duoc-hoi",
+      "text": "Trình cài chuẩn bị xong sẽ hỏi máy in nối với máy tính bằng gì."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Bước 5 — Bộ cài không nhận máy: thêm máy bằng tay với Have Disk",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-5-bo-cai-khong-nhan-may-them-may-bang-tay-voi-have-disk",
+      "text": "Bộ cài của HP đòi phải thấy máy, nhưng Windows thì không. Chỉ cần lấy thư mục driver trong gói ra rồi thêm máy bằng tay. Cách này cũng dùng để cài sẵn cho máy khách trước khi mang máy in tới."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Bước 6 — Đổi khổ giấy sang A4, bật in 2 mặt",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-6-doi-kho-giay-sang-a4-bat-in-2-mat",
+      "text": "Driver HP để mặc định khổ Letter (khổ Mỹ, ngắn hơn A4), và tắt in hai mặt. Không đổi thì bản in tràn lề cuối trang hoặc máy báo lệch khổ."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "Bước 7 — Có máy thật: sửa cổng rồi in trang thử",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#buoc-7-co-may-that-sua-cong-roi-in-trang-thu",
+      "text": "Máy cài theo bước 5 đang trỏ tới IP tạm. Khi máy in đã cắm vào mạng, xem IP thật trên bảng điều khiển máy in (hoặc in trang cấu hình mạng), rồi vào Printer properties Ports, chọn dòng cổng IP Configure Port… và sửa địa chỉ."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "name": "Cài trên Windows 11 khi HP chỉ liệt kê tới Windows 10",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#cai-tren-windows-11-khi-hp-chi-liet-ke-toi-windows-10",
+      "text": "Trang HP chỉ ghi Windows 10, 8 và 8.1 cho gói Full Solution. Trên máy thử chạy Windows 11 64-bit, trình cài vẫn chạy đủ các màn từ chọn phần mềm tới chọn kết nối, không báo lỗi hệ điều hành. Nên thứ tự nên thử là:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "name": "Dùng chung M402dn cho cả văn phòng qua mạng LAN",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#dung-chung-m402dn-cho-ca-van-phong-qua-mang-lan",
+      "text": "M402dn và M402n có cổng mạng, nên cách bền nhất là cắm máy in thẳng vào mạng và cài driver trên từng máy tính, không cần một máy chủ luôn bật."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "name": "Gỡ sạch driver HP M402 khi cài lỗi",
+      "url": "https://mucinminhtien.com/driver/hp-m402dn/#go-sach-driver-hp-m402-khi-cai-loi",
+      "text": "Xoá máy in trong Printers & scanners chỉ xoá máy, bản gốc của driver vẫn nằm trong kho driver của Windows; lần sau cắm máy, Windows lấy lại đúng bản cũ. Muốn cài lại từ đầu thì gỡ hết:"
+    }
+  ],
+  "image": "https://mucinminhtien.com/assets/img/hero/hp-m402dn.webp"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Bỏ qua tới nội dung chính</a>
+<!-- partials/header.html — nhung san vao moi trang luc build (build.js). Sua o day roi chay: node build.js -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" data-href="index.html" class="logo">
+      <svg class="logo-icon" width="42" height="42" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#lgGrad)"/>
+        <rect x="12.5" y="10" width="15" height="7" rx="1.4" fill="#fff"/>
+        <rect x="10" y="16" width="20" height="8" rx="1.6" fill="#fff" fill-opacity=".92"/>
+        <rect x="13" y="23.5" width="14" height="8.5" rx="1.2" fill="#fff"/>
+        <circle cx="25.5" cy="20" r="1.3" fill="#0b5fae"/>
+        <defs>
+          <linearGradient id="lgGrad" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ff7a30"/>
+            <stop offset="1" stop-color="#0b5fae"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="logo-text">
+        <span><span class="logo-text-1">Mực In</span> <span class="logo-text-2">Minh Tiến</span></span>
+        <small>Hộp mực · Drum · Sửa máy in</small>
+      </span>
+    </a>
+
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Mở menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Menu chính">
+      <ul>
+        <li><a href="../../index.html" data-href="index.html">Trang chủ</a></li>
+        <li><a href="../../san-pham/" data-href="san-pham/">Sản phẩm</a></li>
+        <li><a href="../../nap-muc-may-in-tan-noi-tphcm/" data-href="nap-muc-may-in-tan-noi-tphcm/">Nạp mực tận nơi</a></li>
+        <li><a href="../../bang-gia/" data-href="bang-gia/">Bảng giá</a></li>
+        <li><a href="../../dich-vu/" data-href="dich-vu/">Dịch vụ</a></li>
+        <li><a href="../../khu-vuc/" data-href="khu-vuc/">Khu vực</a></li>
+        <li><a href="../../huong-dan/" data-href="huong-dan/">Hướng dẫn</a></li>
+        <li><a href="../../driver/" data-href="driver/">Driver</a></li>
+        <li><a href="../../gioi-thieu/" data-href="gioi-thieu/">Giới thiệu</a></li>
+        <li><a href="../../lien-he/" data-href="lien-he/">Liên hệ</a></li>
+      </ul>
+      <a href="tel:0986704260" class="hotline-btn hotline-btn-mobile">📞 Gọi 0986 704 260</a>
+    </nav>
+
+    <a href="tel:0986704260" class="hotline-btn hotline-btn-desktop">📞 0986 704 260</a>
+  </div>
+</header>
+
+<div class="mobile-cta-bar" aria-label="Liên hệ nhanh">
+  <a href="tel:0986704260" class="mobile-cta call">📞 Gọi ngay</a>
+  <a href="https://zalo.me/0986704260" class="mobile-cta zalo" target="_blank" rel="noopener">💬 Chat Zalo</a>
+</div>
+
+<div class="float-cta" aria-label="Liên hệ nhanh nổi">
+  <a href="https://zalo.me/0986704260" class="float-btn float-zalo" target="_blank" rel="noopener" title="Chat Zalo">Zalo</a>
+  <a href="tel:0986704260" class="float-btn float-call" title="Gọi điện">📞</a>
+</div>
+
+
+<main id="main-content">
+
+  <div class="container">
+    <p class="breadcrumb"><a href="../../index.html">Trang chủ</a> / <a href="../">Driver &amp; cài đặt</a> / Driver HP M402dn</p>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="prose">
+        <span class="post-tag">Máy in HP</span>
+        <h1 style="margin:12px 0 6px">Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10</h1>
+        <p class="post-meta">Cập nhật: 16/12/2026 · Áp dụng cho HP LaserJet Pro M402dn, M402n, M402d, M402dw — dòng M402–M403 trên cùng một trang hỗ trợ của HP</p>
+
+        <figure>
+          <img src="../../assets/img/hero/hp-m402dn.webp" alt="Driver HP LaserJet Pro M402dn, M402n, M402d, M402dw: tải và cài trên Windows 11, 10"
+               width="1200" height="675" fetchpriority="high" style="border-radius:var(--radius-sm)">
+        </figure>
+
+        <p><strong>Dòng HP LaserJet Pro M402–M403 dùng gói Full Solution phiên bản 16.0.19134.668, file HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe, 75,6 MB. Tên gói không ghi M402dn, nhưng driver bên trong mang tên chung &quot;HP LaserJet Pro M402-M403 PCL 6&quot;, dùng cho cả M402dn, M402n, M402d, M402dw. Bộ cài của HP chỉ chạy hết khi dò thấy máy in; chưa có máy hoặc bộ cài không nhận máy thì bung file .exe ra thư mục, vào Add Printer thêm máy bằng địa chỉ IP rồi bấm Have Disk, chọn file hpdo542a_x64.inf.</strong></p>
+
+        <div class="callout">
+          <p><strong>Tải driver ở đâu cho an toàn:</strong> chỉ tải từ trang hỗ trợ của hãng. Trang này không lưu trữ và không phát tán file cài đặt — driver trôi nổi trên các trang chia sẻ là đường lây mã độc phổ biến nhất trong môi trường văn phòng, vì file cài driver chạy với quyền quản trị.</p>
+          <p><strong>Trang tải chính hãng:</strong> <a href="https://support.hp.com/us-en/drivers/hp-laserjet-pro-m402-m403-series/7458626" target="_blank" rel="nofollow noopener">HP — Trang driver dòng HP LaserJet Pro M402–M403</a></p>
+        </div>
+
+        <div class="callout warn">
+          <p><strong>Không rành máy tính? Cài giúp từ xa 80.000 đ/lần, ở tỉnh nào cũng làm được.</strong> Bạn mở UltraViewer trên máy tính đang cắm máy in, gọi hoặc nhắn Zalo 0986 704 260 đọc ID và mật khẩu, kỹ thuật viên vào cài đúng bản driver, in trang thử rồi thoát ra. Bạn nhìn thấy mọi thao tác trên màn hình.</p>
+        </div>
+
+        <nav class="toc" aria-label="Mục lục bài viết">
+  <p class="toc-title">Nội dung bài viết</p>
+  <ol>
+    <li><a href="#ban-driver-nao-dung-cho-hp-laserjet-pro-m402dn">Bản driver nào đúng cho HP LaserJet Pro M402dn</a></li>
+    <li><a href="#buoc-1-doc-dung-ten-may-va-kiem-tra-windows">Bước 1 — Đọc đúng tên máy và kiểm tra Windows</a></li>
+    <li><a href="#buoc-2-tai-goi-full-solution-tu-trang-hp">Bước 2 — Tải gói Full Solution từ trang HP</a></li>
+    <li><a href="#buoc-3-chay-file-cai-chon-phan-mem-va-dong-y-dieu-khoan">Bước 3 — Chạy file cài, chọn phần mềm và đồng ý điều khoản</a></li>
+    <li><a href="#buoc-4-chon-kieu-ket-noi-va-cam-may-khi-duoc-hoi">Bước 4 — Chọn kiểu kết nối và cắm máy khi được hỏi</a></li>
+    <li><a href="#buoc-5-bo-cai-khong-nhan-may-them-may-bang-tay-voi-have-disk">Bước 5 — Bộ cài không nhận máy: thêm máy bằng tay với Have Disk</a></li>
+    <li><a href="#buoc-6-doi-kho-giay-sang-a4-bat-in-2-mat">Bước 6 — Đổi khổ giấy sang A4, bật in 2 mặt</a></li>
+    <li><a href="#buoc-7-co-may-that-sua-cong-roi-in-trang-thu">Bước 7 — Có máy thật: sửa cổng rồi in trang thử</a></li>
+    <li><a href="#cai-tren-windows-11-khi-hp-chi-liet-ke-toi-windows-10">Cài trên Windows 11 khi HP chỉ liệt kê tới Windows 10</a></li>
+    <li><a href="#dung-chung-m402dn-cho-ca-van-phong-qua-mang-lan">Dùng chung M402dn cho cả văn phòng qua mạng LAN</a></li>
+    <li><a href="#go-sach-driver-hp-m402-khi-cai-loi">Gỡ sạch driver HP M402 khi cài lỗi</a></li>
+    <li><a href="#loi-thuong-gap-khi-cai-hp-laserjet-pro-m402dn-va-cach-xu-ly">Lỗi thường gặp khi cài HP LaserJet Pro M402dn và cách xử lý</a></li>
+    <li><a href="#hp-laserjet-pro-m402dn-dung-muc-gi-gia-bao-nhieu">HP LaserJet Pro M402dn dùng mực gì, giá bao nhiêu</a></li>
+    <li><a href="#cai-xong-roi-ma-ban-in-van-loi">Cài xong rồi mà bản in vẫn lỗi</a></li>
+    <li><a href="#cau-hoi-thuong-gap-khi-cai-hp-laserjet-pro-m402dn">Câu hỏi thường gặp khi cài HP LaserJet Pro M402dn</a></li>
+  </ol>
+</nav>
+
+        <h2 id="ban-driver-nao-dung-cho-hp-laserjet-pro-m402dn">Bản driver nào đúng cho HP LaserJet Pro M402dn</h2>
+        <p>Chọn sai bản là nguồn gốc của phần lớn ca cài mãi không xong. Đối chiếu bảng dưới trước khi bấm tải.</p>
+        <div class="price-table-wrap"><table class="price-table"><thead><tr><th style="width:180px">Hạng mục</th><th>Chi tiết</th></tr></thead><tbody>
+<tr><td>Tên gói trên trang HP</td><td>M402d, M402dw, M403d, M403dw PCL 6 V3 Full Solution</td></tr>
+<tr><td>Phiên bản</td><td>16.0.19134.668 — file HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe, 75,6 MB</td></tr>
+<tr><td>Ngày hãng cập nhật</td><td>04/03/2021</td></tr>
+<tr><td>Chữ ký số của file</td><td>HP Inc. (hợp lệ)</td></tr>
+<tr><td>Tên driver sau khi cài</td><td>HP LaserJet Pro M402-M403 PCL 6 — file hpdo542a_x64.inf, phiên bản 8.0.1329.6488</td></tr>
+<tr><td>Hệ điều hành hãng liệt kê</td><td>Windows 10, 8, 8.1 (32-bit và 64-bit)</td></tr>
+<tr><td>Windows 11</td><td>HP không liệt kê, nhưng bộ cài chạy bình thường trên máy thử Windows 11 64-bit</td></tr>
+<tr><td>Hộp mực</td><td>HP 26A (CF226A)</td></tr>
+</tbody></table></div>
+        <p>Tên gói của HP ghi M402d, M402dw, M403d, M403dw, không có M402dn. Chúng tôi đã bung gói ra xem: file driver <code>hpdo542a_x64.inf</code> chỉ có một tên máy là <strong>HP LaserJet Pro M402-M403 PCL 6</strong>, dùng chung cho cả dòng. Nên M402dn, M402n cứ tải đúng gói này.</p>
+
+        <h2 id="buoc-1-doc-dung-ten-may-va-kiem-tra-windows">Bước 1 — Đọc đúng tên máy và kiểm tra Windows</h2>
+        <p>Nhìn tem phía trước máy: <strong>M402dn</strong>, <strong>M402n</strong>, <strong>M402d</strong> hay <strong>M402dw</strong>. Chữ <em>n</em> là có cổng mạng LAN, <em>d</em> là in đảo mặt tự động, <em>w</em> là có Wi-Fi. Bản M402d không có <em>n</em> thì chỉ cài được qua USB.</p><p>Bấm <strong>Windows + I</strong> → <em>System</em> → <em>About</em>, xem <em>Windows specifications</em> để biết đang chạy Windows 10 hay 11, và <em>System type</em> để biết 32-bit hay 64-bit. Windows 10 làm theo các bước dưới; Windows 11 đọc thêm mục riêng phía sau.</p>
+
+        <h2 id="buoc-2-tai-goi-full-solution-tu-trang-hp">Bước 2 — Tải gói Full Solution từ trang HP</h2>
+        <p>Vào <a href="https://support.hp.com/us-en/drivers/hp-laserjet-pro-m402-m403-series/7458626" target="_blank" rel="nofollow noopener">trang driver dòng HP LaserJet Pro M402–M403</a>, chọn hệ điều hành. Máy Windows 11 thì chọn Windows 10 64-bit nếu trang chưa tự nhận.</p><ul><li>File đúng: <code>HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe</code>, 75,6 MB, phiên bản 16.0.19134.668. File nhỏ hơn nhiều là tải chưa trọn.</li><li>Bấm chuột phải file → <em>Properties → Digital Signatures</em>: dòng ký tên phải là <strong>HP Inc.</strong> File chúng tôi tải về có chữ ký hợp lệ của HP.</li><li>Chỉ tải từ trang HP. File cài driver chạy với quyền quản trị, bản từ trang chia sẻ file là đường lây mã độc phổ biến.</li></ul>
+
+        <h2 id="buoc-3-chay-file-cai-chon-phan-mem-va-dong-y-dieu-khoan">Bước 3 — Chạy file cài, chọn phần mềm và đồng ý điều khoản</h2>
+        <p>Bấm đúp file vừa tải, bấm <em>Yes</em> khi Windows hỏi quyền. Gói tự bung (vài chục giây), rồi trình cài HP hiện màn <em>Software Selection</em>.</p><figure><img src="../../assets/img/driver/hp-m402dn/01-chon-phan-mem.webp" alt="Trình cài HP LaserJet Pro M402-M403, màn Software Selection: HP LaserJet Pro M402-M403 PCL 6 (Required) và HP Device Experience, nút Next" width="640" height="440" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Driver bắt buộc là HP LaserJet Pro M402-M403 PCL 6, dùng chung cho cả dòng.</figcaption></figure><p>Dòng <em>HP Device Experience</em> là phần mềm phụ của HP, không cần cho việc in. Muốn bỏ thì bấm <em>Customize software selections</em> và bỏ tích. Bấm <em>Next</em>.</p><figure><img src="../../assets/img/driver/hp-m402dn/02-dong-y-dieu-khoan.webp" alt="Màn Installation Agreements and Settings của trình cài HP: ô I have reviewed and accept the installation agreements đã tích, nút Next" width="640" height="317" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Tích ô đồng ý ở góc dưới rồi mới bấm được Next.</figcaption></figure>
+
+        <h2 id="buoc-4-chon-kieu-ket-noi-va-cam-may-khi-duoc-hoi">Bước 4 — Chọn kiểu kết nối và cắm máy khi được hỏi</h2>
+        <p>Trình cài chuẩn bị xong sẽ hỏi máy in nối với máy tính bằng gì.</p><figure><img src="../../assets/img/driver/hp-m402dn/03-chon-kieu-ket-noi.webp" alt="Màn Connection Type của trình cài HP M402: Directly connect using a USB cable, Connect through a network, Help me set up a first-time wireless connection" width="640" height="440" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Dòng 1 là cáp USB, dòng 2 là dây mạng LAN (M402dn, M402n).</figcaption></figure><ul><li><strong>USB:</strong> chọn dòng đầu, bấm <em>Next</em>. Tới màn <em>Connect your Product now</em> mới cắm cáp vào cổng sau máy in và bật máy. Cắm trước khi được hỏi thì Windows tự gắn driver tạm, dễ sai cổng.</li><li><strong>Dây mạng LAN:</strong> cắm dây mạng và bật máy in trước, chọn dòng 2. Trình cài dò máy trong mạng (thanh phần trăm chạy tới 100%), hiện máy thì chọn đúng máy theo địa chỉ IP.</li></ul><p>Máy được nhận thì trình cài tự chép driver và báo xong. Nếu không có máy in tại chỗ, hoặc cắm rồi mà máy tính không nhận, trình cài đứng yên ở màn dưới đây:</p><figure><img src="../../assets/img/driver/hp-m402dn/04-ket-o-buoc-cam-may.webp" alt="Màn Connect your Product now của trình cài HP M402 chỉ có nút Back, không có nút Next khi chưa cắm máy in" width="640" height="440" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Không có nút Next: trình cài không cho đi tiếp khi chưa thấy máy.</figcaption></figure><p>Bấm <em>Cancel</em> ở đây thì trình cài <strong>gỡ lại driver vừa chép</strong>, máy tính coi như chưa cài gì. Khi đó làm theo bước 5.</p>
+
+        <h2 id="buoc-5-bo-cai-khong-nhan-may-them-may-bang-tay-voi-have-disk">Bước 5 — Bộ cài không nhận máy: thêm máy bằng tay với Have Disk</h2>
+        <p>Bộ cài của HP đòi phải thấy máy, nhưng Windows thì không. Chỉ cần lấy thư mục driver trong gói ra rồi thêm máy bằng tay. Cách này cũng dùng để <strong>cài sẵn cho máy khách trước khi mang máy in tới</strong>.</p><p><strong>Lấy thư mục driver</strong>, chọn một trong hai cách:</p><ul><li>Có 7-Zip: chuột phải file <code>.exe</code> → <em>7-Zip → Extract to…</em>. Ra thư mục khoảng 166 MB, 720 file.</li><li>Không có 7-Zip: chạy file <code>.exe</code>, để nguyên cửa sổ HP đang mở. Bấm <strong>Windows + R</strong>, gõ <code>%temp%</code>, Enter, xếp theo <em>Date modified</em>. Thư mục mới nhất tên <code>7zS…</code> chính là gói đã bung, chép nó ra Desktop rồi mới đóng trình cài (đóng trước thì thư mục có thể bị xoá).</li></ul><figure><img src="../../assets/img/driver/hp-m402dn/05-thu-muc-bung-goi.webp" alt="Thư mục gói driver HP M402 sau khi bung, file hpdo542a_x64.inf loại Setup Information đang được chọn" width="640" height="482" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>File cần dùng là hpdo542a_x64.inf (Windows 64-bit).</figcaption></figure><p><strong>Thêm máy:</strong></p><ol><li>Mở <em>Control Panel → Devices and Printers → Add a printer</em>, bấm <em>The printer that I want isn't listed</em>.</li><li>Chọn <em>Add a printer using an IP address or hostname</em> → <em>Next</em>.<figure><img src="../../assets/img/driver/hp-m402dn/06-them-bang-ip.webp" alt="Hộp Add Printer của Windows, mục Add a printer using an IP address or hostname đã chọn, nút Next" width="640" height="576" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Máy cắm USB cũng làm được theo đường này, lát nữa đổi cổng.</figcaption></figure></li><li><em>Device type</em> chọn <strong>TCP/IP Device</strong>, ô IP gõ địa chỉ máy in. Chưa có máy thì gõ tạm một IP bất kỳ (ví dụ 192.168.1.50). Bỏ tích ô <em>Query the printer…</em> → <em>Next</em>.<figure><img src="../../assets/img/driver/hp-m402dn/07-nhap-ip.webp" alt="Hộp Type a printer hostname or IP address: Device type TCP/IP Device, IP 192.168.1.50, ô Query the printer đã bỏ tích" width="640" height="576" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Bỏ tích ô Query để Windows không đi dò driver.</figcaption></figure></li><li>Windows dò khoảng nửa phút rồi báo không thấy thiết bị. Để nguyên <em>Generic Network Card</em>, bấm <em>Next</em>.<figure><img src="../../assets/img/driver/hp-m402dn/08-khong-thay-thiet-bi.webp" alt="Hộp Additional port information required, The device is not found on the network, Device Type Standard Generic Network Card, nút Next" width="640" height="576" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Không thấy máy vẫn cho đi tiếp.</figcaption></figure></li><li>Ở màn chọn driver bấm <em>Have Disk… → Browse</em>, trỏ tới thư mục vừa bung → <em>OK</em>.<figure><img src="../../assets/img/driver/hp-m402dn/09-have-disk.webp" alt="Hộp Install From Disk, ô Copy manufacturer files from trỏ tới thư mục gói HP đã bung, nút Browse và OK" width="640" height="357" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Trỏ tới thư mục chứa hpdo542a_x64.inf.</figcaption></figure></li><li>Chọn <strong>HP LaserJet Pro M402-M403 PCL 6</strong> → <em>Next</em>, giữ tên máy → <em>Next</em>, mục chia sẻ chọn <em>Do not share</em>.<figure><img src="../../assets/img/driver/hp-m402dn/10-chon-driver-m402.webp" alt="Danh sách driver sau Have Disk chỉ có dòng HP LaserJet Pro M402-M403 PCL 6, ghi This driver is digitally signed" width="640" height="576" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Một dòng duy nhất cho cả M402dn, M402n, M402d, M402dw.</figcaption></figure></li></ol><figure><img src="../../assets/img/driver/hp-m402dn/11-them-xong.webp" alt="Thông báo You have successfully added HP LaserJet Pro M402-M403 PCL 6 trong hộp Add Printer" width="640" height="576" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Windows báo cài xong dù chưa nối máy in.</figcaption></figure>
+
+        <h2 id="buoc-6-doi-kho-giay-sang-a4-bat-in-2-mat">Bước 6 — Đổi khổ giấy sang A4, bật in 2 mặt</h2>
+        <p>Driver HP để mặc định khổ <strong>Letter</strong> (khổ Mỹ, ngắn hơn A4), và tắt in hai mặt. Không đổi thì bản in tràn lề cuối trang hoặc máy báo lệch khổ.</p><figure><img src="../../assets/img/driver/hp-m402dn/12-kho-mac-dinh-letter.webp" alt="Printing Preferences của HP LaserJet Pro M402-M403 PCL 6: Paper size Letter 8.5 x 11 inches, Print On Both Sides No" width="640" height="644" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Cài xong: khổ Letter, in 2 mặt đang tắt.</figcaption></figure><p>Vào <em>Settings → Bluetooth &amp; devices → Printers &amp; scanners</em> → chọn máy HP → <em>Printing preferences</em>. Ô <em>Paper size</em> chọn <strong>A4</strong>; máy <strong>M402dn, M402d, M402dw</strong> có bộ đảo mặt thì ô <em>Print On Both Sides</em> đổi từ <em>No</em> sang dòng <em>Yes</em> nếu muốn in 2 mặt mặc định. Bấm <em>OK</em>.</p><figure><img src="../../assets/img/driver/hp-m402dn/13-doi-kho-a4.webp" alt="Printing Preferences HP M402 sau khi đổi Paper size sang A4 210 x 297 mm, nút OK" width="640" height="644" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Khổ A4 hiện 210 × 297 mm.</figcaption></figure><p>Cách này chỉ đổi cho tài khoản Windows đang dùng. Máy tính nhiều người dùng chung thì đổi thêm ở <em>Printer properties → Advanced → Printing Defaults</em> để áp cho mọi tài khoản.</p>
+
+        <h2 id="buoc-7-co-may-that-sua-cong-roi-in-trang-thu">Bước 7 — Có máy thật: sửa cổng rồi in trang thử</h2>
+        <p>Máy cài theo bước 5 đang trỏ tới IP tạm. Khi máy in đã cắm vào mạng, xem IP thật trên bảng điều khiển máy in (hoặc in trang cấu hình mạng), rồi vào <em>Printer properties → Ports</em>, chọn dòng cổng IP → <em>Configure Port…</em> và sửa địa chỉ.</p><figure><img src="../../assets/img/driver/hp-m402dn/14-sua-cong-ip.webp" alt="Thẻ Ports trong Properties của HP LaserJet Pro M402-M403 PCL 6: cổng Standard TCP/IP Port đang tích, nút Configure Port" width="640" height="984" loading="lazy" decoding="async" style="border-radius:var(--radius-sm);border:1px solid var(--border)"><figcaption>Sửa IP ở Configure Port; máy USB thì tích dòng USB001.</figcaption></figure><p>Máy cắm USB: cắm cáp, bật máy, mở lại thẻ <em>Ports</em> và tích dòng <strong>USB001</strong> (hoặc USB002…) thay cho cổng IP. Xong vào thẻ <em>General</em> → <em>Print Test Page</em>; trang thử ra giấy là hoàn tất.</p><p>Trang thử ra <strong>trắng, mờ hoặc sọc</strong> thì driver không có lỗi — xem phần hộp mực 26A và bài <a href="../../model/hp-m402dn-loi-thuong-gap/">lỗi thường gặp của M402dn</a>.</p>
+
+<h2 id="cai-tren-windows-11-khi-hp-chi-liet-ke-toi-windows-10">Cài trên Windows 11 khi HP chỉ liệt kê tới Windows 10</h2>
+<p>Trang HP chỉ ghi Windows 10, 8 và 8.1 cho gói Full Solution. Trên máy thử chạy Windows 11 64-bit, trình cài vẫn chạy đủ các màn từ chọn phần mềm tới chọn kết nối, không báo lỗi hệ điều hành. Nên thứ tự nên thử là:</p><ol><li><strong>Chạy gói Full Solution</strong> như bước 3–4. Đây là cách đơn giản nhất.</li><li><strong>Thêm máy bằng Have Disk</strong> như bước 5, dùng file <code>hpdo542a_x64.inf</code> trong chính gói Full. Trang HP cũng có gói driver cơ bản PCL6 V3 (11,1 MB) và V4 (9,5 MB), phiên bản 8.00.1329.6488, dùng Have Disk y như vậy.</li><li><strong>HP Universal Print Driver:</strong> driver chung cho nhiều đời LaserJet, dùng khi hai cách trên không được hoặc công ty muốn một driver cho nhiều máy HP.</li></ol><p>Cài tay xong, nên tắt tự cập nhật driver trong <em>Device installation settings</em> để Windows Update không thay driver.</p>
+
+<h2 id="dung-chung-m402dn-cho-ca-van-phong-qua-mang-lan">Dùng chung M402dn cho cả văn phòng qua mạng LAN</h2>
+<p>M402dn và M402n có cổng mạng, nên cách bền nhất là cắm máy in thẳng vào mạng và cài driver trên từng máy tính, không cần một máy chủ luôn bật.</p><ul><li><strong>Giữ chỗ IP</strong> (DHCP reservation) cho máy in trên router. Đây là cách chặn lỗi “hôm qua in được, hôm nay Offline” sau khi cúp điện.</li><li>Máy tính thứ hai, thứ ba chỉ cần lặp lại bước 2–5, chọn đúng máy theo IP. Không cần thay đổi gì trên máy in.</li><li>Bản <strong>M402d</strong> không có cổng mạng: phải chia sẻ qua một máy tính bằng <em>Printer properties → Sharing → Share this printer</em>, mạng để chế độ <em>Private</em>; máy chủ tắt thì cả phòng mất máy in.</li></ul>
+
+<h2 id="go-sach-driver-hp-m402-khi-cai-loi">Gỡ sạch driver HP M402 khi cài lỗi</h2>
+<p>Xoá máy in trong <em>Printers &amp; scanners</em> chỉ xoá máy, bản gốc của driver vẫn nằm trong kho driver của Windows; lần sau cắm máy, Windows lấy lại đúng bản cũ. Muốn cài lại từ đầu thì gỡ hết:</p><ol><li>Xoá máy HP M402 trong <em>Printers &amp; scanners → Remove</em>.</li><li>Mở <em>Settings → Apps → Installed apps</em>, gỡ <strong>HP Unified IO</strong> nếu có. Phần này trình cài HP chép vào ngay từ đầu, kể cả khi bạn bấm <em>Cancel</em> giữa chừng.</li><li>Chuột phải nút Start → <em>Terminal (Admin)</em>, chạy <code>pnputil /enum-drivers</code>, tìm dòng có <em>Original Name</em> là <code>hpdo542a_x64.inf</code> (driver máy in) và <code>hpbuio160l.inf</code> (HP Unified IO), ghi lại số <em>Published Name</em> dạng <code>oem24.inf</code>.</li><li>Chạy <code>pnputil /delete-driver oem24.inf /uninstall</code>, thay đúng số vừa ghi; làm lần lượt cho từng gói.</li></ol><p>Xong khởi động lại máy rồi cài lại từ bước 3. <code>pnputil</code> là công cụ có sẵn của Windows để quản lý kho driver, không cần tải thêm gì.</p>
+
+        <h2 id="loi-thuong-gap-khi-cai-hp-laserjet-pro-m402dn-va-cach-xu-ly">Lỗi thường gặp khi cài HP LaserJet Pro M402dn và cách xử lý</h2>
+        <div class="price-table-wrap"><table class="price-table"><thead><tr><th>Hiện tượng khi cài</th><th>Nguyên nhân thật</th><th>Cách xử lý</th></tr></thead><tbody>
+<tr><td>Trình cài đứng ở màn Connect your Product now, không có nút Next</td><td>Trình cài chưa thấy máy: chưa cắm, cáp hỏng, hoặc máy in ở mạng khác</td><td>Kiểm tra cáp và nguồn; vẫn không nhận thì cài bằng Have Disk như bước 5</td></tr>
+<tr><td>Bấm Cancel trình cài rồi mà không thấy driver HP</td><td>Trình cài tự gỡ lại driver khi bị huỷ</td><td>Bung gói ra thư mục, thêm máy bằng tay với Have Disk</td></tr>
+<tr><td>Installed apps vẫn còn HP Unified IO dù chưa cài xong</td><td>Trình cài chép phần này vào trước bước cắm máy</td><td>Gỡ trong Installed apps, rồi xoá gói hpbuio160l.inf bằng pnputil</td></tr>
+<tr><td>In ra lệch lề cuối trang, máy báo sai khổ giấy</td><td>Driver để mặc định khổ Letter</td><td>Printing preferences → Paper size chọn A4; máy dùng chung thì đổi thêm ở Printing Defaults</td></tr>
+<tr><td>Cài qua USB xong, lệnh in nằm chờ mãi</td><td>Máy đang trỏ sai cổng (cổng IP tạm hoặc USB khác)</td><td>Printer properties → Ports → tích đúng dòng USB00x</td></tr>
+<tr><td>Hôm trước in được, hôm sau báo Offline</td><td>Router cấp lại địa chỉ IP mới cho máy in</td><td>Giữ chỗ IP cho máy in trên router, sửa IP trong Ports → Configure Port</td></tr>
+<tr><td>Lệnh in kẹt trong hàng đợi, xoá không được</td><td>Dịch vụ Print Spooler treo</td><td>Mở Services, khởi động lại Print Spooler rồi in lại</td></tr>
+</tbody></table></div>
+
+        <h2 id="hp-laserjet-pro-m402dn-dung-muc-gi-gia-bao-nhieu">HP LaserJet Pro M402dn dùng mực gì, giá bao nhiêu</h2>
+        <p>Dòng HP LaserJet Pro M402 dùng hộp <strong>HP 26A (CF226A)</strong>, trống liền trong hộp nên thay hộp là thay luôn trống. Đây là vật tư hay phải thay trên dòng máy này:</p>
+        <div class="price-table-wrap"><table class="price-table"><thead><tr><th>Vật tư</th><th>Dùng cho</th><th>Ghi chú khi mua</th></tr></thead><tbody>
+<tr><td>Hộp mực HP 26A (CF226A)</td><td>LaserJet Pro M402dn, M402n, M402d, M402dw</td><td>Xem <a href="../../muc-in/hop-muc-cf226a/">trang hộp mực CF226A</a> để so hàng chính hãng, tương thích và nạp lại</td></tr>
+<tr><td>Nạp lại hộp 26A</td><td>Khi hộp hết mực nhưng vỏ, trống còn tốt</td><td>Rẻ hơn thay hộp mới; trống đã mòn thì nạp không cứu được bản in</td></tr>
+<tr><td>Quả đào (lô kéo giấy)</td><td>Khi máy không kéo giấy hoặc kéo lệch</td><td>Đọc mã trên linh kiện cũ trước khi đặt hàng</td></tr>
+<tr><td>Cụm sấy</td><td>Khi bản in quệt tay ra mực hoặc kẹt giấy ở cuối đường đi</td><td>Mang cụm cũ hoặc đọc mã để lấy đúng loại</td></tr>
+</tbody></table></div>
+        <p class="price-note">Toàn bộ vật tư cho HP LaserJet Pro M402dn có sẵn tại kho 77 Bắc Hải, Phường Diên Hồng, TP.HCM — xem <a href="../../bang-gia/">bảng giá 773 mã</a>, hoặc gọi 0986 704 260 đọc đúng tên model để lấy đúng mã.</p>
+
+        <h2 id="cai-xong-roi-ma-ban-in-van-loi">Cài xong rồi mà bản in vẫn lỗi</h2>
+        <p>Driver chỉ quyết định máy tính có nói chuyện được với máy in hay không. Khi lệnh in đã chạy mà trang in ra xấu thì lỗi nằm ở vật tư hoặc cơ khí bên trong máy:</p>
+        <ul>
+          <li><a href="../../model/hp-m402dn-loi-thuong-gap/">HP M402dn: các lỗi thường gặp</a> — tổng hợp lỗi riêng của dòng máy này</li>
+          <li><a href="../../huong-dan/may-in-ra-giay-trang/">Máy in ra giấy trắng</a> — hộp mực mới chưa rút băng niêm phong</li>
+          <li><a href="../../huong-dan/may-in-bi-soc-den-doc/">Máy in bị sọc đen dọc</a> — trống trong hộp 26A đã mòn hoặc xước</li>
+          <li><a href="../../huong-dan/may-in-khong-keo-giay/">Máy in không kéo giấy</a> — quả đào mòn hoặc giấy ẩm</li>
+          <li><a href="../../huong-dan/may-in-khong-in-duoc/">Máy in không in được, báo Offline</a> — lỗi nằm ở phía Windows hoặc mạng</li>
+        </ul>
+
+        <figure>
+          <img src="../../assets/img/info/hp-m402dn.webp" alt="Tóm tắt các bước cài driver HP LaserJet Pro M402dn"
+               width="1000" height="600" loading="lazy" decoding="async" style="border-radius:var(--radius-sm)">
+          <figcaption>Tóm tắt các bước trong bài. Lưu ảnh lại để làm theo khi máy chưa vào được mạng.</figcaption>
+        </figure>
+
+        <h2 id="cau-hoi-thuong-gap-khi-cai-hp-laserjet-pro-m402dn">Câu hỏi thường gặp khi cài HP LaserJet Pro M402dn</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Driver HP M402dn có bản cho Windows 11 không?</summary>
+          <div>HP không liệt kê Windows 11 cho gói Full Solution 16.0.19134.668, chỉ có Windows 10, 8 và 8.1. Trên máy thử Windows 11 64-bit, trình cài vẫn chạy bình thường; nếu không được thì thêm máy bằng Have Disk với file hpdo542a_x64.inf trong gói, hoặc dùng HP Universal Print Driver.</div>
+        </details>
+        <details>
+          <summary>Tên gói không có chữ M402dn, tải có đúng không?</summary>
+          <div>Đúng. Gói ghi M402d, M402dw, M403d, M403dw nhưng driver bên trong chỉ có một tên là HP LaserJet Pro M402-M403 PCL 6, dùng chung cho M402dn, M402n, M402d và M402dw.</div>
+        </details>
+        <details>
+          <summary>Không có máy in tại chỗ, cài sẵn driver trước được không?</summary>
+          <div>Được. Bộ cài HP đòi thấy máy, nhưng thêm bằng tay thì không: bung gói ra thư mục, vào Add Printer, thêm bằng địa chỉ IP (gõ tạm IP bất kỳ, bỏ tích Query the printer), bấm Have Disk và chọn hpdo542a_x64.inf. Khi có máy thì sửa IP trong Ports hoặc tích cổng USB001.</div>
+        </details>
+        <details>
+          <summary>Thư mục driver sau khi bung nằm ở đâu?</summary>
+          <div>Chạy file .exe thì gói tự bung vào %temp%, thư mục tên 7zS… (khoảng 166 MB). Thư mục này có thể bị xoá khi đóng trình cài, nên chép ra trước, hoặc bung trực tiếp bằng 7-Zip.</div>
+        </details>
+        <details>
+          <summary>Vì sao in ra bị lệch lề cuối trang?</summary>
+          <div>Driver HP để mặc định khổ Letter (8,5 × 11 inch). Vào Printing preferences, đổi Paper size sang A4; máy nhiều người dùng chung thì đổi thêm ở Printer properties → Advanced → Printing Defaults.</div>
+        </details>
+        <details>
+          <summary>Cài xong driver mà in ra mờ hoặc trắng thì lỗi ở đâu?</summary>
+          <div>Phần mềm đã xong, lỗi nằm ở hộp mực 26A hoặc cơ khí: hộp hết mực, chưa rút băng niêm phong, trống mòn. Xem bài lỗi thường gặp của M402dn để tra theo dấu hiệu.</div>
+        </details>
+        <details>
+          <summary>HP M402dn dùng hộp mực gì?</summary>
+          <div>Dùng hộp HP 26A, mã CF226A, trống liền trong hộp. Hộp hết mực mà vỏ và trống còn tốt thì có thể nạp lại.</div>
+        </details>
+      </div>
+
+      <div class="prose" style="margin-top:34px">
+        <h2 class="no-toc" id="bai-viet-lien-quan">Bài viết liên quan</h2>
+        <ul>
+          <li><a href="../hp-p1102/">Driver HP P1102, P1102w: tải gói đầy đủ và cài trên Windows 11, 10</a></li>
+          <li><a href="../hp-1020/">Driver HP LaserJet 1020: tải bản cho Windows 11, 10 và cài đúng thứ tự</a></li>
+          <li><a href="../../muc-in/hop-muc-cf226a/">Hộp mực CF226A (26A) dùng cho máy nào, giá bao nhiêu</a></li>
+          <li><a href="../../model/hp-m402dn-loi-thuong-gap/">HP M402dn: các lỗi thường gặp và cách xử lý</a></li>
+          <li><a href="../../huong-dan/cach-cai-dat-may-in/">Cách cài đặt máy in: USB, Wi-Fi và mạng LAN</a></li>
+          <li><a href="../../huong-dan/may-tinh-khong-nhan-may-in/">Máy tính không nhận máy in: các bước kiểm tra</a></li>
+          <li><a href="../../huong-dan/cach-reset-may-in-hp/">Cách reset máy in HP về mặc định</a></li>
+        </ul>
+      </div>
+
+      <div class="cta-banner" style="margin-top:40px">
+        <h2 class="no-toc" id="cai-driver-hp-m402dn-giup-ban-tu-xa-hoac-tan-noi">Cài driver HP M402dn giúp bạn: từ xa hoặc tận nơi</h2>
+        <p>Ở xa: cài từ xa qua UltraViewer, 80.000 đ/lần, làm trong ngày. Ở TP.HCM: kỹ thuật viên tới tận nơi trong 30–60 phút khu vực trung tâm, cài driver, chia sẻ máy in qua mạng và mang sẵn vật tư cho dòng HP LaserJet Pro M402dn. Gọi hoặc nhắn Zalo 0986 704 260.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a href="tel:0986704260" class="btn btn-outline">Gọi 0986 704 260</a>
+          <a href="https://zalo.me/0986704260" target="_blank" rel="noopener" class="btn btn-outline">Nhắn Zalo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- partials/footer.html — nhung san vao moi trang luc build (build.js). Sua o day roi chay: node build.js -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <h2>Mực In Minh Tiến</h2>
+      <p>Chuyên hộp mực, drum, linh kiện máy in chính hãng &amp; dịch vụ bơm mực, sửa máy in tận nơi tại TP.HCM.</p>
+      <p>77 Bắc Hải, Phường Diên Hồng, Quận 10 cũ, TP. Hồ Chí Minh</p>
+      <p>Hotline / Zalo: <a href="tel:0986704260">0986 704 260</a></p>
+      <p>Email: <a href="mailto:tinhocbts@gmail.com">tinhocbts@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <h2>Giờ làm việc</h2>
+      <p>Thứ 2 – Thứ 6: 8:00 – 18:00</p>
+      <p>Thứ 7: 8:00 – 17:00</p>
+      <p>Chủ nhật: nghỉ (trực hotline cho đơn khẩn cấp)</p>
+    </div>
+    <div class="footer-col">
+      <h2>Liên kết nhanh</h2>
+      <ul>
+        <li><a href="../../index.html" data-href="index.html">Trang chủ</a></li>
+        <li><a href="../../san-pham/" data-href="san-pham/">Sản phẩm</a></li>
+        <li><a href="../../nap-muc-may-in-tan-noi-tphcm/" data-href="nap-muc-may-in-tan-noi-tphcm/">Nạp mực tận nơi TP.HCM</a></li>
+        <li><a href="../../bang-gia/" data-href="bang-gia/">Bảng giá</a></li>
+        <li><a href="../../dich-vu/" data-href="dich-vu/">Dịch vụ</a></li>
+        <li><a href="../../khu-vuc/" data-href="khu-vuc/">Khu vực phục vụ tận nơi</a></li>
+        <li><a href="../../huong-dan/" data-href="huong-dan/">Hướng dẫn sửa lỗi máy in</a></li>
+        <li><a href="../../model/" data-href="model/">Lỗi máy in theo model</a></li>
+        <li><a href="../../driver/" data-href="driver/">Driver &amp; cài đặt máy in</a></li>
+        <li><a href="../../tra-hop-muc/" data-href="tra-hop-muc/">Tra hộp mực theo model máy</a></li>
+        <li><a href="../../muc-in/" data-href="muc-in/">Tra theo mã hộp mực</a></li>
+        <li><a href="../../gioi-thieu/" data-href="gioi-thieu/">Giới thiệu</a></li>
+        <li><a href="../../lien-he/" data-href="lien-he/">Liên hệ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2>Danh mục mực in</h2>
+      <ul>
+        <li><a href="../../bang-gia/#hp" data-href="bang-gia/#hp">Hộp mực HP</a></li>
+        <li><a href="../../bang-gia/#canon" data-href="bang-gia/#canon">Hộp mực Canon</a></li>
+        <li><a href="../../bang-gia/#brother" data-href="bang-gia/#brother">Hộp mực Brother</a></li>
+        <li><a href="../../bang-gia/#epson" data-href="bang-gia/#epson">Hộp mực Epson</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Mực in Minh Tiến. All rights reserved.</p>
+</footer>
+
+<script src="../../assets/js/include.js"></script>
+</body>
+</html>
