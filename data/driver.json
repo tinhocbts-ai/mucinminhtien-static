@@ -2880,7 +2880,7 @@
       "steps": [
         {
           "h2": "Bước 1 — Chuẩn bị Wi-Fi và xem Windows bản nào",
-          "html": "<p>Ghi sẵn <strong>tên và mật khẩu Wi-Fi</strong> sẽ cho máy in dùng. HL-L2366DW hỗ trợ chuẩn b/g/n, nên dùng mạng 2,4 GHz; máy tính cài đặt cũng nên vào cùng mạng đó.</p><p>Bấm <strong>Windows + I</strong> → <em>System</em> → <em>About</em> để biết Windows 10 hay 11, 32-bit hay 64-bit, rồi chọn đúng trên trang tải.</p>"
+          "html": "<p>Ghi sẵn <strong>tên và mật khẩu Wi-Fi</strong> sẽ cho máy in dùng. HL-L2366DW hỗ trợ chuẩn b/g/n, nên dùng mạng 2,4 GHz; máy tính cài đặt cũng nên vào cùng mạng đó.</p><p>Máy cài Wi-Fi bằng các nút ngay trên nắp: màn hình một dòng báo trạng thái, nút Wi-Fi nằm dưới nút nguồn, bên cạnh là các nút Back, OK, mũi tên lên xuống.</p><figure><img src=\"../../assets/img/driver/brother-2366dw/00-bang-dieu-khien.webp\" alt=\"Bảng điều khiển máy in Brother HL-L2366DW: màn hình LCD một dòng, nút nguồn, nút Wi-Fi, các nút Back, OK, mũi tên và nút Go\" width=\"640\" height=\"373\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Nút Wi-Fi và màn hình trên nắp máy Brother.</figcaption></figure><p>Bấm <strong>Windows + I</strong> → <em>System</em> → <em>About</em> để biết Windows 10 hay 11, 32-bit hay 64-bit, rồi chọn đúng trên trang tải.</p>"
         },
         {
           "h2": "Bước 2 — Tải gói Full từ trang Brother",
