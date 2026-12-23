@@ -3331,7 +3331,7 @@
       "steps": [
         {
           "h2": "Bước 1 — Đọc đúng tên máy, kiểm tra Windows và chỗ trống ổ C",
-          "html": "<p>Nhìn mặt trước máy: phải ghi <strong>MF241d</strong>. Nếu ghi MF249dw, MF246dn hay MF244dw thì đó là bản có mạng, dùng trang tải khác, không áp dụng bài này.</p><p>Vào <em>Settings → System → About</em>, đọc <em>System type</em> để biết 64-bit hay 32-bit. Gói 64-bit bung ra chiếm thêm chỗ đáng kể nên kiểm tra ổ C còn trống ít nhất vài trăm MB trước khi bắt đầu.</p>"
+          "html": "<p>Nhìn mặt trước máy: phải ghi <strong>MF241d</strong>. Nếu ghi MF249dw, MF246dn hay MF244dw thì đó là bản có mạng, dùng trang tải khác, không áp dụng bài này.</p><figure><img src=\"../../assets/img/driver/canon-mf241d/00-ten-may-mat-truoc.webp\" alt=\"Bảng điều khiển máy in Canon imageCLASS MF241d, tên máy in dưới màn hình LCD, cạnh các nút Menu, Status Monitor, bàn phím số và nút Start\" width=\"640\" height=\"313\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Tên máy in ngay dưới màn hình: imageCLASS MF241d.</figcaption></figure><p>Vào <em>Settings → System → About</em>, đọc <em>System type</em> để biết 64-bit hay 32-bit. Gói 64-bit bung ra chiếm thêm chỗ đáng kể nên kiểm tra ổ C còn trống ít nhất vài trăm MB trước khi bắt đầu.</p>"
         },
         {
           "h2": "Bước 2 — Tải trọn gói 229 MB từ trang Canon",
