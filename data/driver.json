@@ -1897,7 +1897,7 @@
           "Các mã hộp mực in laser thông dụng"
         ]
       ],
-      "publish": "2027-01-01"
+      "publish": "2099-12-31"
     },
     {
       "slug": "epson-l805",
@@ -1915,7 +1915,7 @@
       "apDung": "Áp dụng cho Epson L805 (máy in phun 6 màu, mực T673, kết nối USB và Wi-Fi)",
       "totalTime": "PT20M",
       "published": "2026-12-14",
-      "publish": "2026-12-26",
+      "publish": "2099-12-31",
       "ctaTitle": "Cài driver Epson L805 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -1969,7 +1969,7 @@
         },
         {
           "h2": "Bước 3 — Tải driver từ trang hỗ trợ L805 của Epson",
-          "html": "<p>Vào <a href=\"https://www.epson.com.vn/Support/Printers/Ink-Tank-Systems/L-Series/Epson-L805/s/SPT_C11CE86501\" target=\"_blank\" rel=\"nofollow noopener\">trang hỗ trợ Epson L805 của Epson Việt Nam</a>, chọn đúng hệ điều hành (Windows 11 64-bit, hoặc Windows 10 32/64-bit), tải mục <em>Printer Driver</em>. Ghi lại số phiên bản hiển thị trên trang để sau này biết có bản mới hay không.</p><p>Cùng trang này có các phần mềm, tiện ích của Epson — nếu cần in đĩa, tải luôn phần mềm in đĩa ở đây. Không tải driver L805 từ trang chia sẻ file: bộ cài chạy với quyền quản trị.</p>"
+          "html": "<p>Vào <a href=\"https://www.epson.com.vn/Support/Printers/Ink-Tank-Systems/L-Series/Epson-L805/s/SPT_C11CE86501\" target=\"_blank\" rel=\"nofollow noopener\">trang hỗ trợ Epson L805 của Epson Việt Nam</a>, chọn đúng hệ điều hành (Windows 11 64-bit, hoặc Windows 10 32/64-bit), tải mục <em>Printer Driver</em>. Ghi lại số phiên bản hiển thị trên trang để sau này biết có bản mới hay không.</p><figure><img src=\"../../assets/img/driver/epson-l805/00a-trang-ho-tro.webp\" alt=\"Trang hỗ trợ Epson L805 trên epson.com.vn, mục Drivers mở ra có Printer Driver for Win 64-bit\" width=\"640\" height=\"484\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang hỗ trợ L805: mở mục Drivers, bấm Download ở dòng Printer Driver for Win 64-bit. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><figure><img src=\"../../assets/img/driver/epson-l805/00b-trang-tai.webp\" alt=\"Trung tâm tải Epson cho L805: ô I agree to the above, bản 2.120.00, file L805_STD_WW_212000_W64.exe, 76.9 MB\" width=\"640\" height=\"195\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Epson: bản 2.120.00, file L805_STD_WW_212000_W64.exe, 76,9 MB. Tích ô đồng ý rồi bấm Download.</figcaption></figure><p>Cùng trang này có các phần mềm, tiện ích của Epson — nếu cần in đĩa, tải luôn phần mềm in đĩa ở đây. Không tải driver L805 từ trang chia sẻ file: bộ cài chạy với quyền quản trị.</p>"
         },
         {
           "h2": "Bước 4 — Chạy bộ cài và chọn kiểu kết nối",
@@ -2146,7 +2146,7 @@
       "apDung": "Áp dụng cho Epson L1210 (máy in phun 4 màu, mực 003, kết nối USB)",
       "totalTime": "PT15M",
       "published": "2026-12-15",
-      "publish": "2026-12-28",
+      "publish": "2099-12-31",
       "ctaTitle": "Cài driver Epson L1210 giúp bạn: từ xa hoặc tận nơi",
       "official": [
         [
@@ -2200,7 +2200,7 @@
         },
         {
           "h2": "Bước 3 — Tải Printer Driver từ trang hỗ trợ L1210",
-          "html": "<p>Vào <a href=\"https://www.epson.com.vn/Support/Printers/Ink-Tank-Systems/L-Series/Epson-L1210/s/SPT_C11CJ70501\" target=\"_blank\" rel=\"nofollow noopener\">trang hỗ trợ Epson L1210 của Epson Việt Nam</a>, chọn hệ điều hành, tải mục <em>Printer Driver</em>. Ghi lại số phiên bản trên trang để sau này đối chiếu khi cần cài lại.</p><p>Trang của Epson châu Âu (<a href=\"https://www.epson.eu/en_EU/support/sc/epson-l1210/s/s2091\" target=\"_blank\" rel=\"nofollow noopener\">L1210 trên epson.eu</a>) cũng có driver, nhưng nên ưu tiên trang Việt Nam vì đúng với máy bán trong nước. Không tải driver từ trang chia sẻ file.</p>"
+          "html": "<p>Vào <a href=\"https://www.epson.com.vn/Support/Printers/Ink-Tank-Systems/L-Series/Epson-L1210/s/SPT_C11CJ70501\" target=\"_blank\" rel=\"nofollow noopener\">trang hỗ trợ Epson L1210 của Epson Việt Nam</a>, chọn hệ điều hành, tải mục <em>Printer Driver</em>. Ghi lại số phiên bản trên trang để sau này đối chiếu khi cần cài lại.</p><figure><img src=\"../../assets/img/driver/epson-l1210/00a-trang-ho-tro.webp\" alt=\"Trang hỗ trợ Epson L1210 trên epson.com.vn: Epson Web Installer và Printer Driver for Win 64-bit\" width=\"640\" height=\"325\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang hỗ trợ L1210: gói đầy đủ ở trên, gói chỉ có driver ở mục Drivers. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><figure><img src=\"../../assets/img/driver/epson-l1210/00b-trang-tai.webp\" alt=\"Trung tâm tải Epson cho L1210: ô I agree to the above, bản 3.80.05, file L1210_STD_WW_38005_W64.exe, 68.91 MB\" width=\"640\" height=\"195\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Epson: bản 3.80.05, file L1210_STD_WW_38005_W64.exe, 68,91 MB. Tích ô đồng ý rồi bấm Download.</figcaption></figure><p>Trang của Epson châu Âu (<a href=\"https://www.epson.eu/en_EU/support/sc/epson-l1210/s/s2091\" target=\"_blank\" rel=\"nofollow noopener\">L1210 trên epson.eu</a>) cũng có driver, nhưng nên ưu tiên trang Việt Nam vì đúng với máy bán trong nước. Không tải driver từ trang chia sẻ file.</p>"
         },
         {
           "h2": "Bước 4 — Chạy bộ cài, cắm USB khi được yêu cầu",
@@ -2648,7 +2648,7 @@
         },
         {
           "h2": "Bước 2 — Tải gói Full Solution từ trang HP",
-          "html": "<p>Vào <a href=\"https://support.hp.com/us-en/drivers/hp-laserjet-pro-m402-m403-series/7458626\" target=\"_blank\" rel=\"nofollow noopener\">trang driver dòng HP LaserJet Pro M402–M403</a>, chọn hệ điều hành. Máy Windows 11 thì chọn Windows 10 64-bit nếu trang chưa tự nhận.</p><ul><li>File đúng: <code>HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe</code>, 75,6 MB, phiên bản 16.0.19134.668. File nhỏ hơn nhiều là tải chưa trọn.</li><li>Bấm chuột phải file → <em>Properties → Digital Signatures</em>: dòng ký tên phải là <strong>HP Inc.</strong> File chúng tôi tải về có chữ ký hợp lệ của HP.</li><li>Chỉ tải từ trang HP. File cài driver chạy với quyền quản trị, bản từ trang chia sẻ file là đường lây mã độc phổ biến.</li></ul>"
+          "html": "<p>Vào <a href=\"https://support.hp.com/us-en/drivers/hp-laserjet-pro-m402-m403-series/7458626\" target=\"_blank\" rel=\"nofollow noopener\">trang driver dòng HP LaserJet Pro M402–M403</a>, chọn hệ điều hành. Máy Windows 11 thì chọn Windows 10 64-bit nếu trang chưa tự nhận.</p><figure><img src=\"../../assets/img/driver/hp-m402dn/00b-trang-hp.webp\" alt=\"Trang driver HP LaserJet Pro M402-M403: gói PCL 6 V3 Full Solution 16.0.19134.668, 75.6 MB và hai bản Print Driver no installer\" width=\"640\" height=\"317\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang HP: gói Full Solution 75,6 MB ở trên; hai bản \"no installer\" bên dưới là driver trơn để thêm tay bằng Have Disk. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><ul><li>File đúng: <code>HP_LJ_Pro_M402-M403_PCL6_v3_Full_Soln_19134.exe</code>, 75,6 MB, phiên bản 16.0.19134.668. File nhỏ hơn nhiều là tải chưa trọn.</li><li>Bấm chuột phải file → <em>Properties → Digital Signatures</em>: dòng ký tên phải là <strong>HP Inc.</strong> File chúng tôi tải về có chữ ký hợp lệ của HP.</li><li>Chỉ tải từ trang HP. File cài driver chạy với quyền quản trị, bản từ trang chia sẻ file là đường lây mã độc phổ biến.</li></ul>"
         },
         {
           "h2": "Bước 3 — Chạy file cài, chọn phần mềm và đồng ý điều khoản",
@@ -2884,7 +2884,7 @@
         },
         {
           "h2": "Bước 2 — Tải gói Full từ trang Brother",
-          "html": "<p>Vào <a href=\"https://support.brother.com/g/b/downloadtop.aspx?c=as_ot&amp;lang=en&amp;prod=hll2366dw_as\" target=\"_blank\" rel=\"nofollow noopener\">trang tải HL-L2366DW của Brother</a>, chọn hệ điều hành, tải <em>Full Driver &amp; Software Package</em> bản F1 (182,08 MB). Trên Windows 11, đọc các ghi chú Brother đặt trên trang tải trước khi chạy bộ cài.</p><p>Tải luôn <em>Network Connection Repair Tool</em> trên cùng trang và cất vào một thư mục dễ tìm — sau này máy đổi IP sẽ cần tới.</p>"
+          "html": "<p>Vào <a href=\"https://support.brother.com/g/b/downloadtop.aspx?c=as_ot&amp;lang=en&amp;prod=hll2366dw_as\" target=\"_blank\" rel=\"nofollow noopener\">trang tải HL-L2366DW của Brother</a>, chọn hệ điều hành, tải <em>Full Driver &amp; Software Package</em> bản F1 (182,08 MB). Trên Windows 11, đọc các ghi chú Brother đặt trên trang tải trước khi chạy bộ cài.</p><figure><img src=\"../../assets/img/driver/brother-2366dw/00a-chon-he-dieu-hanh.webp\" alt=\"Trang tải Brother HL-L2366DW: chọn Windows rồi Windows 11, bấm OK\" width=\"640\" height=\"604\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang Brother bắt chọn hệ điều hành trước: Windows → Windows 11 → OK. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><figure><img src=\"../../assets/img/driver/brother-2366dw/00b-danh-sach-tai.webp\" alt=\"Danh sách tải Brother HL-L2366DW cho Windows 11: Full Driver & Software Package 182.08 MB và Printer Driver 17.70 MB\" width=\"640\" height=\"356\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Gói Full (182,08 MB) có đủ driver và phần mềm; gói Printer Driver (17,70 MB) chỉ có driver in.</figcaption></figure><p>Tải luôn <em>Network Connection Repair Tool</em> trên cùng trang và cất vào một thư mục dễ tìm — sau này máy đổi IP sẽ cần tới.</p>"
         },
         {
           "h2": "Bước 3 — Chạy bộ cài, chọn kết nối Wi-Fi",
@@ -3104,7 +3104,7 @@
         },
         {
           "h2": "Bước 2 — Tải gói MF Drivers và MF Scan Utility",
-          "html": "<p>Vào <a href=\"https://asia.canon/en/support/0100367301\" target=\"_blank\" rel=\"nofollow noopener\">trang MF Drivers của MF3010</a> hoặc <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải Canon Việt Nam</a> gõ <em>MF3010</em>, chọn hệ điều hành. Tải hai thứ:</p><ul><li><strong>MF Drivers</strong>: file <code>MF3010MFDriverV3901WPEN.exe</code>, 66,47 MB — gồm driver in và ScanGear.</li><li><strong>MF Scan Utility</strong>: phần mềm để bấm quét và lưu file trên máy tính. Nhiều người chỉ tải gói driver rồi tìm mãi không thấy chỗ bấm scan — vì phần mềm này nằm ở mục tải riêng.</li></ul><p>Gói driver là file tự giải nén; chạy nó để bung ra thư mục có <code>Setup.exe</code>.</p>"
+          "html": "<p>Vào <a href=\"https://asia.canon/en/support/0100367301\" target=\"_blank\" rel=\"nofollow noopener\">trang MF Drivers của MF3010</a> hoặc <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải Canon Việt Nam</a> gõ <em>MF3010</em>, chọn hệ điều hành. Tải hai thứ:</p><figure><img src=\"../../assets/img/driver/canon-mf3010/00b-trang-tai.webp\" alt=\"Trang tải Canon: Windows 64bit imageCLASS MF3010 MFDrivers UFR II / ScanGear, 66.47 MB, nút Download\" width=\"640\" height=\"416\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Canon: gói MF Drivers 64-bit cho MF3010, 66,47 MB. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><ul><li><strong>MF Drivers</strong>: file <code>MF3010MFDriverV3901WPEN.exe</code>, 66,47 MB — gồm driver in và ScanGear.</li><li><strong>MF Scan Utility</strong>: phần mềm để bấm quét và lưu file trên máy tính. Nhiều người chỉ tải gói driver rồi tìm mãi không thấy chỗ bấm scan — vì phần mềm này nằm ở mục tải riêng.</li></ul><p>Gói driver là file tự giải nén; chạy nó để bung ra thư mục có <code>Setup.exe</code>.</p>"
         },
         {
           "h2": "Bước 3 — Rút cáp USB trước khi cài",
@@ -3264,7 +3264,7 @@
           "Driver và cách cài các dòng máy in khác"
         ]
       ],
-      "publish": "2026-12-30"
+      "publish": "2099-12-31"
     },
     {
       "slug": "canon-mf241d",
@@ -3335,7 +3335,7 @@
         },
         {
           "h2": "Bước 2 — Tải trọn gói 229 MB từ trang Canon",
-          "html": "<p>Vào thẳng <a href=\"https://asia.canon/en/support/0100772902\" target=\"_blank\" rel=\"nofollow noopener\">trang MF Drivers của MF241d</a> hoặc <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải Canon Việt Nam</a> gõ <em>MF241d</em>, chọn hệ điều hành, tải <em>MF Drivers</em>.</p><ul><li>File đúng: <code>MF240SeriesMFDriverV520WPEN.exe</code>, <strong>229,38 MB</strong>.</li><li>Tải xong, bấm chuột phải file → <em>Properties</em>, so dung lượng. Thiếu nhiều là tải chưa trọn — chạy file hỏng thường báo lỗi giải nén hoặc lỗi lạ giữa chừng. Xoá đi tải lại, nên dùng mạng dây hoặc Wi-Fi ổn định.</li><li>Không tải từ trang chia sẻ file chỉ vì nhanh hơn: file cài driver chạy với quyền quản trị.</li></ul>"
+          "html": "<p>Vào thẳng <a href=\"https://asia.canon/en/support/0100772902\" target=\"_blank\" rel=\"nofollow noopener\">trang MF Drivers của MF241d</a> hoặc <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải Canon Việt Nam</a> gõ <em>MF241d</em>, chọn hệ điều hành, tải <em>MF Drivers</em>.</p><figure><img src=\"../../assets/img/driver/canon-mf241d/00b-trang-tai.webp\" alt=\"Trang tải Canon cho MF241d: Windows 64bit MF241d MFDrivers UFR II / ScanGear, 229.38 MB, nút Download\" width=\"640\" height=\"379\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Canon: gói MF Drivers 64-bit cho MF241d, 229,38 MB. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><ul><li>File đúng: <code>MF240SeriesMFDriverV520WPEN.exe</code>, <strong>229,38 MB</strong>.</li><li>Tải xong, bấm chuột phải file → <em>Properties</em>, so dung lượng. Thiếu nhiều là tải chưa trọn — chạy file hỏng thường báo lỗi giải nén hoặc lỗi lạ giữa chừng. Xoá đi tải lại, nên dùng mạng dây hoặc Wi-Fi ổn định.</li><li>Không tải từ trang chia sẻ file chỉ vì nhanh hơn: file cài driver chạy với quyền quản trị.</li></ul>"
         },
         {
           "h2": "Bước 3 — Giải nén và rút cáp USB",
@@ -3566,7 +3566,7 @@
         },
         {
           "h2": "Bước 2 — Kiểm tra Windows 64-bit và tải gói CAPT",
-          "html": "<p>Bấm <strong>Windows + I</strong> → <em>System</em> → <em>About</em>, đọc <em>System type</em>. 64-bit thì vào <a href=\"https://asia.canon/en/support/0100298301\" target=\"_blank\" rel=\"nofollow noopener\">trang driver 64-bit LBP6000/6018B</a>; 32-bit thì vào <a href=\"https://asia.canon/en/support/0100298201\" target=\"_blank\" rel=\"nofollow noopener\">trang 32-bit</a>. Cũng có thể vào <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải Canon Việt Nam</a> gõ <em>LBP6000</em>.</p><ul><li>File 64-bit đúng: <code>LBP6000_6018_R150_V110_W64_uk_EN_1.exe</code>, 13,21 MB. Tên file có cả <em>6000</em> và <em>6018</em> — đó là dấu hiệu đúng gói.</li><li>Đây là gói tự giải nén; chạy nó để bung ra thư mục có <code>Setup.exe</code>.</li><li>Chỉ tải từ trang Canon, không lấy bản trên trang chia sẻ file.</li></ul>"
+          "html": "<p>Bấm <strong>Windows + I</strong> → <em>System</em> → <em>About</em>, đọc <em>System type</em>. 64-bit thì vào <a href=\"https://asia.canon/en/support/0100298301\" target=\"_blank\" rel=\"nofollow noopener\">trang driver 64-bit LBP6000/6018B</a>; 32-bit thì vào <a href=\"https://asia.canon/en/support/0100298201\" target=\"_blank\" rel=\"nofollow noopener\">trang 32-bit</a>. Cũng có thể vào <a href=\"https://vn.canon/vi/support/download\" target=\"_blank\" rel=\"nofollow noopener\">trang tải Canon Việt Nam</a> gõ <em>LBP6000</em>.</p><figure><img src=\"../../assets/img/driver/canon-6000/00b-trang-tai.webp\" alt=\"Trang tải Canon: Windows 64bit LBP6000/LBP6018B CAPT Printer Driver R1.50 Ver.1.10, 13.21 MB, nút Download\" width=\"640\" height=\"379\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Canon: bản CAPT 64-bit R1.50 Ver.1.10 cho LBP6000/LBP6018B, 13,21 MB. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><ul><li>File 64-bit đúng: <code>LBP6000_6018_R150_V110_W64_uk_EN_1.exe</code>, 13,21 MB. Tên file có cả <em>6000</em> và <em>6018</em> — đó là dấu hiệu đúng gói.</li><li>Đây là gói tự giải nén; chạy nó để bung ra thư mục có <code>Setup.exe</code>.</li><li>Chỉ tải từ trang Canon, không lấy bản trên trang chia sẻ file.</li></ul>"
         },
         {
           "h2": "Bước 3 — Rút cáp USB trước khi chạy Setup",
@@ -3727,6 +3727,232 @@
         ]
       ],
       "publish": "2026-12-20"
+    },
+    {
+      "slug": "epson-l8050",
+      "model": "Epson L8050",
+      "brand": "Epson",
+      "tag": "Máy in Epson",
+      "crumb": "Driver Epson L8050",
+      "cardDesc": "Chọn giữa gói đầy đủ và gói chỉ có driver trên trang Epson, cài qua Wi-Fi hoặc USB, chặn Windows tự gắn driver chung, in ảnh, in đĩa và in thẻ nhựa.",
+      "h1": "Driver Epson L8050: chọn đúng gói, cài qua Wi-Fi hoặc USB",
+      "title": "Driver Epson L8050: Chọn Đúng Gói, Cài Qua Wi-Fi Hoặc USB",
+      "desc": "Tải driver Epson L8050 từ trang Epson, phân biệt gói đầy đủ và gói chỉ có driver, cài qua Wi-Fi hoặc USB, tắt Windows Ready Print, in ảnh, in đĩa, in thẻ nhựa.",
+      "ogTitle": "Driver Epson L8050: chọn đúng gói, cài qua Wi-Fi hoặc USB",
+      "ogDesc": "Trang Epson có hai gói cho L8050: gói đầy đủ tải qua mạng và gói chỉ có driver 67 MB. Chọn gói, cài qua Wi-Fi hoặc USB, tránh driver chung của Windows.",
+      "answer": "Driver Epson L8050 tải ở trang hỗ trợ L8050 của Epson Việt Nam. Trang có hai lựa chọn: Epson Web Installer (gói đầy đủ driver và tiện ích, tải dần qua mạng khi cài) và Printer Driver for Win 64-bit (chỉ driver, bản 3.80.05, file L8050_STD_WW_38005_W64.exe, 67,08 MB). Máy có USB 2.0 và Wi-Fi, không có cổng mạng dây; trên Windows 11 nên tắt Windows Ready Print trước khi cắm máy.",
+      "apDung": "Áp dụng cho Epson EcoTank L8050 (máy in phun 6 màu, chỉ in, mực 057, kết nối USB và Wi-Fi)",
+      "totalTime": "PT20M",
+      "published": "2026-12-24",
+      "publish": "2099-12-31",
+      "ctaTitle": "Cài driver Epson L8050 giúp bạn: từ xa hoặc tận nơi",
+      "official": [
+        [
+          "Epson Việt Nam — trang hỗ trợ L8050",
+          "https://www.epson.com.vn/Support/Printers/Ink-Tank-Systems/L-Series/Epson-EcoTank-L8050/s/SPT_C11CK37501"
+        ],
+        [
+          "Epson — tắt Windows Ready Print",
+          "https://www.epson.eu/en_EU/faq/KA-02073"
+        ]
+      ],
+      "specs": [
+        [
+          "Nơi tải",
+          "Trang hỗ trợ Epson L8050 của Epson Việt Nam, thẻ Tải về — trang tự nhận hệ điều hành, kiểm lại ô Hệ thống vận hành trước khi bấm"
+        ],
+        [
+          "Gói đầy đủ",
+          "Epson Web Installer for Windows (Driver & Utilities Full package): file nhỏ, khi chạy mới tải driver và tiện ích qua mạng"
+        ],
+        [
+          "Gói chỉ có driver",
+          "Printer Driver for Win 64-bit, bản 3.80.05, file L8050_STD_WW_38005_W64.exe, 67,08 MB (số liệu trang tải Epson ngày 24/12)"
+        ],
+        [
+          "Hệ điều hành của gói driver",
+          "Windows 11 x64 và ARM64, Windows 10 x64, Windows 8.1 x64, Windows 7 x64. Máy Windows 32-bit chọn đúng hệ điều hành trên trang để lấy file khác"
+        ],
+        [
+          "Kết nối",
+          "USB 2.0, Wi-Fi chuẩn b/g/n và Wi-Fi Direct. Trang thông số không ghi cổng mạng dây"
+        ],
+        [
+          "Chức năng",
+          "Chỉ in (không có scan, không photocopy). In ảnh không viền khổ A4, in đĩa CD/DVD, in thẻ nhựa PVC"
+        ],
+        [
+          "Mực",
+          "Bộ 057 sáu màu: Đen, Xanh (Cyan), Đỏ tươi (Magenta), Vàng, Xanh nhạt (Light Cyan), Đỏ nhạt (Light Magenta)"
+        ],
+        [
+          "Tiện ích kèm",
+          "Epson Photo+ để xếp ảnh và in nhanh, tải riêng ở mục Utilities trên cùng trang"
+        ]
+      ],
+      "specNote": "<p>L8050 là máy <strong>chuyên in ảnh</strong>: sáu màu mực, in không viền, in được lên đĩa và thẻ nhựa. Những việc đó đều cần driver của Epson để chọn loại giấy, khay in đĩa, khay in thẻ. Nếu Windows tự gắn driver chung, máy vẫn in chữ được nhưng mất các lựa chọn này, ảnh ra nhạt và sai màu. Vì vậy cài đúng driver hãng là bước không bỏ được với máy này.</p>",
+      "steps": [
+        {
+          "h2": "Bước 1 — Chọn gói: đầy đủ hay chỉ driver",
+          "html": "<p>Trên <a href=\"https://www.epson.com.vn/Support/Printers/Ink-Tank-Systems/L-Series/Epson-EcoTank-L8050/s/SPT_C11CK37501\" target=\"_blank\" rel=\"nofollow noopener\">trang hỗ trợ Epson L8050</a>, thẻ <em>Tải về</em> có hai thứ dễ nhầm:</p><figure><img src=\"../../assets/img/driver/epson-l8050/00a-trang-ho-tro.webp\" alt=\"Trang hỗ trợ Epson L8050 trên epson.com.vn, thẻ Tải về, ô Hệ thống vận hành Windows 11 64-bit\" width=\"640\" height=\"255\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang hỗ trợ L8050 của Epson Việt Nam: kiểm đúng tên máy và hệ điều hành trước khi tải. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure><figure><img src=\"../../assets/img/driver/epson-l8050/00b-hai-goi.webp\" alt=\"Hai gói tải cho Epson L8050: Epson Web Installer ở mục Đề xuất cho bạn và Printer Driver for Win 64-bit ở mục Drivers\" width=\"640\" height=\"331\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Hai gói trên cùng trang: Web Installer (đầy đủ) và Printer Driver for Win 64-bit (chỉ driver).</figcaption></figure><ul><li><strong>Epson Web Installer (Driver &amp; Utilities Full package)</strong> — nằm ở mục <em>Đề xuất cho bạn</em>. File tải về rất nhỏ, khi chạy nó mới tải tiếp driver và tiện ích qua mạng. Hợp với máy tính có mạng ổn định, cần đủ cả tiện ích in ảnh.</li><li><strong>Printer Driver for Win 64-bit</strong> — nằm ở mục <em>Drivers</em>. Một file khoảng 67 MB, chỉ có driver. Hợp khi mạng chập chờn, hoặc cần chép sang máy khác cài không cần mạng.</li></ul><p>Không chắc thì lấy gói chỉ có driver: in được ngay, tiện ích Epson Photo+ tải thêm sau cũng được.</p>"
+        },
+        {
+          "h2": "Bước 2 — Windows 11: tắt Windows Ready Print trước khi cắm máy",
+          "html": "<p>Từ Windows 11 bản 24H2, Windows thấy máy in là tự gắn một driver chung không phải của Epson. Với L8050, driver chung thiếu đúng những thứ máy này được mua để làm: chọn loại giấy ảnh, in đĩa, in thẻ. Trước khi cắm cáp USB hoặc cho máy vào Wi-Fi, làm theo <a href=\"https://www.epson.eu/en_EU/faq/KA-02073\" target=\"_blank\" rel=\"nofollow noopener\">hướng dẫn tắt Windows Ready Print của Epson</a>. Nếu lỡ cắm rồi và Windows đã tự thêm máy, xoá máy đó trong <em>Printers &amp; scanners</em> rồi mới chạy bộ cài Epson.</p>"
+        },
+        {
+          "h2": "Bước 3 — Tải file và kiểm tra trước khi chạy",
+          "html": "<ol><li>Ở ô <em>Hệ thống vận hành</em>, kiểm đúng hệ điều hành (trang thường tự nhận, ví dụ <em>Windows 11 64-bit (Phát hiện)</em>).</li><li>Bấm <em>Download</em> ở gói đã chọn. Trang chuyển sang Trung tâm tải của Epson, phải tích <em>I agree to the above</em> mới tải được.</li><li>Trên trang tải đó, so tên file và phiên bản: gói driver ngày 24/12 là <strong>L8050_STD_WW_38005_W64.exe</strong>, bản <strong>3.80.05</strong>. Nếu trang hiện bản mới hơn thì lấy bản mới.</li></ol><p>Chỉ tải từ trang của Epson. File driver L8050 trên các trang tải phần mềm khác thường là bản cũ hoặc bị gói thêm phần mềm quảng cáo.</p><figure><img src=\"../../assets/img/driver/epson-l8050/00c-trang-tai.webp\" alt=\"Trung tâm tải Epson cho L8050: ô I agree to the above, bản 3.80.05, file L8050_STD_WW_38005_W64.exe, 67.08 MB\" width=\"640\" height=\"195\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:var(--radius-sm);border:1px solid var(--border)\"><figcaption>Trang tải của Epson: tích ô đồng ý mới bấm được Download; đối chiếu tên file, phiên bản, dung lượng. Ảnh chụp trang của hãng ngày 24/12.</figcaption></figure>"
+        },
+        {
+          "h2": "Bước 4 — Chạy bộ cài, chọn USB hoặc Wi-Fi",
+          "html": "<ol><li>Bấm chuột phải file tải về → <em>Run as administrator</em>, đồng ý điều khoản.</li><li><strong>Cài USB:</strong> chờ bộ cài yêu cầu mới cắm cáp, cắm thẳng cổng sau thùng máy, bật máy in.</li><li><strong>Cài Wi-Fi:</strong> máy tính và máy in phải cùng một mạng Wi-Fi 2,4 GHz, vì L8050 chỉ hỗ trợ chuẩn b/g/n. Đưa máy in vào mạng bằng màn hình trên máy hoặc ứng dụng Epson Smart Panel trên điện thoại, rồi chọn máy trong danh sách bộ cài dò được.</li><li>Không có router: dùng <strong>Wi-Fi Direct</strong>, máy tính hoặc điện thoại nối thẳng vào sóng do máy in phát.</li></ol>"
+        },
+        {
+          "h2": "Bước 5 — Kiểm tra tên driver và in thử",
+          "html": "<p>Mở <em>Settings → Bluetooth &amp; devices → Printers &amp; scanners → Epson L8050 → Printer properties</em>, thẻ <em>Advanced</em>: tên driver phải có chữ Epson L8050. Nếu thấy tên driver chung của Microsoft là Windows Ready Print đã chen vào, quay lại bước 2.</p><p>In một trang thử. Khi in ảnh, mở <em>Printing preferences</em> chọn đúng <strong>loại giấy</strong> (giấy ảnh bóng, giấy ảnh mờ, giấy thường) và chất lượng in. Chọn sai loại giấy là lỗi hay gặp nhất khiến ảnh lem, lâu khô.</p>"
+        }
+      ],
+      "sections": [
+        {
+          "h2": "In đĩa CD/DVD và in thẻ nhựa trên L8050",
+          "html": "<p>L8050 in được lên <strong>đĩa CD/DVD có mặt in được (printable)</strong> và <strong>thẻ nhựa PVC</strong> bằng khay riêng đi kèm máy. Cả hai chỉ chạy khi máy đang dùng driver của Epson:</p><ul><li>Thiết kế và in trong phần mềm của Epson để vị trí in khớp khay; thiết kế bằng phần mềm khác rất dễ lệch tâm.</li><li>In thử lên giấy thường trước, đặt chồng lên đĩa hoặc thẻ để so vị trí, rồi mới in thật.</li><li>Đĩa phải là loại có mặt in được; đĩa thường mực không bám, lem ngay.</li></ul>"
+        },
+        {
+          "h2": "L8050 mất Wi-Fi sau khi đổi router",
+          "html": "<p>Đổi router, đổi tên hoặc mật khẩu Wi-Fi là L8050 không vào được mạng cũ, máy tính báo <em>Offline</em> dù máy in vẫn bật. Không cần gỡ driver:</p><ol><li>Đưa máy in vào mạng mới bằng màn hình trên máy hoặc ứng dụng Epson Smart Panel.</li><li>Chạy lại bộ cài driver, chọn kết nối không dây để máy tính nhận lại máy in.</li><li>Máy in bị đổi địa chỉ IP liên tục: đặt IP cố định cho máy in trong router.</li></ol>"
+        }
+      ],
+      "loiRows": [
+        [
+          "Cài xong in được chữ nhưng không chọn được loại giấy ảnh, không có in đĩa",
+          "Windows Ready Print đã gắn driver chung",
+          "Tắt Windows Ready Print, xoá máy, cài lại driver Epson"
+        ],
+        [
+          "Gói Web Installer chạy mãi không xong",
+          "Mạng chậm hoặc bị chặn khi tải thêm",
+          "Tải gói Printer Driver for Win 64-bit (một file) rồi cài lại"
+        ],
+        [
+          "Bộ cài không dò thấy máy in qua Wi-Fi",
+          "Máy tính đang ở mạng 5 GHz hoặc khác mạng",
+          "Cho máy tính vào cùng mạng Wi-Fi 2,4 GHz với máy in"
+        ],
+        [
+          "Máy in báo Offline sau khi đổi router",
+          "Máy in còn nhớ Wi-Fi cũ",
+          "Đưa máy vào mạng mới, chạy lại bộ cài chọn không dây"
+        ],
+        [
+          "Cắm USB không nhận",
+          "Cáp qua hub hoặc cáp kém",
+          "Cắm thẳng cổng sau thùng máy, thử cáp khác"
+        ],
+        [
+          "In đĩa hoặc thẻ bị lệch",
+          "Thiết kế ngoài phần mềm của Epson",
+          "Thiết kế lại trong phần mềm Epson, in thử lên giấy trước"
+        ],
+        [
+          "Ảnh mất màu, sọc ngang",
+          "Đầu phun tắc, không phải lỗi driver",
+          "Chạy vệ sinh đầu phun từ tiện ích của driver"
+        ]
+      ],
+      "mucNote": "<p>L8050 dùng bộ mực <strong>057 sáu màu</strong>: Đen, Cyan, Magenta, Vàng, Light Cyan và Light Magenta. Hai màu nhạt là thứ làm ảnh da người mịn — châm nhầm vào ngăn Cyan, Magenta thường là ảnh sai màu ngay. Minh Tiến có sẵn <a href=\"../../san-pham/bo-muc-in-epson-ecotank-l8050l18050-057bkcymlclm-70mlchai/\">bộ mực 057 cho L8050, L18050 (70 ml mỗi chai)</a>; tra mã khác ở <a href=\"../../tra-hop-muc/\">trang tra mực theo model</a> hoặc xem <a href=\"../../bang-gia/\">bảng giá</a>.</p>",
+      "mucRows": [
+        [
+          "Mực 057 Đen, Cyan, Magenta, Vàng",
+          "Epson L8050, L18050",
+          "Châm đúng ngăn theo màu in trên nắp bình"
+        ],
+        [
+          "Mực 057 Light Cyan, Light Magenta",
+          "Epson L8050, L18050 (hai màu nhạt cho ảnh)",
+          "Đừng châm lẫn với Cyan, Magenta thường"
+        ],
+        [
+          "Bộ mực đủ 6 màu 057",
+          "Khi châm lần đầu hoặc đổi loại mực",
+          "Đổi loại mực nên dùng đủ bộ, tránh trộn hai loại trong một bình"
+        ],
+        [
+          "Giấy ảnh, đĩa CD/DVD và thẻ PVC in được",
+          "In ảnh, in đĩa, in thẻ trên L8050",
+          "Chọn đúng loại giấy và khay trong driver khi in"
+        ]
+      ],
+      "loiBai": [
+        [
+          "../../huong-dan/ve-sinh-dau-phun-epson/",
+          "Vệ sinh đầu phun Epson",
+          "mất màu, sọc ngang trên ảnh"
+        ],
+        [
+          "../../huong-dan/tran-bo-dem-muc-thai-epson/",
+          "Epson tràn bộ đếm mực thải",
+          "máy báo lỗi, dừng in"
+        ],
+        [
+          "../../huong-dan/may-in-epson-bao-loi-2-den-do/",
+          "Máy in Epson báo lỗi 2 đèn đỏ",
+          "thường do mực thải đầy"
+        ],
+        [
+          "../../huong-dan/may-in-bi-lem-muc/",
+          "Máy in bị lem mực",
+          "giấy, mực hoặc đầu phun"
+        ]
+      ],
+      "faqs": [
+        {
+          "q": "Driver Epson L8050 tải ở đâu?",
+          "a": "Ở trang hỗ trợ L8050 của Epson Việt Nam, thẻ Tải về. Bấm Download sẽ chuyển sang Trung tâm tải của Epson, tích đồng ý điều khoản rồi tải. Không cần tải ở trang phần mềm khác."
+        },
+        {
+          "q": "Nên tải Epson Web Installer hay Printer Driver?",
+          "a": "Web Installer là gói đầy đủ driver và tiện ích nhưng tải dần qua mạng khi cài. Printer Driver for Win 64-bit là một file khoảng 67 MB chỉ có driver, cài được khi mạng yếu hoặc chép sang máy khác. Chỉ cần in thì lấy Printer Driver."
+        },
+        {
+          "q": "Driver L8050 có chạy trên Windows 11 không?",
+          "a": "Có. Gói Printer Driver bản 3.80.05 ghi hỗ trợ Windows 11 x64 và cả Windows 11 ARM64. Trên Windows 11 nên tắt Windows Ready Print trước khi cắm máy để không bị gắn driver chung."
+        },
+        {
+          "q": "Epson L8050 có scan được không?",
+          "a": "Không. L8050 là máy chỉ in (in ảnh, in đĩa, in thẻ nhựa), không có bộ phận scan, nên trang Epson không có driver scan cho máy này."
+        },
+        {
+          "q": "L8050 có cắm dây mạng LAN được không?",
+          "a": "Trang thông số của Epson chỉ ghi USB 2.0, Wi-Fi b/g/n và Wi-Fi Direct, không có cổng mạng dây. Muốn nhiều máy tính cùng in thì cho máy in vào Wi-Fi."
+        },
+        {
+          "q": "Cài xong in được chữ nhưng không thấy mục in đĩa, in thẻ?",
+          "a": "Máy đang chạy driver chung của Windows, không phải driver Epson. Tắt Windows Ready Print, xoá máy trong Printers & scanners rồi chạy lại bộ cài Epson."
+        }
+      ],
+      "related": [
+        [
+          "../../huong-dan/cach-cai-dat-may-in/",
+          "Cách cài đặt máy in: USB, Wi-Fi và mạng LAN"
+        ],
+        [
+          "../../huong-dan/may-tinh-khong-nhan-may-in/",
+          "Máy tính không nhận máy in: các bước kiểm tra"
+        ],
+        [
+          "../../huong-dan/ve-sinh-dau-phun-epson/",
+          "Vệ sinh đầu phun Epson đúng cách"
+        ],
+        [
+          "../../huong-dan/may-in-khong-in-duoc/",
+          "Máy in không in được, báo Offline"
+        ],
+        [
+          "../../tra-hop-muc/",
+          "Tra mực theo model máy in"
+        ]
+      ]
     }
   ]
 }
